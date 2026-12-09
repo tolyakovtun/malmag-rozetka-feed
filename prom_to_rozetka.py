@@ -1,34 +1,532 @@
-name: Update Rozetka Feed
+import base64
+import csv
+import json
+import os
+import re
+import urllib.request
+import xml.etree.ElementTree as ET
+from datetime import datetime
+from xml.dom import minidom
 
-on:
-  schedule:
-    - cron: "0 */2 * * *"
-  workflow_dispatch:
+PROM_FEED_URL = os.environ.get(
+    "PROM_FEED_URL",
+    "https://malmag.com.ua/rozetka_feed.xml"
+    "?rozetka_hash_tag=7cfe3b9d8541495bc16f29624da651f0"
+    "&product_ids=&label_ids=147674573&languages=uk%2Cru&group_ids=",
+)
 
-permissions:
-  contents: write
+GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
+GITHUB_REPOSITORY = os.environ.get("GITHUB_REPOSITORY", "tolyakovtun/malmag-rozetka-feed").strip()
+AI_CACHE_FILE = "ai_cache.json"
+IMAGES_DIR = "images"
+MAX_AI_ITEMS_PER_RUN = int(os.environ.get("MAX_AI_ITEMS_PER_RUN", "10"))
 
-jobs:
-  build-feed:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
+CATEGORY_MAP = {
+    "380230": {"name": "Чохли для мобільних телефонів", "rz_id": "146229"},
+    "63719": {"name": "Кабелі синхронізації", "rz_id": ""},
+    "63715": {"name": "Навушники", "rz_id": "80027"},
+    "15010102": {"name": "Підігрівачі та стерилізатори", "rz_id": ""},
+    "15010107": {"name": "Аксесуари для годування", "rz_id": ""},
+}
 
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.11"
+COLOR_RU_TO_UK = {
+    "черный": "Чорний",
+    "чёрный": "Чорний",
+    "синий": "Синій",
+    "зеленый": "Зелений",
+    "зелёный": "Зелений",
+    "темно-зеленый": "Темно-зелений",
+    "серый": "Сірий",
+    "белый": "Білий",
+    "белые": "Білий",
+    "золотистый": "Золотистий",
+}
 
-      - name: Generate Rozetka XML with AI
-        env:
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-        run: |
-          python prom_to_rozetka.py
-          mv artifacts/file_generation/ttl=63d/output/malmag_rozetka_ready.xml ./malmag_rozetka_ready.xml
-          rm -rf artifacts
+MATERIAL_RU_TO_UK = {
+    "искусственная кожа": "Штучна шкіра",
+    "силикон": "Силікон",
+    "медь": "Мідь",
+}
 
-      - name: Commit and push updated XML and AI assets
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add malmag_rozetka_ready.xml ai_cache.json images/
-          git diff --staged --quiet || (git commit -m "Update Rozetka XML feed and AI assets" && git push)
+EMOJI_RE = re.compile(
+    "["
+    "\U0001F300-\U0001F9FF"
+    "\U00002600-\U000027BF"
+    "\U0001FA00-\U0001FAFF"
+    "]+",
+    flags=re.UNICODE,
+)
+
+
+def clean_text(text: str) -> str:
+    if not text:
+        return ""
+    text = EMOJI_RE.sub("", text)
+    text = re.sub(r"[\x00-\x08\x0b\x0c\x0e-\x1f]", "", text)
+    return text.strip()
+
+
+def clean_title_punctuation(title: str) -> str:
+    title = title.replace("—", " ").replace("–", " ")
+    title = re.sub(r"\s*,\s*", " ", title)
+    title = re.sub(r"\s+", " ", title).strip()
+    return title
+
+
+def extract_phone_model(name_ua: str, params_dict: dict) -> tuple[str, str]:
+    m = re.search(r"(Samsung Galaxy [A-Za-z0-9 +]+?)(?:\s+з\s+|\s+-\s+|\s*$)", name_ua)
+    if m:
+        return "Samsung", m.group(1).strip()
+    m = re.search(r"(Apple iPhone [A-Za-z0-9 +]+?)(?:\s+з\s+|\s+-\s+|\s*$)", name_ua)
+    if m:
+        return "Apple", m.group(1).strip()
+    brand = params_dict.get("Совместимость с", "")
+    model = params_dict.get("Модель телефона") or params_dict.get("Модели телефона") or ""
+    return brand, model
+
+
+def build_rozetka_title_and_params(offer: ET.Element) -> tuple[str, str, str, list[tuple[str, str]]]:
+    oid = offer.attrib.get("id", "").strip()
+    cid = offer.findtext("categoryId", "").strip()
+    orig_name_ua = clean_text(offer.findtext("name_ua") or offer.findtext("name") or "")
+    vendor = clean_text(offer.findtext("vendor") or "")
+    article = clean_text(offer.findtext("article") or "")
+
+    raw_params = {}
+    for p in offer.findall("param"):
+        pname = (p.attrib.get("name") or "").strip()
+        pval = clean_text(p.text or "")
+        if pname and pval:
+            raw_params[pname] = pval
+
+    color_raw = raw_params.get("Цвет") or raw_params.get("Цвет корпуса") or ""
+    color_uk = COLOR_RU_TO_UK.get(color_raw.lower(), color_raw)
+
+    if not article:
+        article = f"MM-{oid}"
+
+    new_params: list[tuple[str, str]] = []
+
+    if cid == "380230":
+        compat_brand, compat_model = extract_phone_model(orig_name_ua, raw_params)
+        # Samsung/Apple у полі vendor для неоригінальних чохлів — стоп-бренд на Rozetka
+        if not vendor or vendor.lower() in {"samsung", "apple"}:
+            vendor = "Без бренду"
+
+        mat_raw = raw_params.get("Материал", "Искусственная кожа")
+        mat_uk = MATERIAL_RU_TO_UK.get(mat_raw.lower(), mat_raw)
+
+        has_magsafe = "MagSafe" in orig_name_ua or raw_params.get("Поддержка MagSafe", "").lower() == "да"
+        has_wireless = raw_params.get("Совместимость с беспроводной зарядкой", "").lower() == "да"
+
+        parts = ["Чохол-накладка з екошкіри", f"для {compat_model}"]
+        if has_magsafe:
+            parts.append("з MagSafe")
+        if color_uk:
+            parts.append(color_uk)
+        title_ua = clean_title_punctuation(" ".join(parts)) + f" ({article})"
+
+        if compat_brand:
+            new_params.append(("Сумісний бренд", compat_brand))
+        if compat_model:
+            new_params.append(("Сумісна модель", compat_model))
+        new_params.append(("Форм-фактор", "Накладка"))
+        new_params.append(("Матеріал", mat_uk))
+        if color_uk:
+            new_params.append(("Колір", color_uk))
+
+        features = []
+        if has_magsafe:
+            features.append("З MagSafe")
+            features.append("Магнітний")
+        if has_wireless:
+            features.append("Підтримка бездротової зарядки")
+        if features:
+            new_params.append(("Особливості", ", ".join(features)))
+        new_params.append(("Країна-виробник товару", "Китай"))
+
+    elif cid == "63719":
+        if not vendor:
+            vendor = "Без бренду"
+        length = raw_params.get("Длина кабеля", "1.5")
+        if length and not length.endswith("м"):
+            length = f"{length} м"
+        power = raw_params.get("Потужність (Вт)", "240")
+        if power and "Вт" not in power:
+            power = f"{power} Вт"
+
+        if "4 в 1" in orig_name_ua or "4 в 1" in (offer.findtext("name") or ""):
+            conn_label = "USB + Type-C на Type-C + Lightning"
+            title_core = f"Кабель зарядний 4 в 1 {conn_label} {power} {length}"
+        elif "Type-C на Type-C" in orig_name_ua:
+            conn_label = "Type-C - Type-C"
+            title_core = f"Кабель {conn_label} {power} PD 3.1 {length}"
+        else:
+            conn_label = "USB - Type-C"
+            title_core = f"Кабель {conn_label} {power} PD 3.1 {length}"
+
+        if color_uk:
+            title_core += f" {color_uk}"
+        title_ua = clean_title_punctuation(title_core) + f" ({article})"
+
+        new_params.append(("Тип", "Кабель"))
+        new_params.append(("Тип роз'єму", conn_label))
+        new_params.append(("Довжина кабелю", length))
+        new_params.append(("Потужність", power))
+        if color_uk:
+            new_params.append(("Колір", color_uk))
+        mat_raw = raw_params.get("Материал", "")
+        if mat_raw:
+            new_params.append(("Матеріал", MATERIAL_RU_TO_UK.get(mat_raw.lower(), mat_raw)))
+
+    elif cid == "63715":
+        if not vendor:
+            vendor = "Без бренду"
+        title_ua = f"Бездротові навушники A9 Pro Bluetooth ANC ENC з сенсорним екраном {color_uk or 'Білі'} ({article})"
+        title_ua = clean_title_punctuation(title_ua.replace(f" ({article})", "")) + f" ({article})"
+
+        new_params = [
+            ("Тип навушників", "Вакуумні"),
+            ("Тип підключення", "Бездротові"),
+            ("Інтерфейс під'єднання", "Bluetooth"),
+            ("Колір", color_uk or "Білий"),
+            ("Наявність активного шумозаглушення", "З активним шумозаглушенням"),
+            ("Мікрофон", "Вбудований"),
+            ("Матеріал амбушур", "Силікон"),
+            ("Діапазон частот навушників", "20 - 20000 Гц"),
+            ("Чутливість навушників", "105 дБ"),
+            ("Опір навушників", "32 Ом"),
+            ("Час автономної роботи", "до 5 год"),
+            ("Радіус дії", "10 м"),
+            ("Особливості", "Вологозахист, сенсорний екран на кейсі"),
+        ]
+
+    elif cid == "15010102":
+        if not vendor:
+            vendor = "Без бренду"
+        title_ua = f"Підігрівач дитячих пляшечок портативний бездротовий USB 2000 мА·год {color_uk or 'Білий'} ({article})"
+        new_params = [
+            ("Тип", "Підігрівач для пляшечок"),
+            ("Кількість пляшечок", "1"),
+            ("Час розігріву", "25 хв"),
+            ("Функції", "Підтримка температури, LED-дисплей"),
+            ("Живлення", "Акумулятор 2000 мА·год / USB"),
+            ("Колір", color_uk or "Білий"),
+        ]
+
+    elif cid == "15010107":
+        if not vendor:
+            vendor = "Philips AVENT"
+        title_ua = f"Змінна силіконова трубочка {vendor} з насадкою та грузиком для поїльника 200/300 мл ({article})"
+        new_params = [
+            ("Тип", "Трубочка для поїльника"),
+            ("Матеріал", "Силікон"),
+            ("Сумісність", "Philips Avent 200 мл / 300 мл"),
+            ("Особливості", "З насадкою та грузиком, у футлярі"),
+            ("Колір", "Прозорий"),
+        ]
+
+    else:
+        if not vendor:
+            vendor = "Без бренду"
+        title_ua = clean_title_punctuation(orig_name_ua) + f" ({article})"
+        for k, v in raw_params.items():
+            if k != "Состояние":
+                new_params.append((k, v))
+
+    return title_ua, vendor, article, new_params
+
+
+def call_gemini_text(orig_name: str, orig_desc: str, base_params: list[tuple[str, str]], article: str) -> dict | None:
+    if not GEMINI_API_KEY:
+        return None
+    url = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key={GEMINI_API_KEY}"
+    params_str = ", ".join(f"{k}: {v}" for k, v in base_params)
+    prompt = (
+        "Ти SEO-спеціаліст маркетплейсу Rozetka.com.ua. "
+        "Створи для товару українською мовою:\n"
+        "1) title_ua — за формулою: Тип товару Бренд Модель Колір Ключова характеристика (Артикул). "
+        "Без рекламних слів (акція, хіт, супер, у подарунок), без ком і тире (крім дефіса в моделі/кольорі), "
+        f"до 110 символів, в кінці обов'язково ({article}).\n"
+        "2) description_ua — чистий HTML-опис (<p>, <ul>, <li>, <b>) без емодзі, без посилань, "
+        "без згадки інших магазинів, лаконічно і переконливо описує переваги товару.\n\n"
+        f"Назва Prom: {orig_name}\n"
+        f"Характеристики: {params_str}\n"
+        f"Опис Prom: {orig_desc[:1500]}"
+    )
+    payload = {
+        "contents": [{"parts": [{"text": prompt}]}],
+        "generationConfig": {
+            "responseMimeType": "application/json",
+            "responseSchema": {
+                "type": "OBJECT",
+                "properties": {
+                    "title_ua": {"type": "STRING"},
+                    "description_ua": {"type": "STRING"},
+                },
+                "required": ["title_ua", "description_ua"],
+            },
+        },
+    }
+    req = urllib.request.Request(
+        url,
+        data=json.dumps(payload).encode("utf-8"),
+        headers={"Content-Type": "application/json"},
+        method="POST",
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=30) as resp:
+            res = json.loads(resp.read().decode("utf-8"))
+            txt = res["candidates"][0]["content"]["parts"][0]["text"]
+            data = json.loads(txt)
+            data["title_ua"] = clean_title_punctuation(data["title_ua"])
+            data["description_ua"] = clean_text(data["description_ua"])
+            return data
+    except Exception as e:
+        print(f"Gemini text warning: {e}")
+        return None
+
+
+def call_gemini_infographic(first_pic_url: str, title_ua: str, base_params: list[tuple[str, str]], out_path: str) -> bool:
+    """Генерує 2-ге фото з інфографікою (1-ше головне фото лишається чистим під модерацію Rozetka)."""
+    if not GEMINI_API_KEY or not first_pic_url:
+        return False
+    try:
+        img_req = urllib.request.Request(
+            first_pic_url,
+            headers={"User-Agent": "Mozilla/5.0 (compatible; Google-Agent; +https://developers.google.com/crawling/docs/crawlers-fetchers/google-agent)"},
+        )
+        with urllib.request.urlopen(img_req, timeout=20) as r:
+            img_b64 = base64.b64encode(r.read()).decode("ascii")
+            mime = r.headers.get("Content-Type", "image/jpeg").split(";")[0]
+    except Exception as e:
+        print(f"Image download warning ({first_pic_url}): {e}")
+        return False
+
+    highlights = ", ".join(f"{k}: {v}" for k, v in base_params[:4])
+    prompt = (
+        f"Create a clean, modern 1:1 square e-commerce infographic image in Ukrainian for the product: '{title_ua}'. "
+        f"Keep the exact product from the reference photo crisp and central on a clean light studio background. "
+        f"Add 3 minimalist, high-contrast Ukrainian callout badges/icons highlighting: {highlights}. "
+        f"Do not add price tags, watermarks, phone numbers, or promotional stickers."
+    )
+    url = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-image:generateContent?key={GEMINI_API_KEY}"
+    payload = {
+        "contents": [{
+            "parts": [
+                {"text": prompt},
+                {"inlineData": {"mimeType": mime, "data": img_b64}},
+            ]
+        }],
+        "generationConfig": {"responseModalities": ["IMAGE"]},
+    }
+    req = urllib.request.Request(
+        url,
+        data=json.dumps(payload).encode("utf-8"),
+        headers={"Content-Type": "application/json"},
+        method="POST",
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=60) as resp:
+            res = json.loads(resp.read().decode("utf-8"))
+            for part in res["candidates"][0]["content"]["parts"]:
+                if "inlineData" in part:
+                    os.makedirs(os.path.dirname(out_path), exist_ok=True)
+                    with open(out_path, "wb") as f:
+                        f.write(base64.b64decode(part["inlineData"]["data"]))
+                    return True
+    except Exception as e:
+        print(f"Gemini image warning: {e}")
+    return False
+
+
+def load_ai_cache() -> dict:
+    if os.path.exists(AI_CACHE_FILE):
+        try:
+            with open(AI_CACHE_FILE, "r", encoding="utf-8") as f:
+                return json.load(f)
+        except Exception:
+            pass
+    return {}
+
+
+def save_ai_cache(cache: dict) -> None:
+    with open(AI_CACHE_FILE, "w", encoding="utf-8") as f:
+        json.dump(cache, f, ensure_ascii=False, indent=2)
+
+
+def convert_feed(input_xml_path: str, output_xml_path: str, output_csv_path: str):
+    tree = ET.parse(input_xml_path)
+    src_root = tree.getroot()
+    src_shop = src_root.find("shop")
+
+    ai_cache = load_ai_cache()
+    ai_processed_now = 0
+
+    now_str = datetime.now().strftime("%Y-%m-%d %H:%M")
+    dst_root = ET.Element("yml_catalog", {"date": now_str})
+    dst_shop = ET.SubElement(dst_root, "shop")
+
+    ET.SubElement(dst_shop, "name").text = clean_text(src_shop.findtext("name") or "MalMag")
+    ET.SubElement(dst_shop, "company").text = clean_text(src_shop.findtext("company") or "MalMag")
+    ET.SubElement(dst_shop, "url").text = clean_text(src_shop.findtext("url") or "https://malmag.com.ua/")
+
+    dst_currencies = ET.SubElement(dst_shop, "currencies")
+    ET.SubElement(dst_currencies, "currency", {"id": "UAH", "rate": "1"})
+
+    src_offers = src_shop.findall("./offers/offer")
+    used_cat_ids = sorted({o.findtext("categoryId", "").strip() for o in src_offers if o.findtext("categoryId")})
+
+    dst_categories = ET.SubElement(dst_shop, "categories")
+    for cid in used_cat_ids:
+        cat_info = CATEGORY_MAP.get(cid)
+        cat_attrs = {"id": cid}
+        if cat_info:
+            if cat_info.get("rz_id"):
+                cat_attrs["rz_id"] = cat_info["rz_id"]
+            cat_name = cat_info["name"]
+        else:
+            cat_name = cid
+        ET.SubElement(dst_categories, "category", cat_attrs).text = cat_name
+
+    dst_offers = ET.SubElement(dst_shop, "offers")
+
+    csv_rows = []
+    seen_titles = set()
+
+    for src_offer in src_offers:
+        oid = re.sub(r"[^A-Za-z0-9_-]", "", src_offer.attrib.get("id", ""))
+        avail = src_offer.attrib.get("available", "true")
+        cid = src_offer.findtext("categoryId", "").strip()
+        price = src_offer.findtext("price", "0").strip()
+        old_price = src_offer.findtext("oldprice") or src_offer.findtext("price_old")
+        currency = src_offer.findtext("currencyId", "UAH").strip()
+        url = src_offer.findtext("url")
+
+        title_ua, vendor, article, new_params = build_rozetka_title_and_params(src_offer)
+        desc_ua = clean_text(src_offer.findtext("description_ua") or src_offer.findtext("description") or "")
+
+        orig_pics = []
+        for pic in src_offer.findall("picture"):
+            purl = (pic.text or "").strip()
+            if purl.startswith("http://"):
+                purl = "https://" + purl[7:]
+            if purl:
+                orig_pics.append(purl)
+
+        # AI-оптимізація тексту + генерація інфографіки (2-ге фото, 1-ше лишається чистим!)
+        cached = ai_cache.get(oid)
+        if not cached and GEMINI_API_KEY and ai_processed_now < MAX_AI_ITEMS_PER_RUN:
+            ai_text = call_gemini_text(title_ua, desc_ua, new_params, article)
+            info_path = os.path.join(IMAGES_DIR, f"{oid}_info.png")
+            has_info_img = False
+            if orig_pics:
+                has_info_img = call_gemini_infographic(orig_pics[0], title_ua, new_params, info_path)
+            if ai_text or has_info_img:
+                cached = {
+                    "title_ua": ai_text["title_ua"] if ai_text else title_ua,
+                    "description_ua": ai_text["description_ua"] if ai_text else desc_ua,
+                    "infographic": info_path if has_info_img else "",
+                }
+                ai_cache[oid] = cached
+                ai_processed_now += 1
+
+        if cached:
+            title_ua = cached.get("title_ua") or title_ua
+            desc_ua = cached.get("description_ua") or desc_ua
+
+        if title_ua in seen_titles:
+            title_ua = f"{title_ua} {oid}"
+        seen_titles.add(title_ua)
+
+        dst_offer = ET.SubElement(dst_offers, "offer", {"id": oid, "available": avail})
+        if url:
+            ET.SubElement(dst_offer, "url").text = url.strip()
+        ET.SubElement(dst_offer, "price").text = price
+        if old_price and float(old_price.replace(",", ".")) > float(price.replace(",", ".")):
+            ET.SubElement(dst_offer, "price_old").text = old_price.strip()
+        ET.SubElement(dst_offer, "currencyId").text = currency
+        ET.SubElement(dst_offer, "categoryId").text = cid
+
+        # Порядок фото: 1-ше — чисте з Prom (вимога Rozetka), 2-ге — інфографіка, далі інші з Prom
+        final_pics = []
+        if orig_pics:
+            final_pics.append(orig_pics[0])
+        info_file = (cached or {}).get("infographic", "")
+        if info_file and os.path.exists(info_file):
+            final_pics.append(f"https://raw.githubusercontent.com/{GITHUB_REPOSITORY}/main/{info_file}")
+        final_pics.extend(orig_pics[1:])
+        for purl in final_pics[:15]:
+            ET.SubElement(dst_offer, "picture").text = purl
+
+        ET.SubElement(dst_offer, "vendor").text = vendor
+        ET.SubElement(dst_offer, "article").text = article
+        stock_qty = src_offer.findtext("stock_quantity") or src_offer.findtext("quantity_in_stock")
+        if not stock_qty:
+            stock_qty = "10" if avail == "true" else "0"
+        ET.SubElement(dst_offer, "stock_quantity").text = str(stock_qty)
+        ET.SubElement(dst_offer, "state").text = "new"
+
+        ET.SubElement(dst_offer, "name").text = title_ua
+        ET.SubElement(dst_offer, "name_ua").text = title_ua
+
+        desc_ru = clean_text(src_offer.findtext("description") or desc_ua)
+        ET.SubElement(dst_offer, "description").text = f"__CDATA_START__{desc_ru}__CDATA_END__"
+        ET.SubElement(dst_offer, "description_ua").text = f"__CDATA_START__{desc_ua}__CDATA_END__"
+
+        for pname, pval in new_params:
+            p_el = ET.SubElement(dst_offer, "param", {"name": pname})
+            p_el.text = pval[:500]
+
+        csv_rows.append({
+            "ID": oid,
+            "Категорія (Rozetka)": CATEGORY_MAP.get(cid, {}).get("name", cid),
+            "Стара назва (Prom)": clean_text(src_offer.findtext("name_ua") or src_offer.findtext("name") or ""),
+            "Нова назва (Rozetka SEO)": title_ua,
+            "Vendor": vendor,
+            "Артикул": article,
+            "Ціна (UAH)": price,
+            "Залишок": stock_qty,
+            "Характеристики (Rozetka)": " | ".join(f"{k}: {v}" for k, v in new_params),
+        })
+
+    if ai_processed_now > 0:
+        save_ai_cache(ai_cache)
+
+    rough_xml = ET.tostring(dst_root, encoding="utf-8")
+    reparsed = minidom.parseString(rough_xml)
+    pretty_xml = reparsed.toprettyxml(indent="  ", encoding="utf-8").decode("utf-8")
+    pretty_xml = pretty_xml.replace("__CDATA_START__", "<![CDATA[").replace("__CDATA_END__", "]]>")
+
+    with open(output_xml_path, "w", encoding="utf-8") as f:
+        f.write(pretty_xml)
+
+    if output_csv_path and csv_rows:
+        with open(output_csv_path, "w", encoding="utf-8-sig", newline="") as f:
+            writer = csv.DictWriter(f, fieldnames=list(csv_rows[0].keys()), delimiter=";")
+            writer.writeheader()
+            writer.writerows(csv_rows)
+
+    print(f"Готово! Обработано товаров: {len(csv_rows)} (AI нових: {ai_processed_now})")
+
+
+if __name__ == "__main__":
+    os.makedirs("artifacts/file_generation/ttl=63d/intermediate", exist_ok=True)
+    os.makedirs("artifacts/file_generation/ttl=63d/output", exist_ok=True)
+    local_prom = "artifacts/file_generation/ttl=63d/intermediate/prom_feed.xml"
+
+    req = urllib.request.Request(
+        PROM_FEED_URL,
+        headers={
+            "User-Agent": "Mozilla/5.0 (compatible; Google-Agent; +https://developers.google.com/crawling/docs/crawlers-fetchers/google-agent)"
+        },
+    )
+    with urllib.request.urlopen(req, timeout=30) as resp:
+        with open(local_prom, "wb") as f:
+            f.write(resp.read())
+
+    convert_feed(
+        local_prom,
+        "artifacts/file_generation/ttl=63d/output/malmag_rozetka_ready.xml",
+        "artifacts/file_generation/ttl=63d/output/rozetka_titles_and_mapping.csv",
+    )
