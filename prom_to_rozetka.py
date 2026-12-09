@@ -3,6 +3,7 @@ import csv
 import json
 import os
 import re
+import urllib.error
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime
@@ -16,6 +17,8 @@ PROM_FEED_URL = os.environ.get(
 )
 
 GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
+GEMINI_TEXT_MODEL = os.environ.get("GEMINI_TEXT_MODEL", "gemini-3.5-flash-lite").strip()
+GEMINI_IMAGE_MODEL = os.environ.get("GEMINI_IMAGE_MODEL", "gemini-3.1-flash-lite-image").strip()
 GITHUB_REPOSITORY = os.environ.get("GITHUB_REPOSITORY", "tolyakovtun/malmag-rozetka-feed").strip()
 AI_CACHE_FILE = "ai_cache.json"
 IMAGES_DIR = "images"
@@ -237,10 +240,20 @@ def build_rozetka_title_and_params(offer: ET.Element) -> tuple[str, str, str, li
     return title_ua, vendor, article, new_params
 
 
+def format_http_error(e: Exception) -> str:
+    if isinstance(e, urllib.error.HTTPError):
+        try:
+            body = e.read().decode("utf-8", errors="replace").strip()
+            return f"HTTP {e.code}: {body[:300]}"
+        except Exception:
+            return f"HTTP {e.code}: {e.reason}"
+    return str(e)
+
+
 def call_gemini_text(orig_name: str, orig_desc: str, base_params: list[tuple[str, str]], article: str) -> dict | None:
     if not GEMINI_API_KEY:
         return None
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key={GEMINI_API_KEY}"
+    url = f"https://generativelanguage.googleapis.com/v1beta/models/{GEMINI_TEXT_MODEL}:generateContent?key={GEMINI_API_KEY}"
     params_str = ", ".join(f"{k}: {v}" for k, v in base_params)
     prompt = (
         "Ти SEO-спеціаліст маркетплейсу Rozetka.com.ua. "
@@ -283,14 +296,15 @@ def call_gemini_text(orig_name: str, orig_desc: str, base_params: list[tuple[str
             data["description_ua"] = clean_text(data["description_ua"])
             return data
     except Exception as e:
-        print(f"Gemini text warning: {e}")
+        print(f"Gemini text warning ({GEMINI_TEXT_MODEL}): {format_http_error(e)}")
         return None
 
 
-def call_gemini_infographic(first_pic_url: str, title_ua: str, base_params: list[tuple[str, str]], out_path: str) -> bool:
-    """Генерує 2-ге фото з інфографікою (1-ше головне фото лишається чистим під модерацію Rozetka)."""
+def call_gemini_infographic(first_pic_url: str, title_ua: str, base_params: list[tuple[str, str]], out_path: str) -> tuple[bool, bool]:
+    """Генерує 2-ге фото з інфографікою (1-ше головне фото лишається чистим під модерацію Rozetka).
+    Повертає (success, rate_limited_or_zero_quota)."""
     if not GEMINI_API_KEY or not first_pic_url:
-        return False
+        return False, False
     try:
         img_req = urllib.request.Request(
             first_pic_url,
@@ -301,7 +315,7 @@ def call_gemini_infographic(first_pic_url: str, title_ua: str, base_params: list
             mime = r.headers.get("Content-Type", "image/jpeg").split(";")[0]
     except Exception as e:
         print(f"Image download warning ({first_pic_url}): {e}")
-        return False
+        return False, False
 
     highlights = ", ".join(f"{k}: {v}" for k, v in base_params[:4])
     prompt = (
@@ -310,7 +324,7 @@ def call_gemini_infographic(first_pic_url: str, title_ua: str, base_params: list
         f"Add 3 minimalist, high-contrast Ukrainian callout badges/icons highlighting: {highlights}. "
         f"Do not add price tags, watermarks, phone numbers, or promotional stickers."
     )
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-image:generateContent?key={GEMINI_API_KEY}"
+    url = f"https://generativelanguage.googleapis.com/v1beta/models/{GEMINI_IMAGE_MODEL}:generateContent?key={GEMINI_API_KEY}"
     payload = {
         "contents": [{
             "parts": [
@@ -334,10 +348,14 @@ def call_gemini_infographic(first_pic_url: str, title_ua: str, base_params: list
                     os.makedirs(os.path.dirname(out_path), exist_ok=True)
                     with open(out_path, "wb") as f:
                         f.write(base64.b64decode(part["inlineData"]["data"]))
-                    return True
+                    return True, False
+    except urllib.error.HTTPError as e:
+        print(f"Gemini image warning ({GEMINI_IMAGE_MODEL}): {format_http_error(e)}")
+        if e.code == 429:
+            return False, True
     except Exception as e:
-        print(f"Gemini image warning: {e}")
-    return False
+        print(f"Gemini image warning ({GEMINI_IMAGE_MODEL}): {e}")
+    return False, False
 
 
 def load_ai_cache() -> dict:
@@ -362,6 +380,7 @@ def convert_feed(input_xml_path: str, output_xml_path: str, output_csv_path: str
 
     ai_cache = load_ai_cache()
     ai_processed_now = 0
+    images_disabled_for_run = False
 
     now_str = datetime.now().strftime("%Y-%m-%d %H:%M")
     dst_root = ET.Element("yml_catalog", {"date": now_str})
@@ -416,20 +435,35 @@ def convert_feed(input_xml_path: str, output_xml_path: str, output_csv_path: str
 
         # AI-оптимізація тексту + генерація інфографіки (2-ге фото, 1-ше лишається чистим!)
         cached = ai_cache.get(oid)
-        if not cached and GEMINI_API_KEY and ai_processed_now < MAX_AI_ITEMS_PER_RUN:
-            ai_text = call_gemini_text(title_ua, desc_ua, new_params, article)
-            info_path = os.path.join(IMAGES_DIR, f"{oid}_info.png")
-            has_info_img = False
-            if orig_pics:
-                has_info_img = call_gemini_infographic(orig_pics[0], title_ua, new_params, info_path)
-            if ai_text or has_info_img:
-                cached = {
-                    "title_ua": ai_text["title_ua"] if ai_text else title_ua,
-                    "description_ua": ai_text["description_ua"] if ai_text else desc_ua,
-                    "infographic": info_path if has_info_img else "",
-                }
-                ai_cache[oid] = cached
-                ai_processed_now += 1
+        if GEMINI_API_KEY and ai_processed_now < MAX_AI_ITEMS_PER_RUN:
+            need_text = not cached or not cached.get("title_ua")
+            need_img = (not cached or not cached.get("infographic")) and bool(orig_pics) and not images_disabled_for_run
+
+            if need_text or need_img:
+                ai_text = call_gemini_text(title_ua, desc_ua, new_params, article) if need_text else None
+                info_path = os.path.join(IMAGES_DIR, f"{oid}_info.png")
+                has_info_img = False
+                if need_img:
+                    has_info_img, hit_429 = call_gemini_infographic(orig_pics[0], (ai_text or {}).get("title_ua") or title_ua, new_params, info_path)
+                    if hit_429:
+                        images_disabled_for_run = True
+                        print("Gemini image 429 (ймовірно не підключений білінг для генерації фото) — пропускаємо решту зображень у цьому запуску.")
+
+                if ai_text or has_info_img:
+                    new_entry = dict(cached or {})
+                    if ai_text:
+                        new_entry["title_ua"] = ai_text["title_ua"]
+                        new_entry["description_ua"] = ai_text["description_ua"]
+                    else:
+                        new_entry.setdefault("title_ua", title_ua)
+                        new_entry.setdefault("description_ua", desc_ua)
+                    if has_info_img:
+                        new_entry["infographic"] = info_path
+                    else:
+                        new_entry.setdefault("infographic", "")
+                    ai_cache[oid] = new_entry
+                    cached = new_entry
+                    ai_processed_now += 1
 
         if cached:
             title_ua = cached.get("title_ua") or title_ua
