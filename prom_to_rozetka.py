@@ -116,7 +116,8 @@ def build_rozetka_title_and_params(offer: ET.Element) -> tuple[str, str, str, li
     # 1. Чехлы для телефонов (380230)
     if cid == "380230":
         compat_brand, compat_model = extract_phone_model(orig_name_ua, raw_params)
-        if not vendor:
+        # Samsung/Apple у полі vendor для неоригінальних чохлів — стоп-бренд на Rozetka
+        if not vendor or vendor.lower() in {"samsung", "apple"}:
             vendor = "Без бренду"
 
         mat_raw = raw_params.get("Материал", "Искусственная кожа")
