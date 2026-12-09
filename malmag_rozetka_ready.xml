@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<yml_catalog date="2026-12-09 15:02">
+<yml_catalog date="2026-12-09 15:12">
   <shop>
     <name>MalMag – магазин...</name>
     <company>1010937</company>
@@ -23,6 +23,7 @@
         <currencyId>UAH</currencyId>
         <categoryId>380230</categoryId>
         <picture>https://images.prom.ua/vMSmjiFcGR2zytLTIqqDdyJjIscnFFGV1ZOEhnfjhN4=/6327677461_kozhanyj-chehol-nakladka-dlya.jpg</picture>
+        <picture>https://raw.githubusercontent.com/tolyakovtun/malmag-rozetka-feed/main/images/2388102099_info.png</picture>
         <picture>https://images.prom.ua/WIlNlcTHSrVNSrtNxtu_CQVRwKGlN0jH0fZwRCN6bLQ=/6577663811_kozhanyj-chehol-nakladka-dlya.jpg</picture>
         <picture>https://images.prom.ua/4CS8gbFyJtI5MvVIQ2nh39ODKuozTe-GBbAlscx8t2E=/6577663817_kozhanyj-chehol-nakladka-dlya.jpg</picture>
         <picture>https://images.prom.ua/tG9QynX9HyCbYT4lveckDeNVYK5BoyeVVJ2KdhO49NE=/6577663802_kozhanyj-chehol-nakladka-dlya.jpg</picture>
@@ -66,6 +67,7 @@
         <currencyId>UAH</currencyId>
         <categoryId>380230</categoryId>
         <picture>https://images.prom.ua/Gvt11Y8keVyrK7dFLz4TWZwtk0GKa2S8izAxEWFGfWQ=/6327677467_kozhanyj-chehol-nakladka-dlya.jpg</picture>
+        <picture>https://raw.githubusercontent.com/tolyakovtun/malmag-rozetka-feed/main/images/2388102100_info.png</picture>
         <picture>https://images.prom.ua/BDc_1gQPQ7522kceWB7e9N-XOgX-ThMvCLRPgRUJN6o=/6577634374_kozhanyj-chehol-nakladka-dlya.jpg</picture>
         <picture>https://images.prom.ua/GmhOrKt8uAsbkGv6Bw-GmCMNt_exodXm6mmuHza0iQ8=/6577666346_kozhanyj-chehol-nakladka-dlya.jpg</picture>
         <picture>https://images.prom.ua/NYuZTjzlPRoroJW7Sg15q4DIVp46CPo_7Q9464YGF1g=/6577633363_kozhanyj-chehol-nakladka-dlya.jpg</picture>
@@ -74,8 +76,8 @@
         <article>S21 MagSafe</article>
         <stock_quantity>10</stock_quantity>
         <state>new</state>
-        <name>Чохол-накладка з екошкіри для Samsung Galaxy S21 з MagSafe Синій (S21 MagSafe)</name>
-        <name_ua>Чохол-накладка з екошкіри для Samsung Galaxy S21 з MagSafe Синій (S21 MagSafe)</name_ua>
+        <name>Чохол Samsung Galaxy S21 Синій з MagSafe (S21 MagSafe)</name>
+        <name_ua>Чохол Samsung Galaxy S21 Синій з MagSafe (S21 MagSafe)</name_ua>
         <description><![CDATA[&lt;div&gt;&lt;h2&gt; Кожаный чехол Premium для Samsung Galaxy S21&lt;/h2&gt;
 &lt;p&gt;&lt;strong&gt;Элегантность, надежность и статус в каждой детали&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;Представляем стильный и практичный аксессуар, который идеально сочетает в себе утонченный дизайн и бескомпромиссную защиту. Выполнен из &lt;strong&gt;высококачественной кожи&lt;/strong&gt;, этот чехол придает смартфону солидный вид, подчеркивая статус владельца как на деловой встрече, так и во время активного отдыха.&lt;/p&gt;
@@ -94,24 +96,7 @@
 &lt;p&gt;&lt;strong&gt; Идеальная эргономика:&lt;/strong&gt; Чехол легко надевается, не добавляет лишнего объема и обеспечивает свободный доступ ко всем портам и кнопкам.&lt;/p&gt;
 &lt;/li&gt;
 &lt;/ul&gt;&lt;/div&gt;]]></description>
-        <description_ua><![CDATA[&lt;div&gt;&lt;h2&gt; Шкіряний чохол Premium для Samsung Galaxy S21&lt;/h2&gt;
-&lt;p&gt;&lt;strong&gt;Елегантність, надійність та статус у кожній деталі&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Представляємо стильний та практичний аксесуар, який ідеально поєднує витончений дизайн та безкомпромісний захист. Виконаний із &lt;strong&gt;високоякісної шкіри&lt;/strong&gt;, цей чохол надає смартфону солідного вигляду, підкреслюючи статус власника як на діловій зустрічі, так і під час активного відпочинку.&lt;/p&gt;
-&lt;h3&gt; Ключові особливості:&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt; Вбудований магніт:&lt;/strong&gt; Забезпечує надійну фіксацію та зручність у використанні.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt; Захист камери:&lt;/strong&gt; Спеціальна конструкція бортиків запобігає прямому контакту лінз із поверхнями, захищаючи їх від подряпин.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;️ Протиударна надійність:&lt;/strong&gt; Гарантує захист від ударів та падінь, зберігаючи смартфон в ідеальному стані навіть у складних умовах.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt; Ідеальна ергономіка:&lt;/strong&gt; Чохол легко надягається, не додає зайвого об’єму та забезпечує вільний доступ до всіх портів і кнопок.&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ul&gt;&lt;/div&gt;]]></description_ua>
+        <description_ua><![CDATA[&lt;p&gt;&lt;b&gt;Шкіряний чохол Premium для Samsung Galaxy S21&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Стильний та практичний аксесуар ідеально поєднує витончений дизайн та безкомпромісний захист. Виконаний з високоякісної екошкіри, чохол надає смартфону солідного вигляду та підкреслює статус власника.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Ключові особливості:&lt;/b&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;b&gt;Вбудований магніт:&lt;/b&gt; забезпечує надійну фіксацію та підтримку бездротової зарядки.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Захист камери:&lt;/b&gt; спеціальна конструкція бортиків запобігає появі подряпин на лінзах.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Протиударна надійність:&lt;/b&gt; гарантує захист від ударів та падінь.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Ідеальна ергономіка:&lt;/b&gt; легкий у використанні, не додає зайвого об’єму та зберігає доступ до всіх портів.&lt;/li&gt;&lt;/ul&gt;]]></description_ua>
         <param name="Сумісний бренд">Samsung</param>
         <param name="Сумісна модель">Samsung Galaxy S21</param>
         <param name="Форм-фактор">Накладка</param>
@@ -126,6 +111,7 @@
         <currencyId>UAH</currencyId>
         <categoryId>380230</categoryId>
         <picture>https://images.prom.ua/A7hq2wEwr-8u-YZrnZi8tfvYUe_99Bkc45aCpXx_Jms=/7829387513_kozhanyj-chehol-nakladka-dlya.jpg</picture>
+        <picture>https://raw.githubusercontent.com/tolyakovtun/malmag-rozetka-feed/main/images/2388102101_info.png</picture>
         <picture>https://images.prom.ua/VmtmOPHHEeyaOw0DC1rh3jCIH5vaKzBbDvHDliRwR1A=/6327677477_kozhanyj-chehol-nakladka-dlya.jpg</picture>
         <picture>https://images.prom.ua/zeGfvznhA2JAyznxnyWgYuGTn2cC2o2UgDF0H9u-aDU=/6588502056_kozhanyj-chehol-nakladka-dlya.jpg</picture>
         <picture>https://images.prom.ua/tamplN84kPihC7HkjxsCzfA0nA-StRuOgStQE4u6MbU=/6588501791_kozhanyj-chehol-nakladka-dlya.jpg</picture>
@@ -134,8 +120,8 @@
         <article>S23 MagSafe</article>
         <stock_quantity>10</stock_quantity>
         <state>new</state>
-        <name>Чохол-накладка з екошкіри для Samsung Galaxy S23 з MagSafe Чорний (S23 MagSafe)</name>
-        <name_ua>Чохол-накладка з екошкіри для Samsung Galaxy S23 з MagSafe Чорний (S23 MagSafe)</name_ua>
+        <name>Чохол Samsung Galaxy S23 Чорний з MagSafe (S23 MagSafe)</name>
+        <name_ua>Чохол Samsung Galaxy S23 Чорний з MagSafe (S23 MagSafe)</name_ua>
         <description><![CDATA[&lt;div&gt;&lt;h1&gt; Кожаный чехол для Samsung Galaxy S23 с магнитной фиксацией&lt;/h1&gt;
 &lt;p&gt;&lt;strong&gt;Элегантность, защищающая ваши инвестиции.&lt;/strong&gt; Этот аксессуар идеально сочетает в себе утонченный дизайн и бескомпромиссную безопасность. Выполнен из высококачественной кожи, чехол подчеркивает статус владельца и надежно оберегает смартфон в любых условиях.&lt;/p&gt;
 &lt;h3&gt; Ключевые особенности:&lt;/h3&gt;
@@ -165,35 +151,7 @@
 &lt;p&gt;&lt;strong&gt;Универсальный стиль:&lt;/strong&gt; Подходит как для деловых встреч, так и для активного отдыха.&lt;/p&gt;
 &lt;/li&gt;
 &lt;/ol&gt;&lt;/div&gt;]]></description>
-        <description_ua><![CDATA[&lt;div&gt;&lt;h1&gt; Шкіряний чохол для Samsung Galaxy S23 із магнітною фіксацією&lt;/h1&gt;
-&lt;p&gt;&lt;strong&gt;Елегантність, що захищає ваші інвестиції.&lt;/strong&gt; Цей аксесуар ідеально поєднує витончений дизайн та безкомпромісну безпеку. Виконаний з високоякісної шкіри, чохол підкреслює статус власника та надійно оберігає смартфон у будь-яких умовах.&lt;/p&gt;
-&lt;h3&gt; Ключові особливості:&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt; Преміальні матеріали:&lt;/strong&gt; Якісна шкіра надає смартфону витонченого вигляду та приємна на дотик.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt; Магнітна фіксація:&lt;/strong&gt; Вбудований магніт забезпечує надійну посадку та стабільність пристрою.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt; Захист об'єктива:&lt;/strong&gt; Спеціальна конструкція бортиків запобігає контакту камери з поверхнями, захищаючи її від подряпин.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;️ Протиударні властивості:&lt;/strong&gt; Надійний захист від ударів та падінь навіть у найскладніших ситуаціях.&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt; Чому варто обрати саме цю модель?&lt;/h3&gt;
-&lt;ol start=&quot;1&quot;&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;Ідеальна посадка:&lt;/strong&gt; Чохол створений спеціально для Samsung Galaxy S23, забезпечуючи легкий доступ до всіх кнопок та портів.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;Без зайвого об'єму:&lt;/strong&gt; Тонкий профіль не додає масивності телефону, зберігаючи його ергономічність.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;Універсальний стиль:&lt;/strong&gt; Підходить як для ділових зустрічей, так і для активного відпочинку.&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ol&gt;&lt;/div&gt;]]></description_ua>
+        <description_ua><![CDATA[&lt;p&gt;&lt;b&gt;Шкіряний чохол для Samsung Galaxy S23 із магнітною фіксацією&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Елегантність, що захищає ваші інвестиції. Цей аксесуар ідеально поєднує витончений дизайн та безкомпромісну безпеку. Виконаний з високоякісної шкіри, чохол підкреслює статус власника та надійно оберігає смартфон у будь-яких умовах.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Ключові особливості:&lt;/b&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;b&gt;Преміальні матеріали:&lt;/b&gt; Якісна шкіра надає смартфону витонченого вигляду та приємна на дотик.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Магнітна фіксація:&lt;/b&gt; Вбудований магніт забезпечує надійну посадку та стабільність пристрою.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Захист об'єктива:&lt;/b&gt; Спеціальна конструкція бортиків запобігає контакту камери з поверхнями, захищаючи її від подряпин.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Протиударні властивості:&lt;/b&gt; Надійний захист від ударів та падінь навіть у найскладніших ситуаціях.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Чому варто обрати саме цю модель?&lt;/b&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;b&gt;Ідеальна посадка:&lt;/b&gt; Чохол створений спеціально для Samsung Galaxy S23, забезпечуючи легкий доступ до всіх кнопок та портів.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Без зайвого об'єму:&lt;/b&gt; Тонкий профіль не додає масивності телефону, зберігаючи його ергономічність.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Універсальний стиль:&lt;/b&gt; Підходить як для ділових зустрічей, так і для активного відпочинку.&lt;/li&gt;&lt;/ul&gt;]]></description_ua>
         <param name="Сумісний бренд">Samsung</param>
         <param name="Сумісна модель">Samsung Galaxy S23</param>
         <param name="Форм-фактор">Накладка</param>
@@ -208,6 +166,7 @@
         <currencyId>UAH</currencyId>
         <categoryId>380230</categoryId>
         <picture>https://images.prom.ua/R6uQt_5IEmiS_PizjDIuxTo1Ug-TLhQKK9DmfzA0GRI=/7829405038_kozhanyj-chehol-nakladka-dlya.jpg</picture>
+        <picture>https://raw.githubusercontent.com/tolyakovtun/malmag-rozetka-feed/main/images/2388102102_info.png</picture>
         <picture>https://images.prom.ua/u6JgZitlmXB6zD2KLp7KiIB5KSj4wWjy43NOh5w56B8=/7829433607_kozhanyj-chehol-nakladka-dlya.jpg</picture>
         <picture>https://images.prom.ua/N034rYFKl7Bpeozk1iUPnz3myVvjbUhoyBa0lsxWxuE=/7829434352_kozhanyj-chehol-nakladka-dlya.jpg</picture>
         <picture>https://images.prom.ua/CaUe-Nc57hrgkv0xD0pcCVcLxSg-3b88ckeyuJwk0zE=/6327677480_kozhanyj-chehol-nakladka-dlya.jpg</picture>
@@ -216,8 +175,8 @@
         <article>S21 FE MagSafe</article>
         <stock_quantity>10</stock_quantity>
         <state>new</state>
-        <name>Чохол-накладка з екошкіри для Samsung Galaxy S21 FE з MagSafe Чорний (S21 FE MagSafe)</name>
-        <name_ua>Чохол-накладка з екошкіри для Samsung Galaxy S21 FE з MagSafe Чорний (S21 FE MagSafe)</name_ua>
+        <name>Чохол Samsung Galaxy S21 FE Чорний з MagSafe (S21 FE MagSafe)</name>
+        <name_ua>Чохол Samsung Galaxy S21 FE Чорний з MagSafe (S21 FE MagSafe)</name_ua>
         <description><![CDATA[&lt;div&gt;&lt;h1&gt; Кожаный чехол для Samsung Galaxy S21 FE с магнитной фиксацией&lt;/h1&gt;
 &lt;p&gt;&lt;strong&gt;Вдохновляющая Элегантность. Защита, которой доверяют.&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;Представляем стильный и практичный аксессуар, созданный специально для вашего &lt;strong&gt;Samsung Galaxy S21 FE&lt;/strong&gt;. Этот чехол идеально сочетает в себе изящный дизайн и бескомпромиссную надежность.&lt;/p&gt;
@@ -275,63 +234,7 @@
 &lt;p&gt;&lt;strong&gt;Стиль:&lt;/strong&gt; Classic / Business.&lt;/p&gt;
 &lt;/li&gt;
 &lt;/ul&gt;&lt;/div&gt;]]></description>
-        <description_ua><![CDATA[&lt;div&gt;&lt;h1&gt; Шкіряний чохол для Samsung Galaxy S21 FE з магнітною фіксацією&lt;/h1&gt;
-&lt;p&gt;&lt;strong&gt;Елегантність, що надихає. Захист, якому довіряють.&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Представляємо стильний та практичний аксесуар, створений спеціально для вашого &lt;strong&gt;Samsung Galaxy S21 FE&lt;/strong&gt;. Цей чохол ідеально поєднує в собі витончений дизайн та безкомпромісну надійність.&lt;/p&gt;
-&lt;hr&gt;
-&lt;h3&gt; Ключові особливості:&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt; Преміальні матеріали:&lt;/strong&gt; Виконаний з високоякісної шкіри, що надає смартфону вишуканого вигляду та приємних тактильних відчуттів.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt; Вбудований магніт:&lt;/strong&gt; Забезпечує надійну фіксацію пристрою та сумісність з магнітними аксесуарами.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt; Захист об'єктива:&lt;/strong&gt; Спеціальна конструкція бортиків запобігає контакту камери з поверхнями, захищаючи лінзи від подряпин.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;️ Ударостійкість:&lt;/strong&gt; Гарантований захист від ударів та падінь, що зберігає ваш смартфон в ідеальному стані навіть у складних умовах.&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-&lt;hr&gt;
-&lt;h3&gt; Переваги для щоденного використання:&lt;/h3&gt;
-&lt;ol start=&quot;1&quot;&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;Тонкий профіль:&lt;/strong&gt; Чохол не додає зайвого об’єму, зберігаючи ергономічність вашого телефону.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;Повний доступ:&lt;/strong&gt; Всі порти, кнопки та динаміки залишаються легкодоступними завдяки точним технологічним вирізам.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;Універсальний стиль:&lt;/strong&gt; Підходить як для ділових зустрічей, підкреслюючи статус власника, так і для активного відпочинку.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;Комфортний монтаж:&lt;/strong&gt; Аксесуар легко надягається та знімається за лічені секунди.&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ol&gt;
-&lt;hr&gt;
-&lt;h3&gt;️ Інвестиція у довговічність вашого гаджета&lt;/h3&gt;
-&lt;p&gt;Вибираючи цей чохол для &lt;strong&gt;Samsung S21 FE&lt;/strong&gt;, ви робите ставку на якість. Він стане гармонійним доповненням вашого образу та надійним щитом для смартфона на довгі роки.&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;&lt;strong&gt;Ваш телефон заслуговує на найкраще. Довіртеся професійним аксесуарам!&lt;/strong&gt;&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;hr&gt;
-&lt;h3&gt; Характеристики:&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;Сумісність:&lt;/strong&gt; Samsung Galaxy S21 FE.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;Матеріал:&lt;/strong&gt; Якісна шкіра + термополіуретанова основа.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;Особливості:&lt;/strong&gt; Магнітна фіксація, захисний бортик для камери.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;Стиль:&lt;/strong&gt; Classic / Business.&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ul&gt;&lt;/div&gt;]]></description_ua>
+        <description_ua><![CDATA[&lt;p&gt;&lt;b&gt;Шкіряний чохол для Samsung Galaxy S21 FE з магнітною фіксацією&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Стильний та практичний аксесуар, створений спеціально для вашого смартфона. Ідеально поєднує в собі витончений дизайн та надійний захист.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;b&gt;Преміальні матеріали:&lt;/b&gt; Виготовлений з високоякісної шкіри для вишуканого вигляду та приємних тактильних відчуттів.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Вбудований магніт:&lt;/b&gt; Забезпечує надійну фіксацію та підтримку бездротової зарядки з магнітними аксесуарами.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Захист об'єктива:&lt;/b&gt; Спеціальні бортики запобігають появі подряпин на камери.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Тонкий профіль:&lt;/b&gt; Чохол не додає зайвого об’єму, зберігаючи ергономічність пристрою.&lt;/li&gt;&lt;/ul&gt;]]></description_ua>
         <param name="Сумісний бренд">Samsung</param>
         <param name="Сумісна модель">Samsung Galaxy S21 FE</param>
         <param name="Форм-фактор">Накладка</param>
@@ -346,6 +249,7 @@
         <currencyId>UAH</currencyId>
         <categoryId>380230</categoryId>
         <picture>https://images.prom.ua/7X6yWUUyF67mUPHGiHiT5En6nZJvcvpvVzigHXm_sd4=/7829413296_kozhanyj-chehol-nakladka-dlya.jpg</picture>
+        <picture>https://raw.githubusercontent.com/tolyakovtun/malmag-rozetka-feed/main/images/2388102103_info.png</picture>
         <picture>https://images.prom.ua/4CS8gbFyJtI5MvVIQ2nh39ODKuozTe-GBbAlscx8t2E=/6577663817_kozhanyj-chehol-nakladka-dlya.jpg</picture>
         <picture>https://images.prom.ua/WIlNlcTHSrVNSrtNxtu_CQVRwKGlN0jH0fZwRCN6bLQ=/6577663811_kozhanyj-chehol-nakladka-dlya.jpg</picture>
         <picture>https://images.prom.ua/Vn5lXVEu5C8lB8BxPDENcuuggdhA6FgH3sB98fzncVc=/6327677493_kozhanyj-chehol-nakladka-dlya.jpg</picture>
@@ -411,6 +315,7 @@
         <currencyId>UAH</currencyId>
         <categoryId>380230</categoryId>
         <picture>https://images.prom.ua/2U2kNsKF63MkOTl1N3AQHZMbbBpQvnDl53MmV3Zi72o=/7829410542_kozhanyj-chehol-nakladka-dlya.jpg</picture>
+        <picture>https://raw.githubusercontent.com/tolyakovtun/malmag-rozetka-feed/main/images/2388102104_info.png</picture>
         <picture>https://images.prom.ua/xMELmfxSGiKt171utgskCUa7IKERjVH1V-QvJtd7qco=/7829436574_kozhanyj-chehol-nakladka-dlya.jpg</picture>
         <picture>https://images.prom.ua/aD_QZ2aTrGTZFAsNQkO44SN86Xo25FExtyKnbkIIkKw=/7829439078_kozhanyj-chehol-nakladka-dlya.jpg</picture>
         <picture>https://images.prom.ua/JENXXM3CbkwfmQMDxNBtzpNHBWAhiojwncXK9RCTjcQ=/7829441604_kozhanyj-chehol-nakladka-dlya.jpg</picture>
@@ -419,8 +324,8 @@
         <article>S21 Ultra MagSafe</article>
         <stock_quantity>10</stock_quantity>
         <state>new</state>
-        <name>Чохол-накладка з екошкіри для Samsung Galaxy S21 Ultra з MagSafe Чорний (S21 Ultra MagSafe)</name>
-        <name_ua>Чохол-накладка з екошкіри для Samsung Galaxy S21 Ultra з MagSafe Чорний (S21 Ultra MagSafe)</name_ua>
+        <name>Чохол Samsung Galaxy S21 Ultra Чорний MagSafe (S21 Ultra MagSafe)</name>
+        <name_ua>Чохол Samsung Galaxy S21 Ultra Чорний MagSafe (S21 Ultra MagSafe)</name_ua>
         <description><![CDATA[&lt;div&gt;&lt;h2&gt; Кожаный чехол Premium Leather для Samsung Galaxy S21 Ultra&lt;/h2&gt;
 &lt;p&gt;&lt;strong&gt;Элегантность, статус и бескомпромиссная защита вашего смартфона.&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;Этот аксессуар создан для тех, кто не готов выбирать между стилем и безопасностью. Выполнен из высококачественной кожи, чехол придает вашему &lt;strong&gt;Samsung Galaxy S21 Ultra&lt;/strong&gt; изящного вида, идеально дополняя как деловой костюм, так и повседневный образ.&lt;/p&gt;
@@ -451,36 +356,7 @@
 &lt;p&gt;&lt;strong&gt;Универсальность:&lt;/strong&gt; Подходит как для активного отдыха, так и для офиса.&lt;/p&gt;
 &lt;/li&gt;
 &lt;/ol&gt;&lt;/div&gt;]]></description>
-        <description_ua><![CDATA[&lt;div&gt;&lt;h2&gt; Шкіряний чохол Premium Leather для Samsung Galaxy S21 Ultra&lt;/h2&gt;
-&lt;p&gt;&lt;strong&gt;Елегантність, статус та безкомпромісний захист вашого смартфона.&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Цей аксесуар створений для тих, хто не готовий обирати між стилем та безпекою. Виконаний з високоякісної шкіри, чохол надає вашому &lt;strong&gt;Samsung Galaxy S21 Ultra&lt;/strong&gt; витонченого вигляду, ідеально доповнюючи як діловий костюм, так і повсякденний образ.&lt;/p&gt;
-&lt;h3&gt; Головні особливості:&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt; Вбудований магніт:&lt;/strong&gt; Забезпечує надійну фіксацію пристрою та сумісність з магнітними аксесуарами.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt; Захист камери:&lt;/strong&gt; Спеціальна конструкція бортиків запобігає прямому контакту лінз із поверхнями, захищаючи їх від подряпин.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;️ Протиударні властивості:&lt;/strong&gt; Надійний захист від ударів та падінь навіть у складних умовах експлуатації.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt; Матеріали Luxury класу:&lt;/strong&gt; Якісна шкіра, яка з часом стає ще приємнішою на дотик і підкреслює статус власника.&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt; Зручність у деталях:&lt;/h3&gt;
-&lt;ol start=&quot;1&quot;&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;Ідеальна посадка:&lt;/strong&gt; Легко надівається та знімається, не додаючи зайвого об'єму вашому телефону.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;Вільний доступ:&lt;/strong&gt; Всі порти, кнопки та динаміки залишаються легкодоступними.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;Універсальність:&lt;/strong&gt; Підходить як для активного відпочинку, так і для офісу.&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ol&gt;&lt;/div&gt;]]></description_ua>
+        <description_ua><![CDATA[&lt;p&gt;&lt;b&gt;Елегантність, статус та безкомпромісний захист вашого смартфона.&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Цей аксесуар створений для тих, хто обирає стиль та безпеку. Виконаний з високоякісної шкіри, чохол надає витонченого вигляду та ідеально доповнює повсякденний образ.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;b&gt;Вбудований магніт:&lt;/b&gt; Забезпечує надійну фіксацію та сумісність з магнітними аксесуарами.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Захист камери:&lt;/b&gt; Спеціальна конструкція бортиків захищає лінзи від подряпин.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Протиударні властивості:&lt;/b&gt; Надійний захист від ударів та падінь.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Матеріали Luxury класу:&lt;/b&gt; Преміальна шкіра підкреслює статус власника.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Зручність у деталях:&lt;/b&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Ідеальна посадка без зайвого об'єму.&lt;/li&gt;&lt;li&gt;Вільний доступ до всіх портів і кнопок.&lt;/li&gt;&lt;/ul&gt;]]></description_ua>
         <param name="Сумісний бренд">Samsung</param>
         <param name="Сумісна модель">Samsung Galaxy S21 Ultra</param>
         <param name="Форм-фактор">Накладка</param>
@@ -496,6 +372,7 @@
         <currencyId>UAH</currencyId>
         <categoryId>380230</categoryId>
         <picture>https://images.prom.ua/UJcLXOUeMrNiZpeMmmDV3xaZ_hQaOhLSnQGQe-HgAww=/7829391659_kozhanyj-chehol-nakladka-dlya.jpg</picture>
+        <picture>https://raw.githubusercontent.com/tolyakovtun/malmag-rozetka-feed/main/images/2388102105_info.png</picture>
         <picture>https://images.prom.ua/WIlNlcTHSrVNSrtNxtu_CQVRwKGlN0jH0fZwRCN6bLQ=/6577663811_kozhanyj-chehol-nakladka-dlya.jpg</picture>
         <picture>https://images.prom.ua/tGgCWXEZTEYQZ80aZeiZsKYL_OkRbgVDSEIl3xHF5wc=/6577635470_kozhanyj-chehol-nakladka-dlya.jpg</picture>
         <picture>https://images.prom.ua/QRFEOF-DsJrgMu1xO-xSGm-wzUfk9GSaz1WpKl_mc24=/6327677574_kozhanyj-chehol-nakladka-dlya.jpg</picture>
@@ -543,6 +420,7 @@
         <currencyId>UAH</currencyId>
         <categoryId>380230</categoryId>
         <picture>https://images.prom.ua/dkWNuwWtODtrMTn7gk70RGFYOQHp8aiQmkp31EUtVSQ=/6327677582_kozhanyj-chehol-dlya.jpg</picture>
+        <picture>https://raw.githubusercontent.com/tolyakovtun/malmag-rozetka-feed/main/images/2388102107_info.png</picture>
         <picture>https://images.prom.ua/pZm6QBufLcz0aoVd52_F82DK77uf8IEU8BXnU-Eg7JQ=/6588591220_kozhanyj-chehol-dlya.jpg</picture>
         <picture>https://images.prom.ua/1zPDVe_7_Z4NTJFuPiJxjx_48JghNHTFy207r3smg4o=/6327677584_kozhanyj-chehol-dlya.jpg</picture>
         <picture>https://images.prom.ua/VmtmOPHHEeyaOw0DC1rh3jCIH5vaKzBbDvHDliRwR1A=/6327677477_kozhanyj-chehol-dlya.jpg</picture>
@@ -589,6 +467,7 @@
         <currencyId>UAH</currencyId>
         <categoryId>380230</categoryId>
         <picture>https://images.prom.ua/ulPJ0XrpQ4rS1TyeiUk9trYarrOTALsxP27YD55gt9Y=/7921993596_kozhanyj-chehol-nakladka-dlya.jpg</picture>
+        <picture>https://raw.githubusercontent.com/tolyakovtun/malmag-rozetka-feed/main/images/2504910382_info.png</picture>
         <picture>https://images.prom.ua/PfE-MANpXqsOfQtjgSYF_llz8MhW-d-bYwA6uIIdWvg=/6588466891_kozhanyj-chehol-nakladka-dlya.jpg</picture>
         <picture>https://images.prom.ua/wz9fX8roUil_AWPGcBaXp52slw1ZVFczw47f9QVa-S8=/6588466892_kozhanyj-chehol-nakladka-dlya.jpg</picture>
         <picture>https://images.prom.ua/UZnLpEtILMgspFtaIZr3USsi3hk1JhiyfMK3tdkpYSU=/6500431195_kozhanyj-chehol-nakladka-dlya.jpg</picture>
@@ -632,6 +511,7 @@
         <currencyId>UAH</currencyId>
         <categoryId>380230</categoryId>
         <picture>https://images.prom.ua/DwCDCN97ibb0XD0hS6kvpRDSOL7Rqu6cpXZ5Os9j_nE=/7922005786_kozhanyj-chehol-nakladka-dlya.jpg</picture>
+        <picture>https://raw.githubusercontent.com/tolyakovtun/malmag-rozetka-feed/main/images/2504919670_info.png</picture>
         <picture>https://images.prom.ua/WxK8tToH2lHMlsfGfan1J9iMB_BVOw2ZKlC85k-ZM3Y=/6588577693_kozhanyj-chehol-nakladka-dlya.jpg</picture>
         <picture>https://images.prom.ua/3pmW4oIvVP2QgqMPhdcJ9o5yEAUCJIpVIWut8ZB6A0A=/6588577845_kozhanyj-chehol-nakladka-dlya.jpg</picture>
         <picture>https://images.prom.ua/L93JKMiE5KLyfzwNOUvx6uSVR9GS4FHfAZq3y3H1MYU=/6500457065_kozhanyj-chehol-nakladka-dlya.jpg</picture>
@@ -640,8 +520,8 @@
         <article>S23 Ultra MagSafe</article>
         <stock_quantity>10</stock_quantity>
         <state>new</state>
-        <name>Чохол-накладка з екошкіри для Samsung Galaxy S23 Ultra з MagSafe Чорний (S23 Ultra MagSafe)</name>
-        <name_ua>Чохол-накладка з екошкіри для Samsung Galaxy S23 Ultra з MagSafe Чорний (S23 Ultra MagSafe)</name_ua>
+        <name>Чохол Samsung Galaxy S23 Ultra Чорний з MagSafe (S23 Ultra MagSafe)</name>
+        <name_ua>Чохол Samsung Galaxy S23 Ultra Чорний з MagSafe (S23 Ultra MagSafe)</name_ua>
         <description><![CDATA[&lt;div&gt;&lt;h2&gt; Чехол MagSafe для Samsung Galaxy S23 Ultra (Кожаная накладка)&lt;/h2&gt;
 &lt;p&gt;&lt;strong&gt;Элегантный дизайн, премиальные материалы и полная совместимость с MagSafe.&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;Подчеркните статус вашего флагмана! Этот роскошный черный чехол выполнен из качественной кожи, что придает смартфону утонченный вид и обеспечивает приятные тактильные ощущения. Благодаря встроенному магнитному кольцу вы получаете максимальное удобство при использовании беспроводной зарядки и автодержателей.&lt;/p&gt;
@@ -691,55 +571,7 @@
 &lt;/tr&gt;
 &lt;/tbody&gt;
 &lt;/table&gt;&lt;/div&gt;]]></description>
-        <description_ua><![CDATA[&lt;div&gt;&lt;h2&gt; Чохол MagSafe для Samsung Galaxy S23 Ultra (Шкіряна накладка)&lt;/h2&gt;
-&lt;p&gt;&lt;strong&gt;Елегантний дизайн, преміальні матеріали та повна сумісність із MagSafe.&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Підкресліть статус вашого флагмана! Цей розкішний чорний чохол виготовлений із якісної шкіри, що надає смартфону витонченого вигляду та забезпечує приємні тактильні відчуття. Завдяки вбудованому магнітному кільцю ви отримуєте максимальну зручність при використанні бездротової зарядки та автотримачів.&lt;/p&gt;
-&lt;h3&gt; Головні переваги моделі:&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt; Повна підтримка MagSafe:&lt;/strong&gt; Вбудовані потужні магніти забезпечують надійне зчеплення з бездротовими зарядними пристроями, магнітними автотримачами та підставками.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt; Преміальна еко-шкіра:&lt;/strong&gt; Високоякісне покриття не ковзає в руці, стійке до зносу, подряпин і відбитків пальців.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;️ Надійний захист 360°:&lt;/strong&gt; Чохол-накладка ефективно поглинає удари при падіннях та захищає корпус і камери вашого Samsung S23 Ultra від пошкоджень.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt; Точна посадка:&lt;/strong&gt; Усі вирізи під порти, динаміки, мікрофони та стилус &lt;strong&gt;S Pen&lt;/strong&gt; виконані з ідеальною точністю, а кнопки мають приємний чіткий відгук.&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt; Технічні характеристики:&lt;/h3&gt;
-&lt;table&gt;
-&lt;thead&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;strong&gt;Параметр&lt;/strong&gt;&lt;/td&gt;
-&lt;td&gt;&lt;strong&gt;Значення&lt;/strong&gt;&lt;/td&gt;
-&lt;/tr&gt;
-&lt;/thead&gt;
-&lt;tbody&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;strong&gt;Сумісність&lt;/strong&gt;&lt;/td&gt;
-&lt;td&gt;Samsung Galaxy S23 Ultra&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;strong&gt;Форм-фактор&lt;/strong&gt;&lt;/td&gt;
-&lt;td&gt;Накладка (Back Cover)&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;strong&gt;Матеріал&lt;/strong&gt;&lt;/td&gt;
-&lt;td&gt;Якісна шкіра + термополіуретан (TPU)&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;strong&gt;Особливості&lt;/strong&gt;&lt;/td&gt;
-&lt;td&gt;Вбудований магніт MagSafe&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;strong&gt;Колір&lt;/strong&gt;&lt;/td&gt;
-&lt;td&gt;Класичний Чорний (Black)&lt;/td&gt;
-&lt;/tr&gt;
-&lt;/tbody&gt;
-&lt;/table&gt;&lt;/div&gt;]]></description_ua>
+        <description_ua><![CDATA[&lt;p&gt;&lt;b&gt;Елегантний дизайн, преміальні матеріали та повна сумісність із MagSafe.&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Підкресліть статус вашого флагмана! Цей розкішний чорний чохол виготовлений із якісної екошкіри, що надає смартфону витонченого вигляду та забезпечує приємні тактильні відчуття. Завдяки вбудованому магнітному кільцю ви отримуєте максимальну зручність при використанні бездротової зарядки та автотримачів.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Головні переваги моделі:&lt;/b&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;b&gt;Повна підтримка MagSafe:&lt;/b&gt; Вбудовані потужні магніти забезпечують надійне зчеплення з бездротовими зарядними пристроями та магнітними автотримачами.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Преміальна екошкіра:&lt;/b&gt; Високоякісне покриття не ковзає в руці, стійке до зносу, подряпин і відбитків пальців.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Надійний захист:&lt;/b&gt; Чохол ефективно поглинає удари при падіннях та захищає корпус і камери від пошкоджень.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Точна посадка:&lt;/b&gt; Усі вирізи виконані з ідеальною точністю, а кнопки мають приємний чіткий відгук.&lt;/li&gt;&lt;/ul&gt;]]></description_ua>
         <param name="Сумісний бренд">Samsung</param>
         <param name="Сумісна модель">Samsung Galaxy S23 Ultra</param>
         <param name="Форм-фактор">Накладка</param>
