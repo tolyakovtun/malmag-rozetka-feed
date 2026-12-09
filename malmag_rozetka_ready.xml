@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<yml_catalog date="2026-12-09 13:42">
+<yml_catalog date="2026-12-09 13:57">
   <shop>
     <name>MalMag – магазин...</name>
     <company>1010937</company>
@@ -27,7 +27,7 @@
         <picture>https://images.prom.ua/4CS8gbFyJtI5MvVIQ2nh39ODKuozTe-GBbAlscx8t2E=/6577663817_kozhanyj-chehol-nakladka-dlya.jpg</picture>
         <picture>https://images.prom.ua/tG9QynX9HyCbYT4lveckDeNVYK5BoyeVVJ2KdhO49NE=/6577663802_kozhanyj-chehol-nakladka-dlya.jpg</picture>
         <picture>https://images.prom.ua/nYYFeW1QBHpfveSJZctjv6hHvXoX_W3_GiVCpuTQlz4=/6577633368_kozhanyj-chehol-nakladka-dlya.jpg</picture>
-        <vendor>Samsung</vendor>
+        <vendor>Без бренду</vendor>
         <article>S21 MagSafe</article>
         <stock_quantity>10</stock_quantity>
         <state>new</state>
@@ -87,7 +87,7 @@
         <picture>https://images.prom.ua/GmhOrKt8uAsbkGv6Bw-GmCMNt_exodXm6mmuHza0iQ8=/6577666346_kozhanyj-chehol-nakladka-dlya.jpg</picture>
         <picture>https://images.prom.ua/NYuZTjzlPRoroJW7Sg15q4DIVp46CPo_7Q9464YGF1g=/6577633363_kozhanyj-chehol-nakladka-dlya.jpg</picture>
         <picture>https://images.prom.ua/nYYFeW1QBHpfveSJZctjv6hHvXoX_W3_GiVCpuTQlz4=/6577633368_kozhanyj-chehol-nakladka-dlya.jpg</picture>
-        <vendor>Samsung</vendor>
+        <vendor>Без бренду</vendor>
         <article>S21 MagSafe</article>
         <stock_quantity>10</stock_quantity>
         <state>new</state>
@@ -147,7 +147,7 @@
         <picture>https://images.prom.ua/zeGfvznhA2JAyznxnyWgYuGTn2cC2o2UgDF0H9u-aDU=/6588502056_kozhanyj-chehol-nakladka-dlya.jpg</picture>
         <picture>https://images.prom.ua/tamplN84kPihC7HkjxsCzfA0nA-StRuOgStQE4u6MbU=/6588501791_kozhanyj-chehol-nakladka-dlya.jpg</picture>
         <picture>https://images.prom.ua/nYYFeW1QBHpfveSJZctjv6hHvXoX_W3_GiVCpuTQlz4=/6577633368_kozhanyj-chehol-nakladka-dlya.jpg</picture>
-        <vendor>Samsung</vendor>
+        <vendor>Без бренду</vendor>
         <article>S23 MagSafe</article>
         <stock_quantity>10</stock_quantity>
         <state>new</state>
@@ -229,7 +229,7 @@
         <picture>https://images.prom.ua/N034rYFKl7Bpeozk1iUPnz3myVvjbUhoyBa0lsxWxuE=/7829434352_kozhanyj-chehol-nakladka-dlya.jpg</picture>
         <picture>https://images.prom.ua/CaUe-Nc57hrgkv0xD0pcCVcLxSg-3b88ckeyuJwk0zE=/6327677480_kozhanyj-chehol-nakladka-dlya.jpg</picture>
         <picture>https://images.prom.ua/nYYFeW1QBHpfveSJZctjv6hHvXoX_W3_GiVCpuTQlz4=/6577633368_kozhanyj-chehol-nakladka-dlya.jpg</picture>
-        <vendor>Samsung</vendor>
+        <vendor>Без бренду</vendor>
         <article>S21 FE MagSafe</article>
         <stock_quantity>10</stock_quantity>
         <state>new</state>
@@ -367,7 +367,7 @@
         <picture>https://images.prom.ua/WIlNlcTHSrVNSrtNxtu_CQVRwKGlN0jH0fZwRCN6bLQ=/6577663811_kozhanyj-chehol-nakladka-dlya.jpg</picture>
         <picture>https://images.prom.ua/Vn5lXVEu5C8lB8BxPDENcuuggdhA6FgH3sB98fzncVc=/6327677493_kozhanyj-chehol-nakladka-dlya.jpg</picture>
         <picture>https://images.prom.ua/nYYFeW1QBHpfveSJZctjv6hHvXoX_W3_GiVCpuTQlz4=/6577633368_kozhanyj-chehol-nakladka-dlya.jpg</picture>
-        <vendor>Samsung</vendor>
+        <vendor>Без бренду</vendor>
         <article>S21 Plus</article>
         <stock_quantity>10</stock_quantity>
         <state>new</state>
@@ -471,7 +471,7 @@
         <picture>https://images.prom.ua/aD_QZ2aTrGTZFAsNQkO44SN86Xo25FExtyKnbkIIkKw=/7829439078_kozhanyj-chehol-nakladka-dlya.jpg</picture>
         <picture>https://images.prom.ua/JENXXM3CbkwfmQMDxNBtzpNHBWAhiojwncXK9RCTjcQ=/7829441604_kozhanyj-chehol-nakladka-dlya.jpg</picture>
         <picture>https://images.prom.ua/nYYFeW1QBHpfveSJZctjv6hHvXoX_W3_GiVCpuTQlz4=/6577633368_kozhanyj-chehol-nakladka-dlya.jpg</picture>
-        <vendor>Samsung</vendor>
+        <vendor>Без бренду</vendor>
         <article>S21 Ultra MagSafe</article>
         <stock_quantity>10</stock_quantity>
         <state>new</state>
@@ -556,7 +556,7 @@
         <picture>https://images.prom.ua/tGgCWXEZTEYQZ80aZeiZsKYL_OkRbgVDSEIl3xHF5wc=/6577635470_kozhanyj-chehol-nakladka-dlya.jpg</picture>
         <picture>https://images.prom.ua/QRFEOF-DsJrgMu1xO-xSGm-wzUfk9GSaz1WpKl_mc24=/6327677574_kozhanyj-chehol-nakladka-dlya.jpg</picture>
         <picture>https://images.prom.ua/nYYFeW1QBHpfveSJZctjv6hHvXoX_W3_GiVCpuTQlz4=/6577633368_kozhanyj-chehol-nakladka-dlya.jpg</picture>
-        <vendor>Samsung</vendor>
+        <vendor>Без бренду</vendor>
         <article>S24 MagSafe</article>
         <stock_quantity>10</stock_quantity>
         <state>new</state>
@@ -623,7 +623,7 @@
         <picture>https://images.prom.ua/1zPDVe_7_Z4NTJFuPiJxjx_48JghNHTFy207r3smg4o=/6327677584_kozhanyj-chehol-dlya.jpg</picture>
         <picture>https://images.prom.ua/VmtmOPHHEeyaOw0DC1rh3jCIH5vaKzBbDvHDliRwR1A=/6327677477_kozhanyj-chehol-dlya.jpg</picture>
         <picture>https://images.prom.ua/nYYFeW1QBHpfveSJZctjv6hHvXoX_W3_GiVCpuTQlz4=/6577633368_kozhanyj-chehol-dlya.jpg</picture>
-        <vendor>Samsung</vendor>
+        <vendor>Без бренду</vendor>
         <article>S24 MagSafe</article>
         <stock_quantity>10</stock_quantity>
         <state>new</state>
@@ -689,7 +689,7 @@
         <picture>https://images.prom.ua/wz9fX8roUil_AWPGcBaXp52slw1ZVFczw47f9QVa-S8=/6588466892_kozhanyj-chehol-nakladka-dlya.jpg</picture>
         <picture>https://images.prom.ua/UZnLpEtILMgspFtaIZr3USsi3hk1JhiyfMK3tdkpYSU=/6500431195_kozhanyj-chehol-nakladka-dlya.jpg</picture>
         <picture>https://images.prom.ua/nYYFeW1QBHpfveSJZctjv6hHvXoX_W3_GiVCpuTQlz4=/6577633368_kozhanyj-chehol-nakladka-dlya.jpg</picture>
-        <vendor>Samsung</vendor>
+        <vendor>Без бренду</vendor>
         <article>S22 MagSafe</article>
         <stock_quantity>10</stock_quantity>
         <state>new</state>
@@ -749,7 +749,7 @@
         <picture>https://images.prom.ua/3pmW4oIvVP2QgqMPhdcJ9o5yEAUCJIpVIWut8ZB6A0A=/6588577845_kozhanyj-chehol-nakladka-dlya.jpg</picture>
         <picture>https://images.prom.ua/L93JKMiE5KLyfzwNOUvx6uSVR9GS4FHfAZq3y3H1MYU=/6500457065_kozhanyj-chehol-nakladka-dlya.jpg</picture>
         <picture>https://images.prom.ua/nYYFeW1QBHpfveSJZctjv6hHvXoX_W3_GiVCpuTQlz4=/6577633368_kozhanyj-chehol-nakladka-dlya.jpg</picture>
-        <vendor>Samsung</vendor>
+        <vendor>Без бренду</vendor>
         <article>S23 Ultra MagSafe</article>
         <stock_quantity>10</stock_quantity>
         <state>new</state>
@@ -871,7 +871,7 @@
         <picture>https://images.prom.ua/bPXuuyMXRO4yiU8HIuTvGpRKSvbDhM9K55_Ddjh_Fnc=/6588575256_kozhanyj-chehol-nakladka-dlya.jpg</picture>
         <picture>https://images.prom.ua/SWNQIeWUg5_lFsAF0XK5jdX8zeC90GCvLhFbeQ45H3k=/6588539506_kozhanyj-chehol-nakladka-dlya.jpg</picture>
         <picture>https://images.prom.ua/nYYFeW1QBHpfveSJZctjv6hHvXoX_W3_GiVCpuTQlz4=/6577633368_kozhanyj-chehol-nakladka-dlya.jpg</picture>
-        <vendor>Samsung</vendor>
+        <vendor>Без бренду</vendor>
         <article>S23 Plus MagSafe</article>
         <stock_quantity>10</stock_quantity>
         <state>new</state>
@@ -1436,7 +1436,7 @@
         <picture>https://images.prom.ua/5myCgq43Vug5xoSGhghShxC-VZ71DE0vsfhr2atwFjM=/6577596935_kozhanyj-chehol-nakladka-dlya.jpg</picture>
         <picture>https://images.prom.ua/vBGIsMYYZjJCeeR8K2KxkYCsvPrB8VEyI0GoLeKleFs=/6577596938_kozhanyj-chehol-nakladka-dlya.jpg</picture>
         <picture>https://images.prom.ua/nYYFeW1QBHpfveSJZctjv6hHvXoX_W3_GiVCpuTQlz4=/6577633368_kozhanyj-chehol-nakladka-dlya.jpg</picture>
-        <vendor>Samsung</vendor>
+        <vendor>Без бренду</vendor>
         <article>S21 Ultra MagSafe</article>
         <stock_quantity>10</stock_quantity>
         <state>new</state>
@@ -1520,7 +1520,7 @@
         <picture>https://images.prom.ua/V-A6yPX1Yz4yt_gH9Yo7zkhzzwbtEoYhvcLJMh8ZW7s=/6577597710_kozhanyj-chehol-nakladka-dlya.jpg</picture>
         <picture>https://images.prom.ua/wnjoRH-l1rdrd_Q-tju6plaCxXJLfM4-ZyUKVLH8vyA=/6577597705_kozhanyj-chehol-nakladka-dlya.jpg</picture>
         <picture>https://images.prom.ua/nYYFeW1QBHpfveSJZctjv6hHvXoX_W3_GiVCpuTQlz4=/6577633368_kozhanyj-chehol-nakladka-dlya.jpg</picture>
-        <vendor>Samsung</vendor>
+        <vendor>Без бренду</vendor>
         <article>S21 Ultra MagSafe</article>
         <stock_quantity>10</stock_quantity>
         <state>new</state>
@@ -1604,7 +1604,7 @@
         <picture>https://images.prom.ua/Erb6Lgq3XVf_rbndQtkAfUPfWT89IZhw-oxKQKF4npU=/6588643018_kozhanyj-chehol-nakladka-dlya.jpg</picture>
         <picture>https://images.prom.ua/NYuZTjzlPRoroJW7Sg15q4DIVp46CPo_7Q9464YGF1g=/6577633363_kozhanyj-chehol-nakladka-dlya.jpg</picture>
         <picture>https://images.prom.ua/nYYFeW1QBHpfveSJZctjv6hHvXoX_W3_GiVCpuTQlz4=/6577633368_kozhanyj-chehol-nakladka-dlya.jpg</picture>
-        <vendor>Samsung</vendor>
+        <vendor>Без бренду</vendor>
         <article>S21 FE MagSafe</article>
         <stock_quantity>10</stock_quantity>
         <state>new</state>
@@ -1742,7 +1742,7 @@
         <picture>https://images.prom.ua/px-5RCJ__qCpwxY-4jOarG6HkcmSFV1KuwE1gZyf-4c=/6577636155_kozhanyj-chehol-nakladka-dlya.jpg</picture>
         <picture>https://images.prom.ua/8mjzO7L35xDmH9MT44iKaEA5vApVQ-wQs6CHNhBc3F0=/6577635239_kozhanyj-chehol-nakladka-dlya.jpg</picture>
         <picture>https://images.prom.ua/nYYFeW1QBHpfveSJZctjv6hHvXoX_W3_GiVCpuTQlz4=/6577633368_kozhanyj-chehol-nakladka-dlya.jpg</picture>
-        <vendor>Samsung</vendor>
+        <vendor>Без бренду</vendor>
         <article>S21 FE MagSafe</article>
         <stock_quantity>10</stock_quantity>
         <state>new</state>
@@ -1880,7 +1880,7 @@
         <picture>https://images.prom.ua/GmhOrKt8uAsbkGv6Bw-GmCMNt_exodXm6mmuHza0iQ8=/6577666346_kozhanyj-chehol-nakladka-dlya.jpg</picture>
         <picture>https://images.prom.ua/NYuZTjzlPRoroJW7Sg15q4DIVp46CPo_7Q9464YGF1g=/6577633363_kozhanyj-chehol-nakladka-dlya.jpg</picture>
         <picture>https://images.prom.ua/nYYFeW1QBHpfveSJZctjv6hHvXoX_W3_GiVCpuTQlz4=/6577633368_kozhanyj-chehol-nakladka-dlya.jpg</picture>
-        <vendor>Samsung</vendor>
+        <vendor>Без бренду</vendor>
         <article>S21 Plus</article>
         <stock_quantity>10</stock_quantity>
         <state>new</state>
@@ -1984,7 +1984,7 @@
         <picture>https://images.prom.ua/nZcfHa3bcgY7DPa46q88NX18UR4o81OKjSeYYYFs-9I=/6588602853_kozhanyj-chehol-nakladka-dlya.jpg</picture>
         <picture>https://images.prom.ua/l_rE6wECtI1lwnCmJ6LN7eF2jrm-xFIokXNRTrUML38=/6500431208_kozhanyj-chehol-nakladka-dlya.jpg</picture>
         <picture>https://images.prom.ua/nYYFeW1QBHpfveSJZctjv6hHvXoX_W3_GiVCpuTQlz4=/6577633368_kozhanyj-chehol-nakladka-dlya.jpg</picture>
-        <vendor>Samsung</vendor>
+        <vendor>Без бренду</vendor>
         <article>S22 Ultra MagSafe</article>
         <stock_quantity>10</stock_quantity>
         <state>new</state>
@@ -2106,7 +2106,7 @@
         <picture>https://images.prom.ua/PfE-MANpXqsOfQtjgSYF_llz8MhW-d-bYwA6uIIdWvg=/6588466891_kozhanyj-chehol-nakladka-dlya.jpg</picture>
         <picture>https://images.prom.ua/dy6M7f73pOB0mHttGdJBQTgsU-ImL944klD_O3A_Q0M=/6588500497_kozhanyj-chehol-nakladka-dlya.jpg</picture>
         <picture>https://images.prom.ua/nYYFeW1QBHpfveSJZctjv6hHvXoX_W3_GiVCpuTQlz4=/6577633368_kozhanyj-chehol-nakladka-dlya.jpg</picture>
-        <vendor>Samsung</vendor>
+        <vendor>Без бренду</vendor>
         <article>S22 Plus MagSafe</article>
         <stock_quantity>10</stock_quantity>
         <state>new</state>
@@ -2230,7 +2230,7 @@
         <picture>https://images.prom.ua/VHozM_Cyxc57H8FG2OdFaXB_9wTC9B30Ib0EaY7t9WI=/6588636059_kozhanyj-chehol-chehol-dlya.jpg</picture>
         <picture>https://images.prom.ua/99FQITsHSrNk4NouGWoXqD00Mtl9zSLPgCAI3mbt5Wc=/6988385297_kozhanyj-chehol-chehol-dlya.jpg</picture>
         <picture>https://images.prom.ua/vx2VfoY6H5toufJsCjHjELNMyUSz4PNc-006XFRGY68=/6988385301_kozhanyj-chehol-chehol-dlya.jpg</picture>
-        <vendor>Samsung</vendor>
+        <vendor>Без бренду</vendor>
         <article>S22 Ultra MagSafe</article>
         <stock_quantity>10</stock_quantity>
         <state>new</state>
@@ -2352,7 +2352,7 @@
         <picture>https://images.prom.ua/_20YHQ83zOGN6Lkpoxegr0LhbGqp-eyrCvTOihlrk14=/6588637245_kozhanyj-chehol-nakladka-dlya.jpg</picture>
         <picture>https://images.prom.ua/nYYFeW1QBHpfveSJZctjv6hHvXoX_W3_GiVCpuTQlz4=/6577633368_kozhanyj-chehol-nakladka-dlya.jpg</picture>
         <picture>https://images.prom.ua/rFuhsmjzQnx-wMJ_57iPC7FW9YVTwfhyUtPltocS_ZA=/7604178955_kozhanyj-chehol-nakladka-dlya.jpg</picture>
-        <vendor>Samsung</vendor>
+        <vendor>Без бренду</vendor>
         <article>S22 Ultra MagSafe</article>
         <stock_quantity>10</stock_quantity>
         <state>new</state>
@@ -2474,7 +2474,7 @@
         <picture>https://images.prom.ua/BDc_1gQPQ7522kceWB7e9N-XOgX-ThMvCLRPgRUJN6o=/6577634374_kozhanyj-chehol-nakladka-dlya.jpg</picture>
         <picture>https://images.prom.ua/NYuZTjzlPRoroJW7Sg15q4DIVp46CPo_7Q9464YGF1g=/6577633363_kozhanyj-chehol-nakladka-dlya.jpg</picture>
         <picture>https://images.prom.ua/nYYFeW1QBHpfveSJZctjv6hHvXoX_W3_GiVCpuTQlz4=/6577633368_kozhanyj-chehol-nakladka-dlya.jpg</picture>
-        <vendor>Samsung</vendor>
+        <vendor>Без бренду</vendor>
         <article>S22 Plus MagSafe</article>
         <stock_quantity>10</stock_quantity>
         <state>new</state>
@@ -2598,7 +2598,7 @@
         <picture>https://images.prom.ua/tGgCWXEZTEYQZ80aZeiZsKYL_OkRbgVDSEIl3xHF5wc=/6577635470_kozhanyj-chehol-nakladka-dlya.jpg</picture>
         <picture>https://images.prom.ua/8mjzO7L35xDmH9MT44iKaEA5vApVQ-wQs6CHNhBc3F0=/6577635239_kozhanyj-chehol-nakladka-dlya.jpg</picture>
         <picture>https://images.prom.ua/nYYFeW1QBHpfveSJZctjv6hHvXoX_W3_GiVCpuTQlz4=/6577633368_kozhanyj-chehol-nakladka-dlya.jpg</picture>
-        <vendor>Samsung</vendor>
+        <vendor>Без бренду</vendor>
         <article>S22 Plus MagSafe</article>
         <stock_quantity>10</stock_quantity>
         <state>new</state>
@@ -2721,7 +2721,7 @@
         <picture>https://images.prom.ua/Ep8qYWB__zA_NBTCbn7G06jeVTyiyyIb28bHmIJrmoI=/6588650913_kozhanyj-chehol-nakladka-dlya.jpg</picture>
         <picture>https://images.prom.ua/nYYFeW1QBHpfveSJZctjv6hHvXoX_W3_GiVCpuTQlz4=/6577633368_kozhanyj-chehol-nakladka-dlya.jpg</picture>
         <picture>https://images.prom.ua/zloAWFtq89RVDQ0AmJXXMrJrPZcDYXamuKIX9CwZyrI=/6643707911_kozhanyj-chehol-nakladka-dlya.jpg</picture>
-        <vendor>Samsung</vendor>
+        <vendor>Без бренду</vendor>
         <article>S22 MagSafe</article>
         <stock_quantity>10</stock_quantity>
         <state>new</state>
@@ -2777,7 +2777,7 @@
         <currencyId>UAH</currencyId>
         <categoryId>380230</categoryId>
         <picture>https://images.prom.ua/JQn0nHn3NITy4xayNMCrDnJEXNQm4BtptEgrucjIqq8=/6588912257_kozhanyj-chehol-nakladka-dlya.jpg</picture>
-        <vendor>Samsung</vendor>
+        <vendor>Без бренду</vendor>
         <article>S23 Plus MagSafe</article>
         <stock_quantity>10</stock_quantity>
         <state>new</state>
@@ -2901,7 +2901,7 @@
         <currencyId>UAH</currencyId>
         <categoryId>380230</categoryId>
         <picture>https://images.prom.ua/fwumYtB8g41v6lBenfYsT9DlzmDMS5CGeZGMiOWw-Vw=/7604178098_kozhanyj-chehol-nakladka-dlya.jpg</picture>
-        <vendor>Samsung</vendor>
+        <vendor>Без бренду</vendor>
         <article>S23 Ultra MagSafe</article>
         <stock_quantity>10</stock_quantity>
         <state>new</state>
@@ -3019,7 +3019,7 @@
         <currencyId>UAH</currencyId>
         <categoryId>380230</categoryId>
         <picture>https://images.prom.ua/p2f0k4ZT4WHCqWk4QWtWg3_X1L3_uN6woOUAYD__Zjs=/7604200971_kozhanyj-chehol-nakladka-dlya.jpg</picture>
-        <vendor>Samsung</vendor>
+        <vendor>Без бренду</vendor>
         <article>S23 Ultra MagSafe</article>
         <stock_quantity>10</stock_quantity>
         <state>new</state>
@@ -3142,7 +3142,7 @@
         <picture>https://images.prom.ua/pZm6QBufLcz0aoVd52_F82DK77uf8IEU8BXnU-Eg7JQ=/6588591220_kozhanyj-chehol-nakladka-dlya.jpg</picture>
         <picture>https://images.prom.ua/QRFEOF-DsJrgMu1xO-xSGm-wzUfk9GSaz1WpKl_mc24=/6327677574_kozhanyj-chehol-nakladka-dlya.jpg</picture>
         <picture>https://images.prom.ua/nYYFeW1QBHpfveSJZctjv6hHvXoX_W3_GiVCpuTQlz4=/6577633368_kozhanyj-chehol-nakladka-dlya.jpg</picture>
-        <vendor>Samsung</vendor>
+        <vendor>Без бренду</vendor>
         <article>S24 Plus MagSafe</article>
         <stock_quantity>10</stock_quantity>
         <state>new</state>
@@ -3229,7 +3229,7 @@
         <currencyId>UAH</currencyId>
         <categoryId>380230</categoryId>
         <picture>https://images.prom.ua/gBpcubLVVJOm6yBUYKCRSTjNZw_k4nW5hiOYHVOFVBw=/7333972202_kozhanyj-chehol-nakladka-dlya.jpg</picture>
-        <vendor>Samsung</vendor>
+        <vendor>Без бренду</vendor>
         <article>S24 Plus MagSafe</article>
         <stock_quantity>10</stock_quantity>
         <state>new</state>
@@ -3316,7 +3316,7 @@
         <currencyId>UAH</currencyId>
         <categoryId>380230</categoryId>
         <picture>https://images.prom.ua/q6obGUbF2wk0Amox-FNPFzxOCEUZgEmgTHSkZ0m-SHE=/7333976706_kozhanyj-chehol-nakladka-dlya.jpg</picture>
-        <vendor>Samsung</vendor>
+        <vendor>Без бренду</vendor>
         <article>S24 Plus MagSafe</article>
         <stock_quantity>10</stock_quantity>
         <state>new</state>
@@ -3407,7 +3407,7 @@
         <picture>https://images.prom.ua/3pmW4oIvVP2QgqMPhdcJ9o5yEAUCJIpVIWut8ZB6A0A=/6588577845_kozhanyj-chehol-nakladka-dlya.jpg</picture>
         <picture>https://images.prom.ua/Mj5rMh-val_dltxoh0ql7M3Q3HzrSZZpaYnE1Q0Tnqw=/6500457078_kozhanyj-chehol-nakladka-dlya.jpg</picture>
         <picture>https://images.prom.ua/nYYFeW1QBHpfveSJZctjv6hHvXoX_W3_GiVCpuTQlz4=/6577633368_kozhanyj-chehol-nakladka-dlya.jpg</picture>
-        <vendor>Samsung</vendor>
+        <vendor>Без бренду</vendor>
         <article>S24 MagSafe</article>
         <stock_quantity>10</stock_quantity>
         <state>new</state>
@@ -3538,7 +3538,7 @@
         <picture>https://images.prom.ua/LObY_nlHDVZteh1Tf0iCNcYoWIIOvWK__WNrIz4mRxs=/7333827385_kozhanyj-chehol-nakladka-dlya.jpg</picture>
         <picture>https://images.prom.ua/2Nz13luFTb-_iEHMV6xk1dzJ1cuuxmC-K9d_aml6KLw=/7333827383_kozhanyj-chehol-nakladka-dlya.jpg</picture>
         <picture>https://images.prom.ua/nYYFeW1QBHpfveSJZctjv6hHvXoX_W3_GiVCpuTQlz4=/6577633368_kozhanyj-chehol-nakladka-dlya.jpg</picture>
-        <vendor>Samsung</vendor>
+        <vendor>Без бренду</vendor>
         <article>S24 Ultra MagSafe</article>
         <stock_quantity>10</stock_quantity>
         <state>new</state>
@@ -3669,7 +3669,7 @@
         <picture>https://images.prom.ua/VtjUgoCBobK8R7tTN492RPveYLr47atq_J2_PiAubXU=/7333827891_kozhanyj-chehol-nakladka-dlya.jpg</picture>
         <picture>https://images.prom.ua/78My97g5LridZ-aYwn8HgeKy-SpgdqQjlO6uUTHHc6I=/6589001067_kozhanyj-chehol-nakladka-dlya.jpg</picture>
         <picture>https://images.prom.ua/nYYFeW1QBHpfveSJZctjv6hHvXoX_W3_GiVCpuTQlz4=/6577633368_kozhanyj-chehol-nakladka-dlya.jpg</picture>
-        <vendor>Samsung</vendor>
+        <vendor>Без бренду</vendor>
         <article>S24 Ultra MagSafe</article>
         <stock_quantity>10</stock_quantity>
         <state>new</state>
@@ -3799,7 +3799,7 @@
         <picture>https://images.prom.ua/SWNQIeWUg5_lFsAF0XK5jdX8zeC90GCvLhFbeQ45H3k=/6588539506_kozhanyj-chehol-nakladka-dlya.jpg</picture>
         <picture>https://images.prom.ua/QRFEOF-DsJrgMu1xO-xSGm-wzUfk9GSaz1WpKl_mc24=/6327677574_kozhanyj-chehol-nakladka-dlya.jpg</picture>
         <picture>https://images.prom.ua/8dx5aAyWvPHUzPxW0i2vunIBlCS064E3VMSgmVewUIg=/6327677577_kozhanyj-chehol-nakladka-dlya.jpg</picture>
-        <vendor>Samsung</vendor>
+        <vendor>Без бренду</vendor>
         <article>S25 MagSafe</article>
         <stock_quantity>10</stock_quantity>
         <state>new</state>
@@ -3929,7 +3929,7 @@
         <picture>https://images.prom.ua/WIlNlcTHSrVNSrtNxtu_CQVRwKGlN0jH0fZwRCN6bLQ=/6577663811_kozhanyj-chehol-nakladka-dlya.jpg</picture>
         <picture>https://images.prom.ua/8dx5aAyWvPHUzPxW0i2vunIBlCS064E3VMSgmVewUIg=/6327677577_kozhanyj-chehol-nakladka-dlya.jpg</picture>
         <picture>https://images.prom.ua/nYYFeW1QBHpfveSJZctjv6hHvXoX_W3_GiVCpuTQlz4=/6577633368_kozhanyj-chehol-nakladka-dlya.jpg</picture>
-        <vendor>Samsung</vendor>
+        <vendor>Без бренду</vendor>
         <article>S25 Plus MagSafe</article>
         <stock_quantity>10</stock_quantity>
         <state>new</state>
@@ -4574,7 +4574,7 @@
         <picture>https://images.prom.ua/tGgCWXEZTEYQZ80aZeiZsKYL_OkRbgVDSEIl3xHF5wc=/6577635470_kozhanyj-chehol-nakladka-dlya.jpg</picture>
         <picture>https://images.prom.ua/QRFEOF-DsJrgMu1xO-xSGm-wzUfk9GSaz1WpKl_mc24=/6327677574_kozhanyj-chehol-nakladka-dlya.jpg</picture>
         <picture>https://images.prom.ua/nYYFeW1QBHpfveSJZctjv6hHvXoX_W3_GiVCpuTQlz4=/6577633368_kozhanyj-chehol-nakladka-dlya.jpg</picture>
-        <vendor>Samsung</vendor>
+        <vendor>Без бренду</vendor>
         <article>S24 FE MagSafe</article>
         <stock_quantity>10</stock_quantity>
         <state>new</state>
@@ -4640,7 +4640,7 @@
         <picture>https://images.prom.ua/SWNQIeWUg5_lFsAF0XK5jdX8zeC90GCvLhFbeQ45H3k=/6588539506_kozhanyj-chehol-nakladka-dlya.jpg</picture>
         <picture>https://images.prom.ua/QRFEOF-DsJrgMu1xO-xSGm-wzUfk9GSaz1WpKl_mc24=/6327677574_kozhanyj-chehol-nakladka-dlya.jpg</picture>
         <picture>https://images.prom.ua/5tUx5fkYdXaQf_srWm7HbcD4aaKVE10yNli9CAJAFYQ=/7735965439_kozhanyj-chehol-nakladka-dlya.jpg</picture>
-        <vendor>Samsung</vendor>
+        <vendor>Без бренду</vendor>
         <article>S25 FE MagSafe</article>
         <stock_quantity>10</stock_quantity>
         <state>new</state>
@@ -4766,7 +4766,7 @@
         <currencyId>UAH</currencyId>
         <categoryId>380230</categoryId>
         <picture>https://images.prom.ua/G8TV8lL9r7sq0MxBIdKKAttUj8ujp-ai7vzviUC8hEU=/7676830337_kozhanyj-chehol-nakladka-dlya.jpg</picture>
-        <vendor>Samsung</vendor>
+        <vendor>Без бренду</vendor>
         <article>S22 MagSafe</article>
         <stock_quantity>10</stock_quantity>
         <state>new</state>
@@ -4940,7 +4940,7 @@
         <currencyId>UAH</currencyId>
         <categoryId>380230</categoryId>
         <picture>https://images.prom.ua/0z917by4z265p-xvG9JS1H6h9xGdW24F7qjgqel3dbY=/7690344522_kozhanyj-chehol-nakladka-dlya.jpg</picture>
-        <vendor>Samsung</vendor>
+        <vendor>Без бренду</vendor>
         <article>S26 Plus MagSafe</article>
         <stock_quantity>10</stock_quantity>
         <state>new</state>
@@ -5066,7 +5066,7 @@
         <currencyId>UAH</currencyId>
         <categoryId>380230</categoryId>
         <picture>https://images.prom.ua/fsfEdr7CmGI3ACQPawBFTxrgB1C1-xf1fr-k-UeSS88=/7690357990_kozhanyj-chehol-nakladka-dlya.jpg</picture>
-        <vendor>Samsung</vendor>
+        <vendor>Без бренду</vendor>
         <article>S26 Ultra MagSafe</article>
         <stock_quantity>10</stock_quantity>
         <state>new</state>
@@ -5196,7 +5196,7 @@
         <picture>https://images.prom.ua/yo5tbOHync5vgZ8KdUWmBO9TwMnb3-cQfEz_U-pT2RY=/7703430617_chehol-nakladka-dlya.jpg</picture>
         <picture>https://images.prom.ua/P5u3X3ArZA2dWPQBJzygLuT29pE4Rsjjep7Sin5eDMc=/7703430618_chehol-nakladka-dlya.jpg</picture>
         <picture>https://images.prom.ua/I-Ce4r8WDNhJ8A32VAm3JpwU7balexaooQlUa189qno=/7702012319_chehol-nakladka-dlya.jpg</picture>
-        <vendor>Samsung</vendor>
+        <vendor>Без бренду</vendor>
         <article>Galaxy S25</article>
         <stock_quantity>10</stock_quantity>
         <state>new</state>
@@ -5326,7 +5326,7 @@
         <picture>https://images.prom.ua/fvNSKI7S50LjKy5TNxxGUr1obWPamob_6mSBaObZqBc=/7702012339_chehol-nakladka-s.jpg</picture>
         <picture>https://images.prom.ua/41hpBzR7s03Cm96dAuKb9D0a4fY1A4-p8B7jaYD9zUk=/7702012345_chehol-nakladka-s.jpg</picture>
         <picture>https://images.prom.ua/I-Ce4r8WDNhJ8A32VAm3JpwU7balexaooQlUa189qno=/7702012319_chehol-nakladka-s.jpg</picture>
-        <vendor>Samsung</vendor>
+        <vendor>Без бренду</vendor>
         <article>Galaxy S25 Plus</article>
         <stock_quantity>10</stock_quantity>
         <state>new</state>
@@ -5456,7 +5456,7 @@
         <picture>https://images.prom.ua/P5u3X3ArZA2dWPQBJzygLuT29pE4Rsjjep7Sin5eDMc=/7703430618_chehol-nakladka-s.jpg</picture>
         <picture>https://images.prom.ua/zL6X7vpOTUaiBpQ4G1-GkRFHEepcmwbzbUXGibT8ZAw=/7702023099_chehol-nakladka-s.jpg</picture>
         <picture>https://images.prom.ua/I-Ce4r8WDNhJ8A32VAm3JpwU7balexaooQlUa189qno=/7702012319_chehol-nakladka-s.jpg</picture>
-        <vendor>Samsung</vendor>
+        <vendor>Без бренду</vendor>
         <article>Galaxy S25 Plus</article>
         <stock_quantity>10</stock_quantity>
         <state>new</state>
@@ -5586,7 +5586,7 @@
         <picture>https://images.prom.ua/I-Ce4r8WDNhJ8A32VAm3JpwU7balexaooQlUa189qno=/7702012319_chehol-nakladka-s.jpg</picture>
         <picture>https://images.prom.ua/cOlVkBrs9iswkXEsIqaWx6yz0ZwCrszwaMfJHOOOz6w=/7703430777_chehol-nakladka-s.jpg</picture>
         <picture>https://images.prom.ua/xqE1LeYHXmLxHdgsXDvtqt-RZ8racVb2HdnfjFYgnBk=/7703430778_chehol-nakladka-s.jpg</picture>
-        <vendor>Samsung</vendor>
+        <vendor>Без бренду</vendor>
         <article>Galaxy S25 Plus</article>
         <stock_quantity>10</stock_quantity>
         <state>new</state>
