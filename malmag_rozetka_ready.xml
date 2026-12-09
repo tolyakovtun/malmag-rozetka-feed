@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<yml_catalog date="2026-12-09 14:54">
+<yml_catalog date="2026-12-09 15:02">
   <shop>
     <name>MalMag – магазин...</name>
     <company>1010937</company>
@@ -31,8 +31,8 @@
         <article>S21 MagSafe</article>
         <stock_quantity>10</stock_quantity>
         <state>new</state>
-        <name>Чохол-накладка з екошкіри для Samsung Galaxy S21 з MagSafe Чорний (S21 MagSafe)</name>
-        <name_ua>Чохол-накладка з екошкіри для Samsung Galaxy S21 з MagSafe Чорний (S21 MagSafe)</name_ua>
+        <name>Чохол Samsung Galaxy S21 Чорний з MagSafe (S21 MagSafe)</name>
+        <name_ua>Чохол Samsung Galaxy S21 Чорний з MagSafe (S21 MagSafe)</name_ua>
         <description><![CDATA[&lt;div&gt;&lt;h2&gt; Кожаный чехол Premium для Samsung Galaxy S21&lt;/h2&gt;
 &lt;p&gt;&lt;strong&gt;Элегантность, надежность и статус в каждой детали&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;Представляем стильный и практичный аксессуар, который идеально сочетает в себе утонченный дизайн и бескомпромиссную защиту. Выполнен из &lt;strong&gt;высококачественной кожи&lt;/strong&gt;, этот чехол придает смартфону солидный вид, подчеркивая статус владельца как на деловой встрече, так и во время активного отдыха.&lt;/p&gt;
@@ -51,24 +51,7 @@
 &lt;p&gt;&lt;strong&gt; Идеальная эргономика:&lt;/strong&gt; Чехол легко надевается, не добавляет лишнего объема и обеспечивает свободный доступ ко всем портам и кнопкам.&lt;/p&gt;
 &lt;/li&gt;
 &lt;/ul&gt;&lt;/div&gt;]]></description>
-        <description_ua><![CDATA[&lt;div&gt;&lt;h2&gt; Шкіряний чохол Premium для Samsung Galaxy S21&lt;/h2&gt;
-&lt;p&gt;&lt;strong&gt;Елегантність, надійність та статус у кожній деталі&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Представляємо стильний та практичний аксесуар, який ідеально поєднує витончений дизайн та безкомпромісний захист. Виконаний із &lt;strong&gt;високоякісної шкіри&lt;/strong&gt;, цей чохол надає смартфону солідного вигляду, підкреслюючи статус власника як на діловій зустрічі, так і під час активного відпочинку.&lt;/p&gt;
-&lt;h3&gt; Ключові особливості:&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt; Вбудований магніт:&lt;/strong&gt; Забезпечує надійну фіксацію та зручність у використанні.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt; Захист камери:&lt;/strong&gt; Спеціальна конструкція бортиків запобігає прямому контакту лінз із поверхнями, захищаючи їх від подряпин.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;️ Протиударна надійність:&lt;/strong&gt; Гарантує захист від ударів та падінь, зберігаючи смартфон в ідеальному стані навіть у складних умовах.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt; Ідеальна ергономіка:&lt;/strong&gt; Чохол легко надягається, не додає зайвого об’єму та забезпечує вільний доступ до всіх портів і кнопок.&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ul&gt;&lt;/div&gt;]]></description_ua>
+        <description_ua><![CDATA[&lt;p&gt;&lt;b&gt;Шкіряний чохол Premium для Samsung Galaxy S21&lt;/b&gt; поєднує елегантний дизайн та надійний захист для вашого смартфона.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;b&gt;Вбудований магніт:&lt;/b&gt; Забезпечує ідеальну сумісність з аксесуарами MagSafe та швидку бездротову зарядку.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Захист камери:&lt;/b&gt; Підвищені бортики навколо блоку камер запобігають появі подряпин та потертостей.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Протиударна надійність:&lt;/b&gt; Високоякісна екошкіра ефективно пом'якшує удари у разі падінь.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Ідеальна ергономіка:&lt;/b&gt; Чохол точно повторює контури пристрою, не збільшує його в об'ємі та надає вільний доступ до всіх роз'ємів і кнопок.&lt;/li&gt;&lt;/ul&gt;]]></description_ua>
         <param name="Сумісний бренд">Samsung</param>
         <param name="Сумісна модель">Samsung Galaxy S21</param>
         <param name="Форм-фактор">Накладка</param>
@@ -371,8 +354,8 @@
         <article>S21 Plus</article>
         <stock_quantity>10</stock_quantity>
         <state>new</state>
-        <name>Чохол-накладка з екошкіри для Samsung Galaxy S21 Plus з MagSafe Чорний (S21 Plus)</name>
-        <name_ua>Чохол-накладка з екошкіри для Samsung Galaxy S21 Plus з MagSafe Чорний (S21 Plus)</name_ua>
+        <name>Чохол Samsung Galaxy S21 Plus Чорний з MagSafe (S21 Plus)</name>
+        <name_ua>Чохол Samsung Galaxy S21 Plus Чорний з MagSafe (S21 Plus)</name_ua>
         <description><![CDATA[&lt;div&gt;&lt;h1&gt; Кожаный чехол для Samsung Galaxy S21 PLUS с магнитной фиксацией&lt;/h1&gt;
 &lt;p&gt;&lt;strong&gt;Элегантность, стиль и бескомпромиссная защита в одном аксессуаре.&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;Представляем вашему вниманию премиальный чехол, разработанный специально для &lt;strong&gt;Samsung Galaxy S21 PLUS&lt;/strong&gt;. Это идеальный выбор для тех, кто стремится подчеркнуть статус своего смартфона, обеспечив ему максимальную безопасность.&lt;/p&gt;
@@ -413,46 +396,7 @@
 &lt;/blockquote&gt;
 &lt;hr&gt;
 &lt;p&gt;&lt;strong&gt;Доверьте только качественным аксессуарам — обеспечьте своему Samsung S21 PLUS защиту самого высокого уровня!&lt;/strong&gt;&lt;/p&gt;&lt;/div&gt;]]></description>
-        <description_ua><![CDATA[&lt;div&gt;&lt;h1&gt; Шкіряний чохол для Samsung Galaxy S21 PLUS із магнітною фіксацією&lt;/h1&gt;
-&lt;p&gt;&lt;strong&gt;Елегантність, стиль та безкомпромісний захист в одному аксесуарі.&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Представляємо вашій увазі преміальний чохол, розроблений спеціально для &lt;strong&gt;Samsung Galaxy S21 PLUS&lt;/strong&gt;. Це ідеальний вибір для тих, хто прагне підкреслити статус свого смартфона, забезпечивши йому максимальну безпеку.&lt;/p&gt;
-&lt;hr&gt;
-&lt;h3&gt; Головні переваги моделі:&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt; Преміальні матеріали:&lt;/strong&gt; Виконаний з високоякісної шкіри, чохол має витончений вигляд і приємний на дотик. Він гармонійно доповнить як діловий образ, так і повсякденний стиль.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt; Вбудований магніт:&lt;/strong&gt; Основна особливість моделі — потужний вбудований магніт, що гарантує надійну фіксацію та сумісність з магнітними аксесуарами.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt; Захист камери:&lt;/strong&gt; Спеціальна конструкція з піднятими бортиками запобігає прямому контакту об'єктивів із поверхнями, захищаючи камеру від подряпин.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;️ Протиударні властивості:&lt;/strong&gt; Чохол надійно захищає смартфон від ударів, падінь та пошкоджень навіть у найскладніших умовах експлуатації.&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-&lt;hr&gt;
-&lt;h3&gt; Комфорт у деталях:&lt;/h3&gt;
-&lt;ol start=&quot;1&quot;&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;Ідеальна посадка:&lt;/strong&gt; Аксесуар легко надягається та знімається, щільно прилягаючи до корпусу без зайвого об'єму.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;Повний доступ:&lt;/strong&gt; Точні вирізи забезпечують легкий доступ до всіх портів, кнопок та динаміків, не обмежуючи функціональність пристрою.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;Практичність:&lt;/strong&gt; Матеріал стійкий до зношування, зберігаючи ідеальний стан вашого смартфона протягом тривалого часу.&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ol&gt;
-&lt;hr&gt;
-&lt;h3&gt; Кому підійде цей чохол?&lt;/h3&gt;
-&lt;p&gt;Завдяки своєму універсальному дизайну, цей чохол ідеально підходить як для &lt;strong&gt;активного відпочинку&lt;/strong&gt;, так і для &lt;strong&gt;ділових зустрічей&lt;/strong&gt;. Він підкреслює статус власника та стає стильним доповненням до будь-якого образу.&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;&lt;strong&gt;Інвестуйте в безпеку!&lt;/strong&gt; Купуючи цей чохол для Samsung S21 PLUS, ви обираєте довговічність, надійність та бездоганний стиль.&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;hr&gt;
-&lt;p&gt;&lt;strong&gt;Довіряйте тільки якісним аксесуарам — забезпечте своєму Samsung S21 PLUS захист найвищого рівня!&lt;/strong&gt;&lt;/p&gt;&lt;/div&gt;]]></description_ua>
+        <description_ua><![CDATA[&lt;p&gt;&lt;b&gt;Шкіряний чохол для Samsung Galaxy S21 Plus із магнітною фіксацією&lt;/b&gt; поєднує в собі елегантність, стиль та безкомпромісний захист. Аксесуар створений спеціально для вашого смартфона та ідеально підкреслює його статус.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;b&gt;Преміальні матеріали:&lt;/b&gt; Високоякісна екошкіра має витончений вигляд та приємна на дотик.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Вбудований магніт:&lt;/b&gt; Забезпечує надійну фіксацію та повну сумісність з магнітними аксесуарами та бездротовою зарядкою.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Захист камери:&lt;/b&gt; Спеціальні підняті бортики ефективно захищають об'єктиви від подряпин.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Протиударні властивості:&lt;/b&gt; Конструкція надійно захищає смартфон від випадкових падінь та пошкоджень.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Повний доступ:&lt;/b&gt; Точні вирізи гарантують легкий доступ до всіх портів і кнопок.&lt;/li&gt;&lt;/ul&gt;]]></description_ua>
         <param name="Сумісний бренд">Samsung</param>
         <param name="Сумісна модель">Samsung Galaxy S21 Plus</param>
         <param name="Форм-фактор">Накладка</param>
@@ -560,8 +504,8 @@
         <article>S24 MagSafe</article>
         <stock_quantity>10</stock_quantity>
         <state>new</state>
-        <name>Чохол-накладка з екошкіри для Samsung Galaxy S24 з MagSafe Чорний (S24 MagSafe)</name>
-        <name_ua>Чохол-накладка з екошкіри для Samsung Galaxy S24 з MagSafe Чорний (S24 MagSafe)</name_ua>
+        <name>Чохол Samsung Galaxy S24 чорний з MagSafe (S24 MagSafe)</name>
+        <name_ua>Чохол Samsung Galaxy S24 чорний з MagSafe (S24 MagSafe)</name_ua>
         <description><![CDATA[&lt;div&gt;&lt;h3&gt;&lt;strong&gt;Кожаный чехол для Samsung Galaxy S24 со встроенным магнитом&lt;/strong&gt;&lt;/h3&gt;
 &lt;p&gt;&lt;strong&gt;Элегантность, защищающая ваши инвестиции&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;Представляем стильный и практичный аксессуар, который идеально сочетает в себе утонченный дизайн и бескомпромиссную защиту. Выполнен из качественной кожи, этот чехол добавляет смартфону статусного вида и подходит к любому вашему образу — от деловой встречи до активного отдыха.&lt;/p&gt;
@@ -583,27 +527,7 @@
 &lt;p&gt;&lt;strong&gt; Премиум материалы:&lt;/strong&gt; Качественная кожа устойчива к износу и приятна на ощупь.&lt;/p&gt;
 &lt;/li&gt;
 &lt;/ul&gt;&lt;/div&gt;]]></description>
-        <description_ua><![CDATA[&lt;div&gt;&lt;h3&gt;&lt;strong&gt;Шкіряний чохол для Samsung Galaxy S24 із вбудованим магнітом&lt;/strong&gt;&lt;/h3&gt;
-&lt;p&gt;&lt;strong&gt;Елегантність, що захищає ваші інвестиції&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Представляємо стильний та практичний аксесуар, який ідеально поєднує витончений дизайн та безкомпромісний захист. Виконаний з якісної шкіри, цей чохол додає смартфону статусного вигляду та підходить до будь-якого вашого образу — від ділової зустрічі до активного відпочинку.&lt;/p&gt;
-&lt;h3&gt; Чому варто обрати саме цей чохол?&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt; Магнітна фіксація:&lt;/strong&gt; Вбудований магніт забезпечує надійне прилягання та зручність у використанні.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;️ Захист 360°:&lt;/strong&gt; Гарантує безпеку при ударах та падіннях, зберігаючи смартфон в ідеальному стані.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt; Броня для камери:&lt;/strong&gt; Спеціальна конструкція бортиків запобігає контакту лінз із поверхнями, захищаючи їх від подряпин.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;️ Тонкий профіль:&lt;/strong&gt; Аксесуар легко надягається та не додає зайвого об'єму телефону, зберігаючи його ергономічність.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt; Преміум-матеріали:&lt;/strong&gt; Якісна шкіра стійка до зносу та приємна на дотик.&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ul&gt;&lt;/div&gt;]]></description_ua>
+        <description_ua><![CDATA[&lt;p&gt;&lt;b&gt;Елегантний чохол-накладка з екошкіри для Samsung Galaxy S24&lt;/b&gt; поєднує в собі витончений дизайн та надійний захист вашого смартфона.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;b&gt;Магнітна фіксація:&lt;/b&gt; Вбудовані магніти забезпечують ідеальну сумісність із аксесуарами MagSafe та швидку бездротову зарядку.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Захист камери та корпусу:&lt;/b&gt; Спеціальні бортики запобігають появі подряпин на лінзах та екрані при щоденному використанні.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Преміальні матеріали:&lt;/b&gt; Якісна штучна шкіра стійка до зносу, приємна на дотик і не ковзає в руках.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Тонкий профіль:&lt;/b&gt; Накладка щільно прилягає до телефону, не збільшуючи його габарити та зберігаючи ергономічність.&lt;/li&gt;&lt;/ul&gt;]]></description_ua>
         <param name="Сумісний бренд">Samsung</param>
         <param name="Сумісна модель">Samsung Galaxy S24</param>
         <param name="Форм-фактор">Накладка</param>
@@ -627,8 +551,8 @@
         <article>S24 MagSafe</article>
         <stock_quantity>10</stock_quantity>
         <state>new</state>
-        <name>Чохол-накладка з екошкіри для Samsung Galaxy S24 з MagSafe Темно-зелений (S24 MagSafe)</name>
-        <name_ua>Чохол-накладка з екошкіри для Samsung Galaxy S24 з MagSafe Темно-зелений (S24 MagSafe)</name_ua>
+        <name>Чохол Samsung Galaxy S24 Темно-зелений З MagSafe (S24 MagSafe)</name>
+        <name_ua>Чохол Samsung Galaxy S24 Темно-зелений З MagSafe (S24 MagSafe)</name_ua>
         <description><![CDATA[&lt;div&gt;&lt;h3&gt;&lt;strong&gt;Кожаный чехол для Samsung Galaxy S24 со встроенным магнитом&lt;/strong&gt;&lt;/h3&gt;
 &lt;p&gt;&lt;strong&gt;Элегантность, защищающая ваши инвестиции&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;Представляем стильный и практичный аксессуар, который идеально сочетает в себе утонченный дизайн и бескомпромиссную защиту. Выполнен из качественной кожи, этот чехол добавляет смартфону статусного вида и подходит к любому вашему образу — от деловой встречи до активного отдыха.&lt;/p&gt;
@@ -650,27 +574,7 @@
 &lt;p&gt;&lt;strong&gt; Премиум материалы:&lt;/strong&gt; Качественная кожа устойчива к износу и приятна на ощупь.&lt;/p&gt;
 &lt;/li&gt;
 &lt;/ul&gt;&lt;/div&gt;]]></description>
-        <description_ua><![CDATA[&lt;div&gt;&lt;h3&gt;&lt;strong&gt;Шкіряний чохол для Samsung Galaxy S24 із вбудованим магнітом&lt;/strong&gt;&lt;/h3&gt;
-&lt;p&gt;&lt;strong&gt;Елегантність, що захищає ваші інвестиції&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Представляємо стильний та практичний аксесуар, який ідеально поєднує витончений дизайн та безкомпромісний захист. Виконаний з якісної шкіри, цей чохол додає смартфону статусного вигляду та підходить до будь-якого вашого образу — від ділової зустрічі до активного відпочинку.&lt;/p&gt;
-&lt;h3&gt; Чому варто обрати саме цей чохол?&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt; Магнітна фіксація:&lt;/strong&gt; Вбудований магніт забезпечує надійне прилягання та зручність у використанні.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;️ Захист 360°:&lt;/strong&gt; Гарантує безпеку при ударах та падіннях, зберігаючи смартфон в ідеальному стані.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt; Броня для камери:&lt;/strong&gt; Спеціальна конструкція бортиків запобігає контакту лінз із поверхнями, захищаючи їх від подряпин.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;️ Тонкий профіль:&lt;/strong&gt; Аксесуар легко надягається та не додає зайвого об'єму телефону, зберігаючи його ергономічність.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt; Преміум-матеріали:&lt;/strong&gt; Якісна шкіра стійка до зносу та приємна на дотик.&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ul&gt;&lt;/div&gt;]]></description_ua>
+        <description_ua><![CDATA[&lt;p&gt;&lt;b&gt;Шкіряний чохол для Samsung Galaxy S24 із вбудованим магнітом&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Представляємо стильний та практичний аксесуар, який ідеально поєднує витончений дизайн та безкомпромісний захист. Виконаний з якісної екошкіри, цей чохол додає смартфону статусного вигляду та підходить до будь-якого вашого образу.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Переваги моделі:&lt;/b&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;b&gt;Магнітна фіксація:&lt;/b&gt; Вбудований магніт забезпечує надійне прилягання та зручність у використанні, а також підтримку бездротової зарядки.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Захист 360:&lt;/b&gt; Гарантує безпеку при ударах та падіннях, зберігаючи смартфон в ідеальному стані.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Захист камери:&lt;/b&gt; Спеціальна конструкція запобігає контакту лінз із поверхнями, захищаючи їх від подряпин.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Тонкий профіль:&lt;/b&gt; Аксесуар легко надягається та не додає зайвого об'єму телефону, зберігаючи його ергономічність.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Преміумматеріали:&lt;/b&gt; Якісна штучна шкіра стійка до зносу та приємна на дотик.&lt;/li&gt;&lt;/ul&gt;]]></description_ua>
         <param name="Сумісний бренд">Samsung</param>
         <param name="Сумісна модель">Samsung Galaxy S24</param>
         <param name="Форм-фактор">Накладка</param>
@@ -693,8 +597,8 @@
         <article>S22 MagSafe</article>
         <stock_quantity>10</stock_quantity>
         <state>new</state>
-        <name>Чохол-накладка з екошкіри для Samsung Galaxy S22 з MagSafe Чорний (S22 MagSafe)</name>
-        <name_ua>Чохол-накладка з екошкіри для Samsung Galaxy S22 з MagSafe Чорний (S22 MagSafe)</name_ua>
+        <name>Чохол Samsung Galaxy S22 Чорний з MagSafe (S22 MagSafe)</name>
+        <name_ua>Чохол Samsung Galaxy S22 Чорний з MagSafe (S22 MagSafe)</name_ua>
         <description><![CDATA[&lt;div&gt;&lt;h2&gt; Кожаный чехол для Samsung Galaxy S22: Элегантность и Бескомпромиссная Защита&lt;/h2&gt;
 &lt;p&gt;Подчеркните статус своего смартфона с помощью стильного аксессуара, который сочетает в себе утонченный дизайн и передовые защитные технологии. Выполнен из &lt;strong&gt;качественной кожи&lt;/strong&gt;, этот чехол станет идеальным дополнением как к деловому костюму, так и к повседневному образу.&lt;/p&gt;
 &lt;hr&gt;
@@ -713,24 +617,7 @@
 &lt;p&gt;&lt;strong&gt; Идеальная посадка:&lt;/strong&gt; Чехол точно повторяет контуры Samsung Galaxy S22, не добавляя лишнего объема.&lt;/p&gt;
 &lt;/li&gt;
 &lt;/ul&gt;&lt;/div&gt;]]></description>
-        <description_ua><![CDATA[&lt;div&gt;&lt;h2&gt; Шкіряний чохол для Samsung Galaxy S22: Елегантність та Безкомпромісний Захист&lt;/h2&gt;
-&lt;p&gt;Підкресліть статус свого смартфона за допомогою стильного аксесуара, який поєднує витончений дизайн та передові захисні технології. Виконаний із &lt;strong&gt;якісної шкіри&lt;/strong&gt;, цей чохол стане ідеальним доповненням як до ділового костюма, так і до повсякденного образу.&lt;/p&gt;
-&lt;hr&gt;
-&lt;h3&gt; Ключові особливості:&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt; Вбудований магніт:&lt;/strong&gt; Забезпечує надійну фіксацію пристрою та сумісність із магнітними аксесуарами.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;️ Посилений захист камери:&lt;/strong&gt; Спеціальна конструкція бортиків запобігає контакту лінз із поверхнями, захищаючи їх від подряпин.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt; Преміальний матеріал:&lt;/strong&gt; Якісна шкіра дарує приємні тактильні відчуття та тривалий термін служби.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt; Ідеальна посадка:&lt;/strong&gt; Чохол точно повторює контури Samsung Galaxy S22, не додаючи зайвого об’єму.&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ul&gt;&lt;/div&gt;]]></description_ua>
+        <description_ua><![CDATA[&lt;p&gt;&lt;b&gt;Шкіряний чохол для Samsung Galaxy S22&lt;/b&gt; поєднує елегантний дизайн та надійний захист вашого смартфона. Виготовлений із якісної штучної шкіри, аксесуар забезпечує приємні тактильні відчуття та довговічність.&lt;/p&gt;&lt;p&gt;Основні переваги:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;b&gt;Вбудований MagSafe:&lt;/b&gt; надійна фіксація та зручне використання магнітних аксесуарів і бездротової зарядки.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Захист камери:&lt;/b&gt; спеціальні бортики запобігають появі подряпин на лінзах.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Ідеальна посадка:&lt;/b&gt; чохол точно повторює контури пристрою, не роблячи його масивним.&lt;/li&gt;&lt;/ul&gt;]]></description_ua>
         <param name="Сумісний бренд">Samsung</param>
         <param name="Сумісна модель">Samsung Galaxy S22</param>
         <param name="Форм-фактор">Накладка</param>
@@ -875,8 +762,8 @@
         <article>S23 Plus MagSafe</article>
         <stock_quantity>10</stock_quantity>
         <state>new</state>
-        <name>Чохол-накладка з екошкіри для Samsung Galaxy S23 Plus з MagSafe Чорний (S23 Plus MagSafe)</name>
-        <name_ua>Чохол-накладка з екошкіри для Samsung Galaxy S23 Plus з MagSafe Чорний (S23 Plus MagSafe)</name_ua>
+        <name>Чохол Samsung Galaxy S23 Plus екошкіра Чорний Магнітний з MagSafe (S23 Plus MagSafe)</name>
+        <name_ua>Чохол Samsung Galaxy S23 Plus екошкіра Чорний Магнітний з MagSafe (S23 Plus MagSafe)</name_ua>
         <description><![CDATA[&lt;div&gt;&lt;h2&gt; Кожаный чехол-накладка из MagSafe для Samsung Galaxy S23 Plus (Черный)&lt;/h2&gt;
 &lt;p&gt;&lt;strong&gt;Элегантный стиль, премиальные материалы и полная функциональность MagSafe.&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;Ищете идеальную защиту для вашего &lt;strong&gt;Samsung Galaxy S23 Plus&lt;/strong&gt;, который подчеркнет статус устройства? Этот кожаный чехол-накладка сочетает в себе классическую эстетику, надежную защиту от падений и удобство быстрой беспроводной зарядки.&lt;/p&gt;
@@ -929,58 +816,7 @@
 &lt;/tr&gt;
 &lt;/tbody&gt;
 &lt;/table&gt;&lt;/div&gt;]]></description>
-        <description_ua><![CDATA[&lt;div&gt;&lt;h2&gt; Шкіряний чохол-накладка з MagSafe для Samsung Galaxy S23 Plus (Чорний)&lt;/h2&gt;
-&lt;p&gt;&lt;strong&gt;Елегантний стиль, преміальні матеріали та повна функціональність MagSafe.&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Шукаєте ідеальний захист для вашого &lt;strong&gt;Samsung Galaxy S23 Plus&lt;/strong&gt;, який підкреслить статус пристрою? Цей шкіряний чохол-накладка поєднує в собі класичну естетику, надійний захист від падінь та зручність швидкої бездротової зарядки.&lt;/p&gt;
-&lt;h3&gt; Ключові переваги:&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt; Технологія MagSafe:&lt;/strong&gt; Вбудований потужний магніт забезпечує точне сполучення з бездротовими зарядними пристроями MagSafe та надійну фіксацію на автомобільних тримачах.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt; Преміальна еко-шкіра:&lt;/strong&gt; Приємна на дотик фактура виглядає солідно, не ковзає в руці та стійка до зношування і відбитків пальців.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;️ Повний захист 360°:&lt;/strong&gt; Надійно захищає корпус від подряпин, потертостей та ударів при випадкових падіннях.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt; Захист камери та екрана:&lt;/strong&gt; Спеціальні підняті бортики запобігають контакту лінз та дисплея з поверхнею столу.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt; Точна посадка:&lt;/strong&gt; Усі вирізи під роз'єми, динаміки та дублікатори кнопок виконані з максимальною точністю для комфортного щоденного використання.&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt; Характеристики:&lt;/h3&gt;
-&lt;table&gt;
-&lt;thead&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;strong&gt;Параметр&lt;/strong&gt;&lt;/td&gt;
-&lt;td&gt;&lt;strong&gt;Значення&lt;/strong&gt;&lt;/td&gt;
-&lt;/tr&gt;
-&lt;/thead&gt;
-&lt;tbody&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;strong&gt;Сумісність&lt;/strong&gt;&lt;/td&gt;
-&lt;td&gt;Samsung Galaxy S23 Plus (S23+)&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;strong&gt;Форм-фактор&lt;/strong&gt;&lt;/td&gt;
-&lt;td&gt;Накладка (Бампер)&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;strong&gt;Матеріал&lt;/strong&gt;&lt;/td&gt;
-&lt;td&gt;Якісна еко-шкіра + термополіуретан (TPU)&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;strong&gt;Особливості&lt;/strong&gt;&lt;/td&gt;
-&lt;td&gt;Вбудований магніт MagSafe&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;strong&gt;Колір&lt;/strong&gt;&lt;/td&gt;
-&lt;td&gt;Класичний Чорний (Black)&lt;/td&gt;
-&lt;/tr&gt;
-&lt;/tbody&gt;
-&lt;/table&gt;&lt;/div&gt;]]></description_ua>
+        <description_ua><![CDATA[&lt;p&gt;&lt;b&gt;Елегантний стиль, преміальні матеріали та повна функціональність MagSafe.&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Цей шкіряний чохол-накладка поєднує в собі класичну естетику, надійний захист від падінь та зручність швидкої бездротової зарядки.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Ключові переваги:&lt;/b&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;b&gt;Технологія MagSafe:&lt;/b&gt; Вбудований потужний магніт забезпечує точне сполучення із зарядними пристроями.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Преміальна екошкіра:&lt;/b&gt; Приємна на дотик фактура виглядає солідно та не ковзає в руці.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Захист камери та екрана:&lt;/b&gt; Спеціальні підняті бортики запобігають появі подряпин.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Точна посадка:&lt;/b&gt; Усі вирізи під роз'єми та кнопки виконані з максимальною точністю.&lt;/li&gt;&lt;/ul&gt;]]></description_ua>
         <param name="Сумісний бренд">Samsung</param>
         <param name="Сумісна модель">Samsung Galaxy S23 Plus</param>
         <param name="Форм-фактор">Накладка</param>
@@ -1292,8 +1128,8 @@
         <article>Case 16 Plus</article>
         <stock_quantity>10</stock_quantity>
         <state>new</state>
-        <name>Чохол-накладка з екошкіри для Apple iPhone 16 Plus з MagSafe Чорний (Case 16 Plus)</name>
-        <name_ua>Чохол-накладка з екошкіри для Apple iPhone 16 Plus з MagSafe Чорний (Case 16 Plus)</name_ua>
+        <name>Чохол Apple iPhone 16 Plus екошкіра чорний MagSafe (Case 16 Plus)</name>
+        <name_ua>Чохол Apple iPhone 16 Plus екошкіра чорний MagSafe (Case 16 Plus)</name_ua>
         <description><![CDATA[&lt;div&gt;&lt;h2 dir=&quot;ltr&quot;&gt; Кожаный чехол-накладка для Apple iPhone 16 Plus с MagSafe - Черный&lt;/h2&gt;
 &lt;p dir=&quot;ltr&quot;&gt;&lt;strong&gt;Благородная фактура кожи, усиленная противоударная защита и надежная фиксация MagSafe для вашего смартфона!&lt;/strong&gt;&lt;/p&gt;
 &lt;p dir=&quot;ltr&quot; id=&quot;p-rc_af1f7d28889bad0a-304&quot;&gt;Подчеркните статус и безупречный стиль своего смартфона с помощью элегантного защитного аксессуара. &lt;strong&gt;Кожаный чехол-накладка для Apple iPhone 16 Plus с MagSafe - Черный&lt;/strong&gt; сочетает в себе изысканную винтажную текстуру премиальной экокожи, приятные тактильные ощущения и надежную защиту корпуса при ежедневном использовании. Благодаря продуманной эргономике накладка идеально повторяет контуры iPhone 16 Plus, не утяжеляя устройство и сохраняя его утонченный силуэт.&lt;/p&gt;
@@ -1356,68 +1192,7 @@
 &lt;/tr&gt;
 &lt;/tbody&gt;
 &lt;/table&gt;&lt;/div&gt;]]></description>
-        <description_ua><![CDATA[&lt;div&gt;&lt;h2 dir=&quot;ltr&quot;&gt; Шкіряний чохол-накладка для Apple iPhone 16 Plus з MagSafe - Чорний&lt;/h2&gt;
-&lt;p dir=&quot;ltr&quot;&gt;&lt;strong&gt;Благородна фактура шкіри, посилений протиударний захист та надійна фіксація MagSafe для вашого смартфона!&lt;/strong&gt;&lt;/p&gt;
-&lt;p dir=&quot;ltr&quot; id=&quot;p-rc_af1f7d28889bad0a-304&quot;&gt;Підкресліть статус і бездоганний стиль свого смартфона за допомогою елегантного захисного аксесуара. &lt;strong&gt;Шкіряний чохол-накладка для Apple iPhone 16 Plus з MagSafe - Чорний&lt;/strong&gt; поєднує в собі вишукану вінтажну текстуру преміальної екошкіри, приємні тактильні відчуття та надійний захист корпусу при щоденному використанні. Завдяки продуманій ергономіці накладка ідеально повторює контури iPhone 16 Plus, не обтяжуючи пристрій і зберігаючи його витончений силует.&lt;/p&gt;
-&lt;h3 dir=&quot;ltr&quot;&gt; Чому варто обрати саме цей чохол та які переваги ви отримаєте:&lt;/h3&gt;
-&lt;ul dir=&quot;ltr&quot;&gt;
-&lt;li id=&quot;p-rc_af1f7d28889bad0a-305&quot;&gt;
-&lt;p dir=&quot;ltr&quot; id=&quot;p-rc_af1f7d28889bad0a-316&quot;&gt;&lt;strong&gt; Потужна підтримка Apple MagSafe:&lt;/strong&gt; Вбудоване магнітне кільце забезпечує швидку бездротову зарядку без зняття чохла, а також надійно утримує магнітні гаманці (Card Holder), зовнішні акумулятори MagSafe Battery Pack та автомобільні тримачі навіть під час їзди нерівною дорогою.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li id=&quot;p-rc_af1f7d28889bad0a-306&quot;&gt;
-&lt;p dir=&quot;ltr&quot; id=&quot;p-rc_af1f7d28889bad0a-317&quot;&gt;&lt;strong&gt;️ Протиударний захист 360°:&lt;/strong&gt; Амортизуючий матовий бампер по периметру та підняті захисні бортики навколо екрана й блоку камер оберігають смартфон від сколів, подряпин та ударів під час випадкових падінь.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li id=&quot;p-rc_af1f7d28889bad0a-307&quot;&gt;
-&lt;p dir=&quot;ltr&quot; id=&quot;p-rc_af1f7d28889bad0a-318&quot;&gt;&lt;strong&gt; Приємна на дотик нековзна фактура:&lt;/strong&gt; Текстурована матова шкіра забезпечує впевнене захоплення в руці, знижуючи ризик вислизання великого смартфона.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li id=&quot;p-rc_af1f7d28889bad0a-308&quot;&gt;
-&lt;p dir=&quot;ltr&quot; id=&quot;p-rc_af1f7d28889bad0a-319&quot;&gt;&lt;strong&gt; Завжди охайний зовнішній вигляд:&lt;/strong&gt; Спеціальна зносостійка поверхня не збирає відбитки пальців, стійка до потертостей і довго зберігає преміальний вигляд.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li id=&quot;p-rc_af1f7d28889bad0a-309&quot;&gt;
-&lt;p dir=&quot;ltr&quot; id=&quot;p-rc_af1f7d28889bad0a-320&quot;&gt;&lt;strong&gt; Бездоганна сумісність з iPhone 16 Plus:&lt;/strong&gt; Точні вирізи під роз'єм живлення, динаміки та мікрофони, а також чутливі накладки на кнопки гарантують комфортне керування всіма функціями гаджета.&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3 dir=&quot;ltr&quot;&gt; Технічні характеристики:&lt;/h3&gt;
-&lt;table&gt;
-&lt;thead&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;strong&gt;Параметр&lt;/strong&gt;&lt;/td&gt;
-&lt;td&gt;&lt;strong&gt;Значення&lt;/strong&gt;&lt;/td&gt;
-&lt;/tr&gt;
-&lt;/thead&gt;
-&lt;tbody&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;strong&gt;Сумісність&lt;/strong&gt;&lt;/td&gt;
-&lt;td&gt;Apple iPhone 16 Plus&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;strong&gt;Форм-фактор&lt;/strong&gt;&lt;/td&gt;
-&lt;td&gt;Чохол-накладка (протиударний бампер)&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;strong&gt;Матеріал&lt;/strong&gt;&lt;/td&gt;
-&lt;td&gt;Преміальна текстурована екошкіра, еластичний TPU-каркас&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;strong&gt;Підтримка MagSafe&lt;/strong&gt;&lt;/td&gt;
-&lt;td&gt;Так (вбудований магніт)&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;strong&gt;Захисні елементи&lt;/strong&gt;&lt;/td&gt;
-&lt;td&gt;Піднятий бортик навколо камери та дисплея, амортизуючі кути&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;strong&gt;Поверхня&lt;/strong&gt;&lt;/td&gt;
-&lt;td&gt;Матова, антиковзка, із захистом від відбитків пальців&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;strong&gt;Колір&lt;/strong&gt;&lt;/td&gt;
-&lt;td&gt;
-&lt;p dir=&quot;ltr&quot; id=&quot;p-rc_af1f7d28889bad0a-325&quot;&gt;Чорний (Black)&lt;/p&gt;
-&lt;/td&gt;
-&lt;/tr&gt;
-&lt;/tbody&gt;
-&lt;/table&gt;&lt;/div&gt;]]></description_ua>
+        <description_ua><![CDATA[&lt;p&gt;&lt;b&gt;Шкіряний чохол-накладка для Apple iPhone 16 Plus з MagSafe&lt;/b&gt; поєднує в собі вишукану текстуру екошкіри, приємні тактильні відчуття та надійний захист корпусу при щоденному використанні.&lt;/p&gt;&lt;p&gt;Аксесуар ідеально повторює контури смартфона, не обтяжуючи його та зберігаючи витончений силует.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Головні переваги чохла:&lt;/b&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;b&gt;Підтримка MagSafe:&lt;/b&gt; вбудоване магнітне кільце забезпечує швидку бездротову зарядку та надійну фіксацію аксесуарів.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Протиударний захист 360°:&lt;/b&gt; амортизуючий бампер та підняті бортики навколо екрана й камери захищають від пошкоджень.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Преміальні матеріали:&lt;/b&gt; якісна екошкіра стійка до зносу, подряпин та забруднень.&lt;/li&gt;&lt;/ul&gt;]]></description_ua>
         <param name="Сумісний бренд">Apple</param>
         <param name="Сумісна модель">Apple iPhone 16 Plus</param>
         <param name="Форм-фактор">Накладка</param>
@@ -1440,8 +1215,8 @@
         <article>S21 Ultra MagSafe</article>
         <stock_quantity>10</stock_quantity>
         <state>new</state>
-        <name>Чохол-накладка з екошкіри для Samsung Galaxy S21 Ultra з MagSafe Синій (S21 Ultra MagSafe)</name>
-        <name_ua>Чохол-накладка з екошкіри для Samsung Galaxy S21 Ultra з MagSafe Синій (S21 Ultra MagSafe)</name_ua>
+        <name>Чохол Samsung Galaxy S21 Ultra Синій з MagSafe (S21 Ultra MagSafe)</name>
+        <name_ua>Чохол Samsung Galaxy S21 Ultra Синій з MagSafe (S21 Ultra MagSafe)</name_ua>
         <description><![CDATA[&lt;div&gt;&lt;h2&gt; Кожаный чехол Premium Leather для Samsung Galaxy S21 Ultra&lt;/h2&gt;
 &lt;p&gt;&lt;strong&gt;Элегантность, статус и бескомпромиссная защита вашего смартфона.&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;Этот аксессуар создан для тех, кто не готов выбирать между стилем и безопасностью. Выполнен из высококачественной кожи, чехол придает вашему &lt;strong&gt;Samsung Galaxy S21 Ultra&lt;/strong&gt; изящного вида, идеально дополняя как деловой костюм, так и повседневный образ.&lt;/p&gt;
@@ -1472,36 +1247,7 @@
 &lt;p&gt;&lt;strong&gt;Универсальность:&lt;/strong&gt; Подходит как для активного отдыха, так и для офиса.&lt;/p&gt;
 &lt;/li&gt;
 &lt;/ol&gt;&lt;/div&gt;]]></description>
-        <description_ua><![CDATA[&lt;div&gt;&lt;h2&gt; Шкіряний чохол Premium Leather для Samsung Galaxy S21 Ultra&lt;/h2&gt;
-&lt;p&gt;&lt;strong&gt;Елегантність, статус та безкомпромісний захист вашого смартфона.&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Цей аксесуар створений для тих, хто не готовий обирати між стилем та безпекою. Виконаний з високоякісної шкіри, чохол надає вашому &lt;strong&gt;Samsung Galaxy S21 Ultra&lt;/strong&gt; витонченого вигляду, ідеально доповнюючи як діловий костюм, так і повсякденний образ.&lt;/p&gt;
-&lt;h3&gt; Головні особливості:&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt; Вбудований магніт:&lt;/strong&gt; Забезпечує надійну фіксацію пристрою та сумісність з магнітними аксесуарами.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt; Захист камери:&lt;/strong&gt; Спеціальна конструкція бортиків запобігає прямому контакту лінз із поверхнями, захищаючи їх від подряпин.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;️ Протиударні властивості:&lt;/strong&gt; Надійний захист від ударів та падінь навіть у складних умовах експлуатації.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt; Матеріали Luxury класу:&lt;/strong&gt; Якісна шкіра, яка з часом стає ще приємнішою на дотик і підкреслює статус власника.&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt; Зручність у деталях:&lt;/h3&gt;
-&lt;ol start=&quot;1&quot;&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;Ідеальна посадка:&lt;/strong&gt; Легко надівається та знімається, не додаючи зайвого об'єму вашому телефону.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;Вільний доступ:&lt;/strong&gt; Всі порти, кнопки та динаміки залишаються легкодоступними.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;Універсальність:&lt;/strong&gt; Підходить як для активного відпочинку, так і для офісу.&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ol&gt;&lt;/div&gt;]]></description_ua>
+        <description_ua><![CDATA[&lt;p&gt;&lt;b&gt;Елегантність, статус та безкомпромісний захист вашого смартфона.&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Чохол з екошкіри створений для тих, хто обирає стиль та безпеку. Аксесуар ідеально доповнює ваш Samsung Galaxy S21 Ultra та забезпечує комфорт під час щоденного використання.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;b&gt;Вбудований магніт:&lt;/b&gt; Забезпечує надійну фіксацію та підтримку бездротової зарядки з аксесуарами MagSafe.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Захист камери:&lt;/b&gt; Спеціальні бортики запобігають появі подряпин на лінзах.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Протиударні властивості:&lt;/b&gt; Надійний захист від випадкових ударів та падінь.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b&gt;Ідеальна посадка:&lt;/b&gt; Чохол легко надягається, не збільшує габарити пристрою та залишає вільний доступ до всіх портів і кнопок.&lt;/p&gt;]]></description_ua>
         <param name="Сумісний бренд">Samsung</param>
         <param name="Сумісна модель">Samsung Galaxy S21 Ultra</param>
         <param name="Форм-фактор">Накладка</param>
@@ -2356,8 +2102,8 @@
         <article>S22 Ultra MagSafe</article>
         <stock_quantity>10</stock_quantity>
         <state>new</state>
-        <name>Чохол-накладка з екошкіри для Samsung Galaxy S22 Ultra з MagSafe Синій (S22 Ultra MagSafe)</name>
-        <name_ua>Чохол-накладка з екошкіри для Samsung Galaxy S22 Ultra з MagSafe Синій (S22 Ultra MagSafe)</name_ua>
+        <name>Чохол Samsung Galaxy S22 Ultra Синій Магнітний з підтримкою бездротової зарядки (S22 Ultra MagSafe)</name>
+        <name_ua>Чохол Samsung Galaxy S22 Ultra Синій Магнітний з підтримкою бездротової зарядки (S22 Ultra MagSafe)</name_ua>
         <description><![CDATA[&lt;div&gt;&lt;h2&gt; Кожаный чехол-накладка MagSafe для Samsung Galaxy S22 Ultra (Black)&lt;/h2&gt;
 &lt;p&gt;&lt;strong&gt;Элегантный стиль, премиальная защита и современные технологии&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;Подчеркните статус вашего &lt;strong&gt;Samsung Galaxy S22 Ultra&lt;/strong&gt; с помощью изысканного кожаного чехла с поддержкой технологии &lt;strong&gt;MagSafe&lt;/strong&gt;. Это не просто защитный аксессуар, а стильное дополнение к вашему смартфону, которое сочетает в себе приятную фактуру качественной кожи и максимальную функциональность.&lt;/p&gt;
@@ -2407,55 +2153,7 @@
 &lt;/tr&gt;
 &lt;/tbody&gt;
 &lt;/table&gt;&lt;/div&gt;]]></description>
-        <description_ua><![CDATA[&lt;div&gt;&lt;h2&gt; Шкіряний чохол-накладка MagSafe для Samsung Galaxy S22 Ultra (Black)&lt;/h2&gt;
-&lt;p&gt;&lt;strong&gt;Елегантний стиль, преміальний захист та сучасні технології&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Підкресліть статус вашого &lt;strong&gt;Samsung Galaxy S22 Ultra&lt;/strong&gt; за допомогою вишуканого шкіряного чохла з підтримкою технології &lt;strong&gt;MagSafe&lt;/strong&gt;. Це не просто захисний аксесуар, а стильне доповнення до вашого смартфона, яке поєднує в собі приємну фактуру якісної шкіри та максимальну функціональність.&lt;/p&gt;
-&lt;h3&gt; Головні переваги:&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt; Повна підтримка MagSafe:&lt;/strong&gt; Вбудований магнітний модуль забезпечує міцну фіксацію з бездротовими зарядками, магнітними автотримачами та іншими MagSafe-аксесуарами.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt; Преміальна шкіра:&lt;/strong&gt; Виконаний із високоякісної еко-шкіри, яка приємна на дотик, стійка до зношування та не ковзає в руці.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;️ Надійний захист 360°:&lt;/strong&gt; Накладка ефективно поглинає удари при падінні, захищає корпус від подряпин, а підняті бортики бережуть екран та блок камер.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt; Ідеальна посадка:&lt;/strong&gt; Точні вирізи під камери, роз'єм для зарядки, динаміки та стилус &lt;strong&gt;S-Pen&lt;/strong&gt; забезпечують повний комфорт у щоденному використанні.&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3&gt; Технічні характеристики:&lt;/h3&gt;
-&lt;table&gt;
-&lt;thead&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;strong&gt;Параметр&lt;/strong&gt;&lt;/td&gt;
-&lt;td&gt;&lt;strong&gt;Значення&lt;/strong&gt;&lt;/td&gt;
-&lt;/tr&gt;
-&lt;/thead&gt;
-&lt;tbody&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;strong&gt;Сумісність&lt;/strong&gt;&lt;/td&gt;
-&lt;td&gt;Samsung Galaxy S22 Ultra&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;strong&gt;Форм-фактор&lt;/strong&gt;&lt;/td&gt;
-&lt;td&gt;Накладка (Bumper)&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;strong&gt;Матеріал&lt;/strong&gt;&lt;/td&gt;
-&lt;td&gt;Еко-шкіра / Термополіуретан (TPU)&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;strong&gt;Особливості&lt;/strong&gt;&lt;/td&gt;
-&lt;td&gt;Вбудований магніт MagSafe, захист камер&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td&gt;&lt;strong&gt;Колір&lt;/strong&gt;&lt;/td&gt;
-&lt;td&gt;Класичний чорний (Black)&lt;/td&gt;
-&lt;/tr&gt;
-&lt;/tbody&gt;
-&lt;/table&gt;&lt;/div&gt;]]></description_ua>
+        <description_ua><![CDATA[&lt;p&gt;&lt;b&gt;Елегантний стиль, преміальний захист та сучасні технології&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Підкресліть статус вашого Samsung Galaxy S22 Ultra за допомогою вишуканого шкіряного чохла з підтримкою технології MagSafe. Це стильне доповнення до вашого смартфона, яке поєднує приємну фактуру якісної шкіри та максимальну функціональність.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;b&gt;Повна підтримка MagSafe:&lt;/b&gt; Вбудований магнітний модуль забезпечує міцну фіксацію з бездротовими зарядками, магнітними автотримачами та іншими аксесуарами.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Преміальна шкіра:&lt;/b&gt; Виконаний із високоякісної екошкіри, яка приємна на дотик, стійка до зношування та не ковзає в руці.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Надійний захист:&lt;/b&gt; Накладка ефективно поглинає удари при падінні, захищає корпус від подряпин, а підняті бортики бережуть екран та блок камер.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Ідеальна посадка:&lt;/b&gt; Точні вирізи під роз'єми та динаміки забезпечують повний комфорт у щоденному використанні.&lt;/li&gt;&lt;/ul&gt;]]></description_ua>
         <param name="Сумісний бренд">Samsung</param>
         <param name="Сумісна модель">Samsung Galaxy S22 Ultra</param>
         <param name="Форм-фактор">Накладка</param>
@@ -2602,8 +2300,8 @@
         <article>S22 Plus MagSafe</article>
         <stock_quantity>10</stock_quantity>
         <state>new</state>
-        <name>Чохол-накладка з екошкіри для Samsung Galaxy S22 Plus з MagSafe Зелений (S22 Plus MagSafe)</name>
-        <name_ua>Чохол-накладка з екошкіри для Samsung Galaxy S22 Plus з MagSafe Зелений (S22 Plus MagSafe)</name_ua>
+        <name>Чохол Samsung Galaxy S22 Plus екошкіра Зелений З MagSafe (S22 Plus MagSafe)</name>
+        <name_ua>Чохол Samsung Galaxy S22 Plus екошкіра Зелений З MagSafe (S22 Plus MagSafe)</name_ua>
         <description><![CDATA[&lt;div&gt;&lt;h2&gt; Кожаный чехол для Samsung Galaxy S22 Plus: Элегантность и Безопасность&lt;/h2&gt;
 &lt;p&gt;Подчеркните статус вашего смартфона и обеспечьте ему надежную защиту с нашим премиальным аксессуаром. Этот чехол идеально дополнит как деловой костюм, так и повседневный образ.&lt;/p&gt;
 &lt;h3&gt; Ключевые особенности модели:&lt;/h3&gt;
@@ -2654,56 +2352,7 @@
 &lt;blockquote&gt;
 &lt;p&gt;&lt;strong&gt;Ваш телефон заслуживает лучшего.&lt;/strong&gt; Доверьте качества и обеспечьте своему Samsung S22 Plus надежную защиту с этим стильным и функциональным чехлом.&lt;/p&gt;
 &lt;/blockquote&gt;&lt;/div&gt;]]></description>
-        <description_ua><![CDATA[&lt;div&gt;&lt;h2&gt; Шкіряний чохол для Samsung Galaxy S22 Plus: Елегантність та Безпека&lt;/h2&gt;
-&lt;p&gt;Підкресліть статус вашого смартфона та забезпечте йому надійний захист із нашим преміальним аксесуаром. Цей чохол ідеально доповнить як діловий костюм, так і повсякденний образ.&lt;/p&gt;
-&lt;h3&gt; Ключові особливості моделі:&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt; Преміальні матеріали:&lt;/strong&gt; Якісна шкіра забезпечує витончений вигляд та приємні тактильні відчуття.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt; Вбудований магніт:&lt;/strong&gt; Гарантує надійну фіксацію та стабільність пристрою.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt; Броня для камери:&lt;/strong&gt; Спеціальна конструкція бортиків запобігає прямому контакту лінз із твердими поверхнями.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt; Протиударний захист:&lt;/strong&gt; Надійно захищає смартфон від наслідків падінь, ударів та подряпин.&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-&lt;hr&gt;
-&lt;h3&gt; Чому цей чохол — ідеальний вибір?&lt;/h3&gt;
-&lt;ol start=&quot;1&quot;&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;Комфорт без зайвого об’єму:&lt;/strong&gt; Аксесуар легко надягається та знімається, зберігаючи витончений профіль вашого Samsung S22 Plus.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;Повний доступ:&lt;/strong&gt; Всі порти, кнопки та роз’єми залишаються відкритими для швидкого доступу — користуйтеся смартфоном без обмежень.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;Універсальний стиль:&lt;/strong&gt; Шкіра виглядає шляхетно як на ділових зустрічах, так і під час активного відпочинку.&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;Інвестиція в довговічність:&lt;/strong&gt; Обираючи цей чохол, ви захищаєте смартфон від зносу, зберігаючи його ідеальний стан на тривалий час.&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ol&gt;
-&lt;hr&gt;
-&lt;h3&gt; Характеристики:&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;Сумісність:&lt;/strong&gt; Samsung Galaxy S22 Plus (S22+)&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;Матеріал:&lt;/strong&gt; Високоякісна шкіра&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;Тип:&lt;/strong&gt; Накладка з магнітною фіксацією&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-&lt;hr&gt;
-&lt;blockquote&gt;
-&lt;p&gt;&lt;strong&gt;Ваш телефон заслуговує на найкраще.&lt;/strong&gt; Довіряйте якості та забезпечте своєму Samsung S22 Plus надійний захист із цим стильним та функціональним чохлом.&lt;/p&gt;
-&lt;/blockquote&gt;&lt;/div&gt;]]></description_ua>
+        <description_ua><![CDATA[&lt;p&gt;&lt;b&gt;Шкіряний чохол для Samsung Galaxy S22 Plus: Елегантність та Безпека&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Підкресліть статус вашого смартфона та забезпечте йому надійний захист із нашим преміальним аксесуаром. Цей чохол ідеально доповнить ваш повсякденний образ.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Ключові особливості моделі:&lt;/b&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;b&gt;Преміальні матеріали:&lt;/b&gt; Якісна екошкіра забезпечує витончений вигляд та приємні тактильні відчуття.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Вбудований магніт:&lt;/b&gt; Гарантує надійну фіксацію та підтримку бездротової зарядки MagSafe.&lt;/li&gt;&lt;li&gt;&lt;b&gt;Протиударний захист:&lt;/b&gt; Надійно захищає смартфон від наслідків падінь, ударів та подряпин.&lt;/li&gt;&lt;/ul&gt;]]></description_ua>
         <param name="Сумісний бренд">Samsung</param>
         <param name="Сумісна модель">Samsung Galaxy S22 Plus</param>
         <param name="Форм-фактор">Накладка</param>
