@@ -76,6 +76,23 @@ def clean_title_punctuation(title: str) -> str:
     return title
 
 
+def sanitize_rozetka_html(html_text: str) -> str:
+    """Готує HTML-опис під вимоги Rozetka: тільки дозволені теги без <div>/<h2> і порожніх абзаців."""
+    if not html_text:
+        return ""
+    text = clean_text(html_text)
+    # Замінюємо заголовки h1-h6 на жирний абзац (h1-h6 не підтримуються на Rozetka)
+    text = re.sub(r"<h[1-6][^>]*>(.*?)</h[1-6]>", r"<p><strong>\1</strong></p>", text, flags=re.IGNORECASE | re.DOTALL)
+    # Прибираємо div-обгортки
+    text = re.sub(r"</?div[^>]*>", "", text, flags=re.IGNORECASE)
+    # Прибираємо атрибути з дозволених тегів (напр. style, class)
+    text = re.sub(r"<(p|ul|ol|li|b|strong|br|table|tbody|tr|td|th|span)\b[^>]*>", lambda m: f"<{m.group(1).lower()}>", text, flags=re.IGNORECASE)
+    # Прибираємо порожні абзаци
+    text = re.sub(r"<p>\s*(?:&nbsp;|<br\s*/?>)*\s*</p>", "", text, flags=re.IGNORECASE)
+    text = text.replace("]]>", "")
+    return text.strip()
+
+
 def extract_phone_model(name_ua: str, params_dict: dict) -> tuple[str, str]:
     m = re.search(r"(Samsung Galaxy [A-Za-z0-9 +]+?)(?:\s+з\s+|\s+-\s+|\s*$)", name_ua)
     if m:
@@ -261,8 +278,11 @@ def call_gemini_text(orig_name: str, orig_desc: str, base_params: list[tuple[str
         "1) title_ua — за формулою: Тип товару Бренд Модель Колір Ключова характеристика (Артикул). "
         "Без рекламних слів (акція, хіт, супер, у подарунок), без ком і тире (крім дефіса в моделі/кольорі), "
         f"до 110 символів, в кінці обов'язково ({article}).\n"
-        "2) description_ua — чистий HTML-опис (<p>, <ul>, <li>, <b>) без емодзі, без посилань, "
-        "без згадки інших магазинів, лаконічно і переконливо описує переваги товару.\n\n"
+        "2) description_ua — структурований HTML-опис, який легко швидко просканувати очима. "
+        "Використовуй ТІЛЬКИ теги <p>, <strong>, <ul>, <li>, <br> (без <div>, <h2>, <h3>, без емодзі, без посилань). "
+        "Структура: 1) короткий вступний абзац <p> (1-2 речення); "
+        "2) <p><strong>Основні переваги:</strong></p> та список <ul> із 3-5 пунктів <li><strong>Перевага:</strong> пояснення</li>; "
+        "3) <p><strong>Характеристики:</strong></p> та короткий список <ul> ключових параметрів.\n\n"
         f"Назва Prom: {orig_name}\n"
         f"Характеристики: {params_str}\n"
         f"Опис Prom: {orig_desc[:1500]}"
@@ -412,6 +432,7 @@ def convert_feed(input_xml_path: str, output_xml_path: str, output_csv_path: str
 
     csv_rows = []
     seen_titles = set()
+    cdata_map: dict[str, str] = {}
 
     for src_offer in src_offers:
         oid = re.sub(r"[^A-Za-z0-9_-]", "", src_offer.attrib.get("id", ""))
@@ -504,9 +525,14 @@ def convert_feed(input_xml_path: str, output_xml_path: str, output_csv_path: str
         ET.SubElement(dst_offer, "name").text = title_ua
         ET.SubElement(dst_offer, "name_ua").text = title_ua
 
-        desc_ru = clean_text(src_offer.findtext("description") or desc_ua)
-        ET.SubElement(dst_offer, "description").text = f"__CDATA_START__{desc_ru}__CDATA_END__"
-        ET.SubElement(dst_offer, "description_ua").text = f"__CDATA_START__{desc_ua}__CDATA_END__"
+        desc_ua_clean = sanitize_rozetka_html(desc_ua)
+        desc_ru_clean = sanitize_rozetka_html(src_offer.findtext("description") or desc_ua_clean)
+        tok_ru = f"__CDATA_RU_{oid}__"
+        tok_ua = f"__CDATA_UA_{oid}__"
+        cdata_map[tok_ru] = f"<![CDATA[{desc_ru_clean}]]>"
+        cdata_map[tok_ua] = f"<![CDATA[{desc_ua_clean}]]>"
+        ET.SubElement(dst_offer, "description").text = tok_ru
+        ET.SubElement(dst_offer, "description_ua").text = tok_ua
 
         for pname, pval in new_params:
             p_el = ET.SubElement(dst_offer, "param", {"name": pname})
@@ -530,7 +556,8 @@ def convert_feed(input_xml_path: str, output_xml_path: str, output_csv_path: str
     rough_xml = ET.tostring(dst_root, encoding="utf-8")
     reparsed = minidom.parseString(rough_xml)
     pretty_xml = reparsed.toprettyxml(indent="  ", encoding="utf-8").decode("utf-8")
-    pretty_xml = pretty_xml.replace("__CDATA_START__", "<![CDATA[").replace("__CDATA_END__", "]]>")
+    for tok, cdata_val in cdata_map.items():
+        pretty_xml = pretty_xml.replace(tok, cdata_val)
 
     with open(output_xml_path, "w", encoding="utf-8") as f:
         f.write(pretty_xml)
