@@ -132,7 +132,7 @@ def build_rozetka_title_and_params(offer: ET.Element) -> tuple[str, str, str, li
         if compat_brand:
             new_params.append(("Сумісний бренд", compat_brand))
         if compat_model:
-            new_params.append(("Сумісна модель", compat_model))
+            new_params.append(("Сумісна модель смартфона", compat_model))
         new_params.append(("Форм-фактор", "Накладка"))
         new_params.append(("Матеріал", mat_uk))
         if color_uk:
