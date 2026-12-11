@@ -416,6 +416,12 @@ def convert_feed(input_xml_path: str, output_xml_path: str, output_csv_path: str
     src_offers = src_shop.findall("./offers/offer")
     used_cat_ids = sorted({o.findtext("categoryId", "").strip() for o in src_offers if o.findtext("categoryId")})
 
+    src_cat_names = {
+        c.attrib.get("id", "").strip(): clean_text(c.text or "")
+        for c in src_shop.findall("./categories/category")
+        if c.attrib.get("id")
+    }
+
     dst_categories = ET.SubElement(dst_shop, "categories")
     for cid in used_cat_ids:
         cat_info = CATEGORY_MAP.get(cid)
@@ -425,7 +431,7 @@ def convert_feed(input_xml_path: str, output_xml_path: str, output_csv_path: str
                 cat_attrs["rz_id"] = cat_info["rz_id"]
             cat_name = cat_info["name"]
         else:
-            cat_name = cid
+            cat_name = src_cat_names.get(cid) or cid
         ET.SubElement(dst_categories, "category", cat_attrs).text = cat_name
 
     dst_offers = ET.SubElement(dst_shop, "offers")
