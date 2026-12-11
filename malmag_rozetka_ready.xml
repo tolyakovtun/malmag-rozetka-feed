@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<yml_catalog date="2026-12-10 21:40">
+<yml_catalog date="2026-12-11 06:21">
   <shop>
     <name>MalMag – магазин...</name>
     <company>1010937</company>
@@ -8,28 +8,28 @@
       <currency id="UAH" rate="1"/>
     </currencies>
     <categories>
-      <category id="14190901">14190901</category>
+      <category id="14190901">Реле напряжения</category>
       <category id="15010102">Підігрівачі та стерилізатори</category>
-      <category id="15010105">15010105</category>
+      <category id="15010105">Пустышки и прорезыватели для зубов</category>
       <category id="15010107">Аксесуари для годування</category>
-      <category id="15010508">15010508</category>
-      <category id="150402">150402</category>
-      <category id="15040609">15040609</category>
-      <category id="15230433">15230433</category>
-      <category id="152411">152411</category>
-      <category id="153503">153503</category>
-      <category id="15350502">15350502</category>
-      <category id="162516">162516</category>
+      <category id="15010508">Радионяни, видеоняни</category>
+      <category id="150402">Лампочки</category>
+      <category id="15040609">Ночники</category>
+      <category id="15230433">Точилки для ножей</category>
+      <category id="152411">Мужские сумки</category>
+      <category id="153503">Центральные контроллеры умного дома</category>
+      <category id="15350502">Умные замки</category>
+      <category id="162516">Медицинские термометры</category>
       <category id="380230" rz_id="146229">Чохли для мобільних телефонів</category>
-      <category id="390201">390201</category>
-      <category id="39050509">39050509</category>
-      <category id="5090319">5090319</category>
-      <category id="53004">53004</category>
-      <category id="623">623</category>
-      <category id="6300420">6300420</category>
+      <category id="390201">Патроны для ламп</category>
+      <category id="39050509">Настольные лампы</category>
+      <category id="5090319">Зарядные устройства для смартфонов и планшетов</category>
+      <category id="53004">Электрические розетки</category>
+      <category id="623">ДУ пульты</category>
+      <category id="6300420">Вакуумные упаковщики</category>
       <category id="63715" rz_id="80027">Навушники</category>
       <category id="63719">Кабелі синхронізації</category>
-      <category id="64404">64404</category>
+      <category id="64404">Запчасти для пылесосов, пароочистителей</category>
     </categories>
     <offers>
       <offer id="1484224116" available="true">
@@ -1707,6 +1707,7 @@
         <currencyId>UAH</currencyId>
         <categoryId>152411</categoryId>
         <picture>https://images.prom.ua/4dEYCospcytr-zWVZG5PVmmQq0A1WdvdowPPleSLSKY=/7613486964_sumka-sling-cherez.jpg</picture>
+        <picture>https://raw.githubusercontent.com/tolyakovtun/malmag-rozetka-feed/main/images/1996302195_info.png</picture>
         <picture>https://images.prom.ua/KD7FCWoGHDYzdsGrSQelfMKumbmrKuhuMi1fadBXWYM=/6830335192_sumka-sling-cherez.jpg</picture>
         <picture>https://images.prom.ua/-5hWi5tXUNnL64PtR02JsHtwQVar9NuC0DxsC1AQgz0=/6830335193_sumka-sling-cherez.jpg</picture>
         <picture>https://images.prom.ua/gSK6WnmKxLQl_JNCdgLSou6KJX1HPjvYtw8rhP0oT_U=/6830335194_sumka-sling-cherez.jpg</picture>
@@ -1715,8 +1716,8 @@
         <article>MM-1996302195</article>
         <stock_quantity>10</stock_quantity>
         <state>new</state>
-        <name>Сумка слінг через плече з USB-роз'ємом із захистом від крадіжки водонепроникна Weixier Камуфляж (MM-1996302195)</name>
-        <name_ua>Сумка слінг через плече з USB-роз'ємом із захистом від крадіжки водонепроникна Weixier Камуфляж (MM-1996302195)</name_ua>
+        <name>Сумка слінг Weixier Камуфляж водонепроникна з USB (MM-1996302195)</name>
+        <name_ua>Сумка слінг Weixier Камуфляж водонепроникна з USB (MM-1996302195)</name_ua>
         <description><![CDATA[<p><strong> Сумка-слинг через плечо Weixier с защитой от кражи и USB портом</strong></p>
 <p><strong>Максимальная безопасность вашим вещам, стиль и технологичность в каждой детали!</strong></p>
 <p>Ищете практичный и современный аксессуар для городской жизни, поездок или ежедневных дел? Сумка-слинг Weixier сочетает в себе высокий уровень защиты от краж, влагозащищенные материалы и возможность удобно заряжать гаджеты прямо на ходу.</p>
@@ -1773,62 +1774,7 @@
 </tr>
 </tbody>
 </table>]]></description>
-        <description_ua><![CDATA[<p><strong> Сумка-слінг через плече Weixier із захистом від крадіжки та USB-портом</strong></p>
-<p><strong>Максимальна безпека вашим речам, стиль та технологічність у кожній деталі!</strong></p>
-<p>Шукаєте практичний та сучасний аксесуар для міського життя, поїздок або щоденних справ? Сумка-слінг Weixier поєднує в собі високий рівень захисту від крадіжок, вологозахищені матеріали та можливість зручно заряджати гаджети прямо на ходу.</p>
-<p><strong> Ключові переваги та особливості:</strong></p>
-<ul>
-<li>
-<p><strong> Система захисту від крадіжки (Anti-Theft):</strong> Продумане розташування блискавок та можливість фіксації замка захищають ваші цінні речі від сторонніх очей та рук у натовпі чи транспорті.</p>
-</li>
-<li>
-<p><strong> Зовнішній USB-роз'єм:</strong> Заряджайте смартфон або навушники у будь-який момент. Усередині сумки передбачено кабель для підключення вашого Power Bank.</p>
-</li>
-<li>
-<p><strong> Водонепроникний матеріал:</strong> Якісна тканини з вологовідштовхувальним покриттям надійно захистить документи та електроніку під час дощу чи снігу.</p>
-</li>
-<li>
-<p><strong> Ергономічний слінг-дизайн:</strong> Носіть сумку зручно на грудях, за спиною або через плече. Регульований ремінь дозволяє підлаштувати посадку під будь-який зріст.</p>
-</li>
-<li>
-<p><strong> Організація простору:</strong> Внутрішні кишені розраховані під планшет, смартфон, гаманець, ключі та документи, забезпечуючи швидкий доступ до всього необхідного.</p>
-</li>
-</ul>
-<p><strong> Технічні характеристики:</strong></p>
-<table>
-<thead>
-<tr>
-<td><strong>Параметр</strong></td>
-<td><strong>Значення</strong></td>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><strong>Бренд</strong></td>
-<td>Weixier</td>
-</tr>
-<tr>
-<td><strong>Тип</strong></td>
-<td>Сумка-слінг / Наплічна сумка / Месенджер</td>
-</tr>
-<tr>
-<td><strong>Особливості</strong></td>
-<td>USB-порт для зарядки, захист від крадіжки, водонепроникність</td>
-</tr>
-<tr>
-<td><strong>Спосіб носіння</strong></td>
-<td>На грудях / На спині / Через плече</td>
-</tr>
-<tr>
-<td><strong>Матеріал</strong></td>
-<td>Зносостійкий вологозахисний матеріал</td>
-</tr>
-<tr>
-<td><strong>Фурнітура</strong></td>
-<td>Посилені блискавки та надійні карабіни</td>
-</tr>
-</tbody>
-</table>]]></description_ua>
+        <description_ua><![CDATA[<p>Сучасна водонепроникна сумка-слінг Weixier поєднує стильний дизайн, захист від крадіжок та зручний USB-роз'єм для зарядки гаджетів на ходу.</p><p><strong>Основні переваги:</strong></p><ul><li><strong>Захист від крадіжки:</strong> приховані блискавки та надійні застібки захищають ваші речі в натовпі.</li><li><strong>USB-порт:</strong> дозволяє легко заряджати смартфон у будь-який момент.</li><li><strong>Водонепроникність:</strong> якісний текстиль з вологовідштовхувальним покриттям захищає від дощу.</li><li><strong>Ергономіка:</strong> регульований ремінь дозволяє комфортно носите аксесуар через плече.</li></ul><p><strong>Характеристики:</strong></p><ul><li><strong>Тип сумки:</strong> Сумка-слінг</li><li><strong>Розмір:</strong> Середній</li><li><strong>Матеріал:</strong> Текстиль</li><li><strong>Стиль:</strong> Молодіжний</li><li><strong>Колір:</strong> Камуфляж</li></ul>]]></description_ua>
         <param name="Тип сумки">Сумка-слинг</param>
         <param name="Размер">Средний</param>
         <param name="Материал">Текстиль</param>
@@ -1842,6 +1788,7 @@
         <currencyId>UAH</currencyId>
         <categoryId>152411</categoryId>
         <picture>https://images.prom.ua/kG6pXpc7K4A5U6BGK1yvCV2a9MKjOtQKr0RDuZFXmA8=/7613487954_sumka-sling-cherez.jpg</picture>
+        <picture>https://raw.githubusercontent.com/tolyakovtun/malmag-rozetka-feed/main/images/1996302196_info.png</picture>
         <picture>https://images.prom.ua/E1sBaeJ6Yo91MXW9ewBvP9xedaom_TjQTePuA833eF8=/6830333852_sumka-sling-cherez.jpg</picture>
         <picture>https://images.prom.ua/k-g1ykDud2qFIg8uPDDgqssV1KO8HZWBRWHxFsfSYQk=/6830335196_sumka-sling-cherez.jpg</picture>
         <picture>https://images.prom.ua/-5hWi5tXUNnL64PtR02JsHtwQVar9NuC0DxsC1AQgz0=/6830335193_sumka-sling-cherez.jpg</picture>
@@ -1850,8 +1797,8 @@
         <article>MM-1996302196</article>
         <stock_quantity>10</stock_quantity>
         <state>new</state>
-        <name>Сумка слінг через плече з USB-роз'ємом із захистом від крадіжки водонепроникна Weixier Зелений (MM-1996302196)</name>
-        <name_ua>Сумка слінг через плече з USB-роз'ємом із захистом від крадіжки водонепроникна Weixier Зелений (MM-1996302196)</name_ua>
+        <name>Сумка слінг через плече Weixier Зелений Текстиль (MM-1996302196)</name>
+        <name_ua>Сумка слінг через плече Weixier Зелений Текстиль (MM-1996302196)</name_ua>
         <description><![CDATA[<p><strong> Сумка-слинг через плечо Weixier с защитой от кражи и USB портом</strong></p>
 <p><strong>Максимальная безопасность вашим вещам, стиль и технологичность в каждой детали!</strong></p>
 <p>Ищете практичный и современный аксессуар для городской жизни, поездок или ежедневных дел? Сумка-слинг Weixier сочетает в себе высокий уровень защиты от краж, влагозащищенные материалы и возможность удобно заряжать гаджеты прямо на ходу.</p>
@@ -1908,62 +1855,7 @@
 </tr>
 </tbody>
 </table>]]></description>
-        <description_ua><![CDATA[<p><strong> Сумка-слінг через плече Weixier із захистом від крадіжки та USB-портом</strong></p>
-<p><strong>Максимальна безпека вашим речам, стиль та технологічність у кожній деталі!</strong></p>
-<p>Шукаєте практичний та сучасний аксесуар для міського життя, поїздок або щоденних справ? Сумка-слінг Weixier поєднує в собі високий рівень захисту від крадіжок, вологозахищені матеріали та можливість зручно заряджати гаджети прямо на ходу.</p>
-<p><strong> Ключові переваги та особливості:</strong></p>
-<ul>
-<li>
-<p><strong> Система захисту від крадіжки (Anti-Theft):</strong> Продумане розташування блискавок та можливість фіксації замка захищають ваші цінні речі від сторонніх очей та рук у натовпі чи транспорті.</p>
-</li>
-<li>
-<p><strong> Зовнішній USB-роз'єм:</strong> Заряджайте смартфон або навушники у будь-який момент. Усередині сумки передбачено кабель для підключення вашого Power Bank.</p>
-</li>
-<li>
-<p><strong> Водонепроникний матеріал:</strong> Якісна тканини з вологовідштовхувальним покриттям надійно захистить документи та електроніку під час дощу чи снігу.</p>
-</li>
-<li>
-<p><strong> Ергономічний слінг-дизайн:</strong> Носіть сумку зручно на грудях, за спиною або через плече. Регульований ремінь дозволяє підлаштувати посадку під будь-який зріст.</p>
-</li>
-<li>
-<p><strong> Організація простору:</strong> Внутрішні кишені розраховані під планшет, смартфон, гаманець, ключі та документи, забезпечуючи швидкий доступ до всього необхідного.</p>
-</li>
-</ul>
-<p><strong> Технічні характеристики:</strong></p>
-<table>
-<thead>
-<tr>
-<td><strong>Параметр</strong></td>
-<td><strong>Значення</strong></td>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><strong>Бренд</strong></td>
-<td>Weixier</td>
-</tr>
-<tr>
-<td><strong>Тип</strong></td>
-<td>Сумка-слінг / Наплічна сумка / Месенджер</td>
-</tr>
-<tr>
-<td><strong>Особливості</strong></td>
-<td>USB-порт для зарядки, захист від крадіжки, водонепроникність</td>
-</tr>
-<tr>
-<td><strong>Спосіб носіння</strong></td>
-<td>На грудях / На спині / Через плече</td>
-</tr>
-<tr>
-<td><strong>Матеріал</strong></td>
-<td>Зносостійкий вологозахисний матеріал</td>
-</tr>
-<tr>
-<td><strong>Фурнітура</strong></td>
-<td>Посилені блискавки та надійні карабіни</td>
-</tr>
-</tbody>
-</table>]]></description_ua>
+        <description_ua><![CDATA[<p>Стильна та практична сумка-слінг Weixier створена для сучасного міського ритму життя, поєднуючи в собі захист від крадіжок та технологічність.</p><p><strong>Основні переваги:</strong></p><ul><li><strong>Захист від крадіжки:</strong> продумана конструкція блискавок для безпеки вашіх речей у натовпі.</li><li><strong>USB-роз'єм:</strong> зручна зарядка гаджетів на ходу за допомогою внутрішнього кабелю.</li><li><strong>Водонепроникність:</strong> якісний текстиль з вологовідштовхувальним покриттям захищає від дощу.</li><li><strong>Ергономіка:</strong> регульований ремінь дозволяє комфортно носите аксесуар різними способами.</li></ul><p><strong>Характеристики:</strong></p><ul><li>Тип сумки: Сумка-слінг</li><li>Розмір: Середній</li><li>Матеріал: Текстиль</li><li>Стиль: Молодіжний</li><li>Колір: Зелений</li></ul>]]></description_ua>
         <param name="Тип сумки">Сумка-слинг</param>
         <param name="Размер">Средний</param>
         <param name="Материал">Текстиль</param>
@@ -1977,6 +1869,7 @@
         <currencyId>UAH</currencyId>
         <categoryId>15010102</categoryId>
         <picture>https://images.prom.ua/BFBCDoSV1n7wOvcY0XjPg7i_m44RQeRnyAfeqAlCY9E=/7788106794_multifunktsionalnyj-podogrevatel-dlya.jpg</picture>
+        <picture>https://raw.githubusercontent.com/tolyakovtun/malmag-rozetka-feed/main/images/2045976857_info.png</picture>
         <picture>https://images.prom.ua/WVFSkM71YMVPJi5bYmoD5jD2EOvB_xF9-uHMv29AupM=/7788106459_multifunktsionalnyj-podogrevatel-dlya.jpg</picture>
         <picture>https://images.prom.ua/96CzK1tDkjvPHZUS9fY09nqoGgvJnbva-z1hkv-MjYE=/7788106456_multifunktsionalnyj-podogrevatel-dlya.jpg</picture>
         <picture>https://images.prom.ua/RKw7RrH5KHRKT4YJyBz1f0B-AJTUdvgNI--IiiO7Gzk=/7788106457_multifunktsionalnyj-podogrevatel-dlya.jpg</picture>
@@ -1985,8 +1878,8 @@
         <article>MM-2045976857</article>
         <stock_quantity>10</stock_quantity>
         <state>new</state>
-        <name>Підігрівач дитячих пляшечок портативний бездротовий USB 2000 мА·год Білий (MM-2045976857)</name>
-        <name_ua>Підігрівач дитячих пляшечок портативний бездротовий USB 2000 мА·год Білий (MM-2045976857)</name_ua>
+        <name>Підігрівач дитячих пляшечок Без бренду Портативний Білий 2000 мА·год (MM-2045976857)</name>
+        <name_ua>Підігрівач дитячих пляшечок Без бренду Портативний Білий 2000 мА·год (MM-2045976857)</name_ua>
         <description><![CDATA[<p><strong><strong> Многофункциональный подогреватель-стерилизатор 6-в-1</strong></strong></p>
 <p><strong>Ваш надежный помощник в ежедневном уходе за малышом</strong></p>
 <p>Этот прибор разработан, чтобы сделать жизнь родителей проще, а кормление ребенка — безопасным и быстрым. Благодаря инновационным решениям инженеров, вы получаете устройство, где на чельное место поставлены <strong>скорость и эффективность</strong>.</p>
@@ -2048,67 +1941,7 @@
 <blockquote>
 <p><strong>Сделайте выбор в пользу качества и надежности. Высококачественные материалы и современная электроника делают этот подогреватель идеальным инструментом для каждой мамы.</strong></p>
 </blockquote>]]></description>
-        <description_ua><![CDATA[<p><strong><strong> Багатофункціональний підігрівач-стерилізатор 6-в-1</strong></strong></p>
-<p><strong>Ваш надійний помічник у щоденному догляді за малюком</strong></p>
-<p>Цей прилад розроблений, щоб зробити життя батьків простішим, а годування дитини — безпечним та швидким. Завдяки інноваційним рішенням інженерів, ви отримуєте пристрій, де на чільне місце поставлені <strong>швидкість та ефективність</strong>.</p>
-<p><strong> Основні можливості:</strong></p>
-<ul>
-<li>
-<p><strong>Підігрів:</strong> ідеально для грудного молока, дитячого харчування та води для сумішей.</p>
-</li>
-<li>
-<p><strong>Розморожування:</strong> дбайливе відновлення температури замороженого молока.</p>
-</li>
-<li>
-<p><strong>Стерилізація:</strong> швидка обробка пляшечок та пустушок парою.</p>
-</li>
-<li>
-<p><strong>Приготування на пару:</strong> зручний режим для приготування яєць.</p>
-</li>
-<li>
-<p><strong>Подвійна місткість:</strong> можливість нагрівати <strong>дві пляшечки одночасно</strong>.</p>
-</li>
-</ul>
-<hr>
-<p><strong> Швидкість, яка вражає</strong></p>
-<p>Забудьте про довге очікування. Прилад налаштований на миттєвий результат:</p>
-<ol>
-<li>
-<p><strong>Тепле молоко за 4 хвилини:</strong> Спеціальний режим для молока з холодильника з таймером, що враховує об'єм та матеріал пляшечки.</p>
-</li>
-<li>
-<p><strong>Експрес-стерилізація:</strong> Всього 50 мл води забезпечують 10 хвилин інтенсивної стерилізації. Пляшечка готова до використання майже миттєво!</p>
-</li>
-</ol>
-<hr>
-<p><strong>️ Розумні технології для безпеки</strong></p>
-<ul>
-<li>
-<p><strong>Точність до градуса:</strong> Зовнішній <strong>NTC-датчик температури</strong> та мікрокомп'ютерне керування гарантують, що їжа не перегріється, зберігаючи всі корисні вітаміни та нутрієнти.</p>
-</li>
-<li>
-<p><strong>Підтримка температури:</strong> Прилад зберігає тепло молока до <strong>24 годин</strong>, а дитячого харчування — до <strong>6 годин</strong>.</p>
-</li>
-<li>
-<p><strong>Захист «Smart Safe»:</strong> Автоматичне вимкнення у разі відсутності води запобігає перегріву приладу.</p>
-</li>
-</ul>
-<hr>
-<p><strong> Комфорт у деталях</strong></p>
-<ul>
-<li>
-<p><strong>Сенсорне керування:</strong> Великий цифровий дисплей із чіткими піктограмами та цифрами.</p>
-</li>
-<li>
-<p><strong>Індикація:</strong> Звукові та світлові сигнали сповістять про завершення роботи або зміну режиму.</p>
-</li>
-<li>
-<p><strong>М’яке нагрівання:</strong> Використання води як теплоносія забезпечує рівномірне прогрівання без "гарячих точок".</p>
-</li>
-</ul>
-<blockquote>
-<p><strong>Зробіть вибір на користь якості та надійності. Високоякісні матеріали та сучасна електроніка роблять цей підігрівач ідеальним інструментом для кожної мами.</strong></p>
-</blockquote>]]></description_ua>
+        <description_ua><![CDATA[<p>Портативний бездротовий підігрівач дитячих пляшечок забезпечить комфортне годування малюка в будь-яких умовах. Сучасний прилад з акумулятором на 2000 мА·год та USB-живленням ідеально підходить для використання в дорозі.</p><p><strong>Основні переваги:</strong></p><ul><li><strong>Мобільність:</strong> працює від акумулятора та USB без прив'язки до розетки.</li><li><strong>Зручність:</strong> оснащений інформативним LED-дисплеєм для легкого керування.</li><li><strong>Підтримка тепла:</strong> довго зберігає задану температуру дитячого харчування.</li></ul><p><strong>Характеристики:</strong></p><ul><li><strong>Тип:</strong> Підігрівач для пляшечок</li><li><strong>Кількість пляшечок:</strong> 1</li><li><strong>Час розігріву:</strong> 25 хв</li><li><strong>Функції:</strong> Підтримка температури, LED-дисплей</li><li><strong>Живлення:</strong> Акумулятор 2000 мА·год / USB</li><li><strong>Колір:</strong> Білий</li></ul>]]></description_ua>
         <param name="Тип">Підігрівач для пляшечок</param>
         <param name="Кількість пляшечок">1</param>
         <param name="Час розігріву">25 хв</param>
@@ -2122,6 +1955,7 @@
         <currencyId>UAH</currencyId>
         <categoryId>63715</categoryId>
         <picture>https://images.prom.ua/dtNkBlQ5RTZCu7XfI7LOWxGBzaMgtunM8OQu__-dkhs=/7921640318_besprovodnye-detskie-naushniki.jpg</picture>
+        <picture>https://raw.githubusercontent.com/tolyakovtun/malmag-rozetka-feed/main/images/2058699148_info.png</picture>
         <picture>https://images.prom.ua/quKcghSVECz6huGI_1L8Xlc7FYkapaY240rlRMsTI9c=/7801745476_besprovodnye-detskie-naushniki.jpg</picture>
         <picture>https://images.prom.ua/WJRGcYmDcMFMgn95MN6uV9Fyw7HYvVvAN9PFHIA5v70=/7328962083_besprovodnye-detskie-naushniki.jpg</picture>
         <picture>https://images.prom.ua/VBf2EPSjw0B21JhZRcxm1GFmfqh8dkcRPnCIKZm2_Zk=/7801523825_besprovodnye-detskie-naushniki.jpg</picture>
@@ -2130,8 +1964,8 @@
         <article>MM-2058699148</article>
         <stock_quantity>10</stock_quantity>
         <state>new</state>
-        <name>Бездротові навушники A9 Pro Bluetooth ANC ENC з сенсорним екраном Синій (MM-2058699148)</name>
-        <name_ua>Бездротові навушники A9 Pro Bluetooth ANC ENC з сенсорним екраном Синій (MM-2058699148)</name_ua>
+        <name>Навушники A9 Pro Bluetooth Синій з сенсорним екраном (MM-2058699148)</name>
+        <name_ua>Навушники A9 Pro Bluetooth Синій з сенсорним екраном (MM-2058699148)</name_ua>
         <description><![CDATA[<p><strong> Беспроводные наушники Cat Ear с ушками и LED-подсветкой</strong></p>
 <p><strong>Стиль, драйв и очаровательное сияние в одном гаджете!</strong></p>
 <p>Наушники <strong>Cat Ear</strong> - это не просто аудиоаксессуар, а настоящий хит, покоряющий сердца детей и взрослых. Яркая LED-подсветка «кошачьих ушек» создает сказочный образ, а мощный звук обеспечивает незабываемые впечатления от любимой музыки.</p>
@@ -2182,56 +2016,7 @@
 </tr>
 </tbody>
 </table>]]></description>
-        <description_ua><![CDATA[<p><strong> Бездротові навушники Cat Ear з вушками та LED-підсвіткою</strong></p>
-<p><strong>Стиль, драйв і чарівне сяйво в одному ґаджеті!</strong></p>
-<p>Наушники <strong>Cat Ear</strong> — це не просто аудіоаксесуар, а справжній хіт, що підкорює серця дітей і дорослих. Яскрава LED-підсвітка «котячих вушок» створює казковий образ, а потужний звук забезпечує незабутні враження від улюбленої музики.</p>
-<p><strong> Чому вони стануть улюбленим аксесуаром:</strong></p>
-<ul>
-<li>
-<p><strong> Сяйний дизайн:</strong> Вушка та амбушури підсвічуються яскравими кольорами, роблячи образ дитини особливим.</p>
-</li>
-<li>
-<p><strong> Професійний звук:</strong> Насолоджуйтеся кришталевими високими нотами та глибокими оксамитовими басами.</p>
-</li>
-<li>
-<p><strong>️ Комфорт "Soft Touch":</strong> М'які амбушури та регульоване наголов'я гарантують ідеальну посадку навіть для найменших меломанів.</p>
-</li>
-<li>
-<p><strong> Потужний акумулятор:</strong> До <strong>10 годин</strong> безперервної музики на одному заряді!</p>
-</li>
-</ul>
-<hr>
-<p><strong> Основні можливості та характеристики:</strong></p>
-<table>
-<thead>
-<tr>
-<td><strong>Функція</strong></td>
-<td><strong>Опис</strong></td>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><strong>Bluetooth 5.0</strong></td>
-<td>Швидке та стабільне під'єднання до iOS, Android, Windows</td>
-</tr>
-<tr>
-<td><strong>MP3-плеєр</strong></td>
-<td>Вбудований слот для MicroSD (до 32 Гб) — музика завжди із собою</td>
-</tr>
-<tr>
-<td><strong>FM-радіо</strong></td>
-<td>Слухайте улюблені радіохвилі в будь-який час</td>
-</tr>
-<tr>
-<td><strong>Режим гарнітури</strong></td>
-<td>Вбудований мікрофон для телефонних розмов</td>
-</tr>
-<tr>
-<td><strong>Дротовий режим</strong></td>
-<td>Можливість під'єднання через AUX кабель (йде в комплекті)</td>
-</tr>
-</tbody>
-</table>]]></description_ua>
+        <description_ua><![CDATA[<p>Сучасні бездротові навушники A9 Pro поєднують у собі передові технології, якісний звук та інноваційний сенсорний екран на кейсі. Це ідеальний вибір для комфортного прослуховування музики та спілкування протягом усього дня.</p><p><strong>Основні переваги:</strong></p><ul><li><strong>Сенсорний екран:</strong> зручне керування функціями прямо на зарядному кейсі.</li><li><strong>Активне шумозаглушення:</strong> повна ізоляція від сторонніх звуків для максимального занурення у музику.</li><li><strong>Якісний звук:</strong> збалансовані частоти та чисте звучання улюблених треків.</li><li><strong>Автономність:</strong> робота акумулятора до 5 годин на одному заряді.</li><li><strong>Вологозахист:</strong> надійний захист від вологи та поту під час активного використання.</li></ul><p><strong>Характеристики:</strong></p><ul><li>Тип навушників: Вакуумні</li><li>Тип підключення: Бездротові Bluetooth</li><li>Колір: Синій</li><li>Час автономної роботи: до 5 год</li><li>Радіус дії: 10 м</li><li>Особливості: Вологозахист, сенсорний екран на кейсі</li></ul>]]></description_ua>
         <param name="Тип навушників">Вакуумні</param>
         <param name="Тип підключення">Бездротові</param>
         <param name="Інтерфейс під'єднання">Bluetooth</param>
@@ -2252,6 +2037,7 @@
         <currencyId>UAH</currencyId>
         <categoryId>53004</categoryId>
         <picture>https://images.prom.ua/bLyt0o2weOpMo9ih88u72D2yIBZsHbdKJ52HRybz38E=/7944114424_ulichnaya-umnaya-wi-fi.jpg</picture>
+        <picture>https://raw.githubusercontent.com/tolyakovtun/malmag-rozetka-feed/main/images/2059298948_info.png</picture>
         <picture>https://images.prom.ua/0UGEdpWKWWi8cZFfalqRQIKsjrChDdsz-yU9VKWFyL4=/7944105357_ulichnaya-umnaya-wi-fi.jpg</picture>
         <picture>https://images.prom.ua/5Z6EEfABh4RojHwpW8dUwY5b6Mj7JBFpMhLklzLwLOQ=/7944107832_ulichnaya-umnaya-wi-fi.jpg</picture>
         <picture>https://images.prom.ua/ippx4y1236UQjiwHhP4uv4W6M-cJlMsIqhG5JYsxmFg=/5254042415_ulichnaya-umnaya-wi-fi.jpg</picture>
@@ -2260,8 +2046,8 @@
         <article>MM-2059298948</article>
         <stock_quantity>10</stock_quantity>
         <state>new</state>
-        <name>Вулична розумна Wi-Fi розетка Tuya Smart 16A (3680 Вт) IP44 з моніторингом енергоспоживання - Чорна (MM-2059298948)</name>
-        <name_ua>Вулична розумна Wi-Fi розетка Tuya Smart 16A (3680 Вт) IP44 з моніторингом енергоспоживання - Чорна (MM-2059298948)</name_ua>
+        <name>Розети розумні Tuya Smart 16A Чорний вулична Wi-Fi (MM-2059298948)</name>
+        <name_ua>Розети розумні Tuya Smart 16A Чорний вулична Wi-Fi (MM-2059298948)</name_ua>
         <description><![CDATA[<p><strong> Умная Wi-Fi розетка Tuya Smart 16A (3680W) с мониторингом энергопотребления - Уличная влагозащищенная смарт розетка IP44 (Черная)</strong></p>
 <p><strong><strong>Полный дистанционный контроль, влагозащита для улицы и энергоэффективность вашего дома!</strong></strong></p>
 <p>Автоматизируйте работу уличного и домашнего электрооборудования за считанные минуты! Вулична смарт-розетка <strong>Tuya Smart 16A</strong> разработана специально для безопасного использования на открытом воздухе, в гараже, на террасе или в саду. Благодаря стандарту влагозащиты <strong>IP44</strong> с откидной защитной крышкой, устройство надежно защищено от брызг воды, дождя и пыли. Мощность до <strong>3680 Вт (16А)</strong> позволяет подключать высоконагруженные приборы: садовые насосы, уличное освещение, обогреватели, гирлянды или бойлеры.</p>
@@ -2359,103 +2145,7 @@
 </tr>
 </tbody>
 </table>]]></description>
-        <description_ua><![CDATA[<p><strong> Розумна Wi-Fi розетка Tuya Smart 16A (3680W) з моніторингом енергоспоживання — Вулична вологозахищена смарт розетка IP44 (Чорна)</strong></p>
-<p><strong><strong>Повний дистанційний контроль, вологозахист для вулиці та енергоефективність вашої оселі!</strong></strong></p>
-<p>Автоматизуйте роботу вуличного й домашнього електрообладнання за лічені хвилини! Вулична смарт-розетка <strong>Tuya Smart 16A</strong> розроблена спеціально для безпечного використання на відкритому повітрі, у гаражі, на терасі чи в саду. Завдяки стандарту вологозахисту <strong>IP44</strong> із відкидною захисною кришкою, пристрій надійно захищений від бризок води, дощу та пилу. Потужність до <strong>3680 Вт (16А)</strong> дозволяє підключати високонавантажені прилади: садові насоси, вуличне освітлення, обігрівачі, гірлянди або бойлери.</p>
-<p><strong> Чому варто обрати саме цю вуличну смарт-розетку:</strong></p>
-<ol>
-<li>
-<p><strong>️ Надійний вологозахист IP44:</strong> Захисна відкидна кришка та ущільнений корпус убережуть контакти розетки від попадання дощових крапель, вологи та бруду.</p>
-</li>
-<li>
-<p><strong> Моніторинг енергоспоживання (Electricity Statistics):</strong> Відстежуйте споживання електроенергії підключеними приладами в режимі реального часу та переглядайте статистику витрат у додатку, щоб оптимізувати комунальні платежі.</p>
-</li>
-<li>
-<p><strong> Дистанційне керування з будь-якої точки світу:</strong> Керуйте увімкненням та вимкненням приладів безпосередньо зі смартфона через безкоштовні додатки <strong>Tuya Smart</strong> або <strong>Smart Life</strong>.</p>
-</li>
-<li>
-<p><strong>⏱️ Таймери, розклади та сценарії (Time Control):</strong> Налаштовуйте автоматичне увімкнення вуличного освітлення при настанні сутінків, графік поливу саду або запуск обігріву за розкладом.</p>
-</li>
-<li>
-<p><strong>️ Голосове керування:</strong> Повна підтримка <strong>Google Assistant</strong> та <strong>Amazon Alexa</strong> — керуйте живленням пристроїв простими голосовими командами.</p>
-</li>
-<li>
-<p><strong> Висока потужність 16А (до 3.68 кВт):</strong> Безпечно витримує високі навантаження побутової та садової техніки без ризику перегріву.</p>
-</li>
-</ol>
-<p><strong><strong> Керування та автоматизація через Tuya Smart / Smart Life</strong></strong></p>
-<ul>
-<li><strong>Дистанційний контроль через Wi-Fi 2.4 GHz:</strong> Керуйте підключеними приладами на терасі, в саду чи в гаражі через застосунок <strong>Tuya Smart</strong> або <strong>Smart Life</strong></li>
-<li><strong>Моніторинг енергоспоживання (kWh):</strong> Вбудований облік дозволяє відстежувати статистику споживання електроенергії у кіловат-годинах (<strong>kWh</strong>)</li>
-<li><strong>Автоматизація для вуличного світла та обігріву:</strong> Розетка підходить для автоматизації роботи вуличного освітлення, гірлянд, обігрівачів, садових насосів і бойлерів. <em>(Примітка для заповнення: тут доречно додати 1–2 приклади доступних у вашому застосунку режимів — наприклад, налаштування таймерів чи розкладу увімкнення/вимкнення).</em></li>
-<li><strong>Голосове керування:</strong> Підтримка <strong>Google Assistant</strong> та <strong>Amazon Alexa</strong> для керування пристроєм голосом</li>
-</ul>
-
-<p><strong> Технічні характеристики:</strong></p>
-<table>
-<thead>
-<tr>
-<td><strong>Параметр</strong></td>
-<td><strong>Значення</strong></td>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><strong>Бренд / Екосистема</strong></td>
-<td>
-<p>Tuya Smart / Smart Life</p>
-</td>
-</tr>
-<tr>
-<td><strong>Максимальний струм</strong></td>
-<td>
-<p>16 А</p>
-</td>
-</tr>
-<tr>
-<td><strong>Максимальна потужність</strong></td>
-<td>
-<p>До 3680 Вт (3.68 кВт)</p>
-</td>
-</tr>
-<tr>
-<td><strong>Стандарт захисту</strong></td>
-<td>
-<p>IP44 (волого- та пилозахищена)</p>
-</td>
-</tr>
-<tr>
-<td><strong>Бездротовий зв'язок</strong></td>
-<td>
-<p>Wi-Fi 2.4 GHz</p>
-</td>
-</tr>
-<tr>
-<td><strong>Моніторинг енергії</strong></td>
-<td>
-<p>Так (статистика споживання у kWh)</p>
-</td>
-</tr>
-<tr>
-<td><strong>Голосове керування</strong></td>
-<td>
-<p>Google Assistant, Amazon Alexa</p>
-</td>
-</tr>
-<tr>
-<td><strong>Матеріал корпусу</strong></td>
-<td>
-<p>Вогнетривкий ABS-пластик із захисною кришкою</p>
-</td>
-</tr>
-<tr>
-<td><strong>Колір</strong></td>
-<td>
-<p>Чорний (Black)</p>
-</td>
-</tr>
-</tbody>
-</table>]]></description_ua>
+        <description_ua><![CDATA[<p>Вулична розумна Wi-Fi розетка Tuya Smart створена для дистанційного керування приладами та захисту від вологи за стандартом IP44.</p><p><strong>Основні переваги:</strong></p><ul><li><strong>Вологозахист IP44:</strong> безпечне використання на вулиці завдяки захисній кришке.</li><li><strong>Енергомоніторинг:</strong> контроль споживання електроенергії в реальному часі через додаток.</li><li><strong>Дистанційне керування:</strong> керування пристроями з будь-якого місця через Wi-Fi.</li><li><strong>Потужність 3680 Вт:</strong> підтримка підключення енергоємних побутових приладів.</li></ul><p><strong>Характеристики:</strong></p><ul><li>Тип: розумна розетка</li><li>Номінальний струм: 16 А</li><li>Максимальна потужність: 3680 Вт</li><li>Степень захисту: IP44</li><li>Колір: чорний</li><li>Додаток: Smart Life / Tuya Smart</li></ul>]]></description_ua>
         <param name="Цвет корпуса">Черный</param>
         <param name="Номинальный ток">16</param>
         <param name="Степень защиты IP">44</param>
@@ -2472,6 +2162,7 @@
         <currencyId>UAH</currencyId>
         <categoryId>15230433</categoryId>
         <picture>https://images.prom.ua/94mfmdXJpZWC80i19DEklLFw8z_MgHZGSVx_Aovmdjk=/5280284503_ruchnaya-tochilka-dlya.jpg</picture>
+        <picture>https://raw.githubusercontent.com/tolyakovtun/malmag-rozetka-feed/main/images/2067341540_info.png</picture>
         <picture>https://images.prom.ua/pXIT0n5fVGoab3kne1dq_bp-LxQWlA95I81-z8nc6uM=/7801885320_ruchnaya-tochilka-dlya.jpg</picture>
         <picture>https://images.prom.ua/v0ztmIJo-mpl_gLjr-IYHQR96jQ7A2XA8e6C7r81G9g=/5280284506_ruchnaya-tochilka-dlya.jpg</picture>
         <picture>https://images.prom.ua/bOTFZRFtN5lZ1x1rWiIEOsVeLRAnD3XghqKPf37pZRo=/5280284504_ruchnaya-tochilka-dlya.jpg</picture>
@@ -2480,8 +2171,8 @@
         <article>MM-2067341540</article>
         <stock_quantity>10</stock_quantity>
         <state>new</state>
-        <name>Ручна точилка для ножів та ножиць з регулюванням кута заточування Універсальне механічне точило 4 в 1 (Чорне) (MM-2067341540)</name>
-        <name_ua>Ручна точилка для ножів та ножиць з регулюванням кута заточування Універсальне механічне точило 4 в 1 (Чорне) (MM-2067341540)</name_ua>
+        <name>Точилка ручна універсальна Чорна 4 в 1 для ножів та ножиць (MM-2067341540)</name>
+        <name_ua>Точилка ручна універсальна Чорна 4 в 1 для ножів та ножиць (MM-2067341540)</name_ua>
         <description><![CDATA[<p><strong> Ручная точилка для ножей и ножниц с регулировкой угла заточки (4 в 1)</strong></p>
 <p><strong>Профессиональная острота ваших кухонных и бытовых инструментов за несколько секунд!</strong></p>
 <p>Верните идеальную остроту кухонным, охотничним или разделочным ножам, а также кухонным и бытовым ножницам! Универсальная механическая точилка <strong>4 в 1</strong> оснащено регулятором угла заточки (Angle Adjust), позволяющим подобрать точный градус для любого типа лезвия - от тонких филейных ножей до тяжелых топирцов.</p>
@@ -2549,73 +2240,7 @@
 </tr>
 </tbody>
 </table>]]></description>
-        <description_ua><![CDATA[<p><strong> Ручна точилка для ножів та ножиць з регулюванням кута заточування (4 в 1)</strong></p>
-<p><strong>Професійна гострота ваших кухонних та побутових інструментів за кілька секунд!</strong></p>
-<p>Поверніть ідеальну гостроту кухонним, мисливським чи обробним ножам, а також кухонним та побутовим ножицям! Універсальне механічне точило <strong>4 в 1</strong> оснащене регулятором кута заточування (Angle Adjust), що дозволяє підібрати точний градус для будь-якого типу леза — від тонких філейних ножів до важких топірців.</p>
-<p><strong> Ключові переваги та особливості:</strong></p>
-<ul>
-<li>
-<p><strong>️ Регулювання кута заточування:</strong> Зручний поворотний регулятор дозволяє виставити оптимальний кут заточування для професійного догляду за різними типами лез.</p>
-</li>
-<li>
-<p><strong>4️⃣ Багатофункціональна система 4-в-1:</strong></p>
-<ul>
-<li>
-<p><strong>Слот для ножиць:</strong> Спеціальний отвір для швидкого повернення гостроти кухонним та побутовим ножицям.</p>
-</li>
-<li>
-<p><strong>Coarse (Грубе заточування):</strong> Для відновлення дуже тупих або пошкоджених лез із твердих сплавів.</p>
-</li>
-<li>
-<p><strong>Crude (Основне заточування):</strong> Для усунення мікронерівностей та формування правильного кромкового кута.</p>
-</li>
-<li>
-<p><strong>Fine (Фінішне полірування):</strong> Керамічний слот для доведення, шліфування та фінішної правки леза.</p>
-</li>
-</ul>
-</li>
-<li>
-<p><strong> Ергономічне та безпечне руків'я:</strong> Широка закрита ручка забезпечує надійне захоплення долонею, захищаючи руки під час роботи.</p>
-</li>
-<li>
-<p><strong> Антиковзна основа:</strong> Стійко фіксується на кухонному столі чи стільниці, не ковзає під час натискання.</p>
-</li>
-</ul>
-<p><strong> Технічні характеристики:</strong></p>
-<table>
-<thead>
-<tr>
-<td><strong>Параметр</strong></td>
-<td><strong>Значення</strong></td>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><strong>Тип</strong></td>
-<td>Механічна (ручна) точилка</td>
-</tr>
-<tr>
-<td><strong>Призначення</strong></td>
-<td>Для ножів (кухонних, туристичних, філейних) та ножиць</td>
-</tr>
-<tr>
-<td><strong>Кількість зон заточування</strong></td>
-<td>4 слоти (ножиці + 3 етапи для ножів)</td>
-</tr>
-<tr>
-<td><strong>Регулювання кута</strong></td>
-<td>Плавний поворотний механізм (Angle Adjust)</td>
-</tr>
-<tr>
-<td><strong>Матеріал заточувальних елементів</strong></td>
-<td>Вольфрамова сталь, керамічні та алмазні стержні</td>
-</tr>
-<tr>
-<td><strong>Колір</strong></td>
-<td>Чорний (Black)</td>
-</tr>
-</tbody>
-</table>]]></description_ua>
+        <description_ua><![CDATA[<p>Професійна ручна точилка для ножів та ножиць допоможе швидко та безпечно відновити ідеальну гостроту ваших лез у домашніх умовах.</p><p><strong>Основні переваги:</strong></p><ul><li><strong>Регулювання кута заточування:</strong> Зручний поворотний регулятор дозволяє налаштувати оптимальний градус для різних типів лез.</li><li><strong>Система 4 в 1:</strong> Включає слоти для ножиць, грубого заточування, основного доведення та фінішного полірування.</li><li><strong>Безпека використання:</strong> Ергономічне руків'я забезпечує надійний хват і захищає руки під час роботи.</li><li><strong>Настільне розміщення:</strong> Прогумована основа гарантує стійкість точила на поверхні столу.</li></ul><p><strong>Характеристики:</strong></p><ul><li>Тип: механічна точилка</li><li>Призначення: для ножів та ножиць</li><li>Колір: чорний</li><li>Розміщення: настільне</li></ul>]]></description_ua>
         <param name="Тип">Точилка механическая</param>
         <param name="Цвет">Черный</param>
         <param name="Назначение">Для ножей и ножниц</param>
@@ -3071,6 +2696,7 @@
         <currencyId>UAH</currencyId>
         <categoryId>15010107</categoryId>
         <picture>https://images.prom.ua/_2NsMOwZjfhttPxgVr0n_mxPFzS3pkPrn7VYK0CjCes=/7935615883_kontejner-dozator-dlya-detskoj.jpg</picture>
+        <picture>https://raw.githubusercontent.com/tolyakovtun/malmag-rozetka-feed/main/images/2395556003_info.png</picture>
         <picture>https://images.prom.ua/UVHI6sE3gtuhImalQPzmt8cP7aqDiQl56WNCV4ktLxU=/7829355893_kontejner-dozator-dlya-detskoj.jpg</picture>
         <picture>https://images.prom.ua/8WqSjR9UgfYbZZtorH6lycqReQL-cNMDq50CLw50xjg=/7802525796_kontejner-dozator-dlya-detskoj.jpg</picture>
         <picture>https://images.prom.ua/nLv1uBQt2aURCQ0XPoQ5UJxI8is6bW_cAfSAXVrygXs=/7829360421_kontejner-dozator-dlya-detskoj.jpg</picture>
@@ -3079,8 +2705,8 @@
         <article>MM-2395556003</article>
         <stock_quantity>10</stock_quantity>
         <state>new</state>
-        <name>Змінна силіконова трубочка Philips AVENT з насадкою та грузиком для поїльника 200/300 мл (MM-2395556003)</name>
-        <name_ua>Змінна силіконова трубочка Philips AVENT з насадкою та грузиком для поїльника 200/300 мл (MM-2395556003)</name_ua>
+        <name>Трубочка для поїльника Philips AVENT Прозорий з насадкою та грузиком (MM-2395556003)</name>
+        <name_ua>Трубочка для поїльника Philips AVENT Прозорий з насадкою та грузиком (MM-2395556003)</name_ua>
         <description><![CDATA[<p><strong> Контейнер-органайзер для детского питания</strong></p>
 <p><strong>Идеальное решение для кормления дома и в путешествиях!</strong></p>
 <p>Этот универсальный органайзер разработан, чтобы сделать жизнь молодых родителей проще. Забудьте о громоздких упаковках с смесями — теперь каждая порция молока или перекус для малыша будут аккуратно расфасованы и готовы к использованию.</p>
@@ -3147,72 +2773,7 @@
 <blockquote>
 <p><strong>Ваш идеальный спутник в дороге!</strong> С этим контейнером приготовления смеси на улице или в машине станет быстрым и гигиеническим процессом.</p>
 </blockquote>]]></description>
-        <description_ua><![CDATA[<p><strong> Контейнер-органайзер для дитячого харчування</strong></p>
-<p><strong>Ідеальне рішення для годування вдома та в подорожах!</strong></p>
-<p>Цей універсальний органайзер розроблений, щоб зробити життя молодих батьків простішим. Забудьте про громіздкі пачки з сумішами — тепер кожна порція молока чи перекус для малюка будуть акуратно розфасовані та готові до використання.</p>
-<p><strong> Головні переваги:</strong></p>
-<ul>
-<li>
-<p><strong> Модульна конструкція:</strong> 4 незалежних відділень можна комбінувати в будь-якому порядку, використовувати окремо або збирати в одну компактну пірамідку.</p>
-</li>
-<li>
-<p><strong>️ Повна безпека:</strong> Виготовлений із високоякісного <strong>харчового поліпропілену (PP)</strong>, що не містить BPA та токсинів.</p>
-</li>
-<li>
-<p><strong> Місткість 4-в-1:</strong> Один контейнер дозволяє взяти з собою 4 порцій сухого молока — цього цілком достатньо для тривалої прогулянки чи подорожі.</p>
-</li>
-<li>
-<p><strong> Універсальність:</strong> Коли малюк підросте, використовуйте його як ланч-бокс для закусок: горіхів, фруктів, кукурудзяних паличок або ягід.</p>
-</li>
-<li>
-<p><strong> Мобільність:</strong> М'яке кільце з поліуретану дозволяє зручно тримати контейнер у руці або закріпити на візку, а компактний розмір ідеально підходить для будь-якої сумочки чи рюкзака.</p>
-</li>
-</ul>
-<hr>
-<p><strong> Технічні характеристики:</strong></p>
-<table>
-<thead>
-<tr>
-<td><strong>Параметр</strong></td>
-<td><strong>Значення</strong></td>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><strong>Матеріал</strong></td>
-<td>Харчовий пластик (PP)</td>
-</tr>
-<tr>
-<td><strong>Кількість ярусів</strong></td>
-<td>4 відділення</td>
-</tr>
-<tr>
-<td><strong>Загальний розмір</strong></td>
-<td>17.5 х 7 см</td>
-</tr>
-<tr>
-<td><strong>Розмір однієї секції</strong></td>
-<td>7 х 3.5 см</td>
-</tr>
-<tr>
-<td><strong>Термостійкість</strong></td>
-<td>від -20°C до +120°C</td>
-</tr>
-</tbody>
-</table>
-<hr>
-<p><strong> Поради щодо догляду:</strong></p>
-<ol>
-<li>
-<p>Контейнер дуже легко чиститься — достатньо промити теплою водою з дитячим миючим засобом.</p>
-</li>
-<li>
-<p>Завдяки високій термостійкості, матеріал витримує стерилізацію (до 120°C).</p>
-</li>
-</ol>
-<blockquote>
-<p><strong>Ваш ідеальний супутник у дорозі!</strong> З цим контейнером приготування суміші на вулиці чи в машині стане швидким та гігієнічним процесом.</p>
-</blockquote>]]></description_ua>
+        <description_ua><![CDATA[<p>Змінна силіконова трубочка Philips AVENT з насадкою та грузиком створена для зручного використання з поїльниками об'ємом 200 та 300 мл.</p><p><strong>Основні переваги:</strong></p><ul><li><strong>Сумісність:</strong> Ідеально підходить для поїльників Philips Avent на 200 та 300 мл.</li><li><strong>Безпека:</strong> Виготовлена з якісного та безпечного харчового силікону.</li><li><strong>Зручність:</strong> Наявність грузика дозволяє малюку пити під будь-яким кутом.</li><li><strong>Комплектація:</strong> Постачається разом із насадкою та зручним футляром.</li></ul><p><strong>Характеристики:</strong></p><ul><li>Тип: Трубочка для поїльника</li><li>Матеріал: Силікон</li><li>Колір: Прозорий</li><li>Особливості: З насадкою та грузиком</li></ul>]]></description_ua>
         <param name="Тип">Трубочка для поїльника</param>
         <param name="Матеріал">Силікон</param>
         <param name="Сумісність">Philips Avent 200 мл / 300 мл</param>
@@ -3226,6 +2787,7 @@
         <currencyId>UAH</currencyId>
         <categoryId>14190901</categoryId>
         <picture>https://images.prom.ua/lD-vaKL-qmPZ6vQ_14Vi1Yz5TsGvXFMTdkHRDej2J-4=/7336278572_rele-napryazheniya-i.jpg</picture>
+        <picture>https://raw.githubusercontent.com/tolyakovtun/malmag-rozetka-feed/main/images/2395625241_info.png</picture>
         <picture>https://images.prom.ua/J47fOhlnvpMZ5TMEnBKdqhU45gbE7Tj9rw0HtJ1Hc_U=/7279117667_rele-napryazheniya-i.jpg</picture>
         <picture>https://images.prom.ua/5I7zhlppYsip74ZrE1kVF4-jy1OkoMpSY0BeSbeUKZs=/7279117673_rele-napryazheniya-i.jpg</picture>
         <picture>https://images.prom.ua/vPYWfwATYtEkmjkjsKNoy9ulwuUJi1aFbcWoq4wP-i0=/6339955147_rele-napryazheniya-i.jpg</picture>
@@ -3234,8 +2796,8 @@
         <article>MM-2395625241</article>
         <stock_quantity>10</stock_quantity>
         <state>new</state>
-        <name>Реле напруги та струму 63А з LCD-екраном Цифровий відсікач напруги 220В для всього будинку (MM-2395625241)</name>
-        <name_ua>Реле напруги та струму 63А з LCD-екраном Цифровий відсікач напруги 220В для всього будинку (MM-2395625241)</name_ua>
+        <name>Реле напруги та струму 63А з LCD-екраном цифровий відсікач 220В (MM-2395625241)</name>
+        <name_ua>Реле напруги та струму 63А з LCD-екраном цифровий відсікач 220В (MM-2395625241)</name_ua>
         <description><![CDATA[<p><strong>️ Многофункциональное реле напряжения и контроля энергии</strong></p>
 <p><strong>Максимальная защита и точный мониторинг вашей электросети</strong></p>
 <p>Это реле — интеллектуальный центр безопасности вашего дома или офиса. Оно не только защищает технику от скачков напряжения, но и работает как точный счетчик активной энергии. В случае аварийной ситуации устройство мгновенно отключает питание, спасая дорогостоящее оборудование от выхода из строя.</p>
@@ -3254,24 +2816,7 @@
 <p><strong>Настраиваемые задержки:</strong> Возможность выставить время восстановления питания и время срабатывания защиты.</p>
 </li>
 </ul>]]></description>
-        <description_ua><![CDATA[<p><strong>️ Багатофункціональне реле напруги та контролю енергії</strong></p>
-<p><strong>Максимальний захист та точний моніторинг вашої електромережі</strong></p>
-<p>Це реле — інтелектуальний центр безпеки вашого будинку чи офісу. Воно не лише захищає техніку від стрибків напруги, а й працює як точний лічильник активної енергії. У разі аварійної ситуації пристрій миттєво відключає живлення, рятуючи дороге обладнання від виходу з ладу.</p>
-<p><strong> Ключові можливості:</strong></p>
-<ul>
-<li>
-<p><strong>Комплексний захист:</strong> Реагує на перенапругу, знижену напругу та перевантаження по струму.</p>
-</li>
-<li>
-<p><strong>Інформативний РК-дисплей:</strong> Яскраве підсвічування та відображення поточних параметрів напруги та струму в реальному часі.</p>
-</li>
-<li>
-<p><strong>Інтелектуальна пам'ять:</strong> Пристрій запам'ятовує всі налаштування та зберігає інформацію про причини останнього відключення.</p>
-</li>
-<li>
-<p><strong>Налаштовувані затримки:</strong> Можливість виставити час відновлення живлення та час спрацьовування захисту.</p>
-</li>
-</ul>]]></description_ua>
+        <description_ua><![CDATA[<p>Багатофункціональне реле напруги та контролю енергії забезпечує максимальний захист та точний моніторинг вашої електромережі всього будинку.</p><p><strong>Основні переваги:</strong></p><ul><li><strong>Комплексний захист:</strong> Реагує на перенапругу, знижену напругу та перевантаження по струму.</li><li><strong>Інформативний РК-дисплей:</strong> Яскраве підсвічування та відображення поточних параметрів у реальному часі.</li><li><strong>Інтелектуальна пам'ять:</strong> Пристрій запам'ятовує всі налаштування та причини останнього відключення.</li><li><strong>Налаштовувані затримки:</strong> Можливість виставити час відновлення живлення та спрацьовування захисту.</li></ul><p><strong>Характеристики:</strong></p><ul><li><strong>Номінальний струм:</strong> 63А</li><li><strong>Кількість фаз:</strong> 1</li><li><strong>Максимальна потужність:</strong> 13.9 кВт</li><li><strong>Мінімальна напруга спрацьовування:</strong> 140В</li><li><strong>Максимальна напруга спрацьовування:</strong> 300В</li><li><strong>Індикація:</strong> Цифрова</li></ul>]]></description_ua>
         <param name="Дисплей">Да</param>
         <param name="Индикация">Цифровая</param>
         <param name="Количество фаз">1</param>
@@ -3745,6 +3290,7 @@
         <currencyId>UAH</currencyId>
         <categoryId>15010105</categoryId>
         <picture>https://images.prom.ua/mJd4ADF_kS6tkMFxdTlLFh6MmuuF_00N_hW9fjNXYwY=/7945236379_silikonovyj-gryzunok-prorezyvatel-dlya.jpg</picture>
+        <picture>https://raw.githubusercontent.com/tolyakovtun/malmag-rozetka-feed/main/images/2548979956_info.png</picture>
         <picture>https://images.prom.ua/4J8qnYzO5DtQ1V4umMPj9TQbc_-ZwZ-yhG6PQTBiKOs=/7945236384_silikonovyj-gryzunok-prorezyvatel-dlya.jpg</picture>
         <picture>https://images.prom.ua/fVt3148f0UPXzdQYH2dAkOB80UcuNR3BT49qTMr8AIY=/7945236385_silikonovyj-gryzunok-prorezyvatel-dlya.jpg</picture>
         <picture>https://images.prom.ua/ou6ChyctiE622MJicSMFN9dObxshQ_Dxx16echuOm3s=/7945236382_silikonovyj-gryzunok-prorezyvatel-dlya.jpg</picture>
@@ -3753,8 +3299,8 @@
         <article>MM-2548979956</article>
         <stock_quantity>10</stock_quantity>
         <state>new</state>
-        <name>Силіконовий гризунець-прорізувач для зубів Пульт Чорний харчовий силікон BPA-free для дітей від 3 місяців (MM-2548979956)</name>
-        <name_ua>Силіконовий гризунець-прорізувач для зубів Пульт Чорний харчовий силікон BPA-free для дітей від 3 місяців (MM-2548979956)</name_ua>
+        <name>Гризунець-прорізувач Пульт Чорний харчовий силікон BPA-free (MM-2548979956)</name>
+        <name_ua>Гризунець-прорізувач Пульт Чорний харчовий силікон BPA-free (MM-2548979956)</name_ua>
         <description><![CDATA[<p><strong><strong>Детский силиконовый грызунок-прорезыватель «Пульт» (Черный) — собственный безопасный гаджет для вашего малыша!</strong></strong></p>
 <p>Малыш постоянно охотится на настоящий телевизионный пульт или смартфон и тянет их ко рту? Вместо того, чтобы постоянно забирать опасную технику с батарейками и грязью, подарите ребенку <strong>собственный стильный «пульт»</strong>, создан специально для жеваний и игры!</p>
 <p><strong>Почему стоит выбрать именно этот прорезыватель:</strong></p>
@@ -3768,19 +3314,7 @@
 </ul>
 <p><em>Этот грызунок решает сразу две задачи родителей: облегчает дискомфорт ребенка в период прорезывания зубов и надолго отвлекает его от настоящих пультов и гаджетов.</em></p>
 <p><em></em></p>]]></description>
-        <description_ua><![CDATA[<p><strong><strong>Дитячий силіконовий гризунець-прорізувач «Пульт» (Чорний) — власний безпечний гаджет для вашого малюка!</strong></strong></p>
-<p>Малюк постійно полює на справжній телевізійний пульт чи смартфон і тягне їх до рота? Замість того, щоб постійно забирати небезпечну техніку з батарейками та брудом, подаруйте дитині <strong>власний стильний «пульт»</strong>, створений спеціально для жування та гри!</p>
-<p><strong>Чому варто обрати саме цей прорізувач:</strong></p>
-<ul>
-<li><strong>100% безпечний харчовий силікон (BPA-free):</strong> не містить бісфенолу А, токсичних домішок чи сторонніх запахів — повністю безпечний навіть при інтенсивному жуванні.</li>
-<li><strong>Подвійний рельєф для масажу ясен:</strong> з лицьового боку розташовані об'ємні різнокольорові кнопки та точкова текстура, а з тильного — рельєфні геометричні фігури та ребристі бокові краї, які делікатно масажують ясна та допомагають зняти біль і свербіж при прорізуванні перших зубів.</li>
-<li><strong>Розвиток дрібної моторики та сенсорики:</strong> контрастний чорний корпус із яскравими кнопками тренує зір, координацію «рука–око», тактильне сприйняття та знайомить із формами й кольорами.</li>
-<li><strong>Зручність у кожній деталі:</strong> продуманий отвір у нижній частині дозволяє закріпити тримач-прищіпку, щоб іграшка не падала на підлогу на прогулянці чи вдома.</li>
-<li><strong>М'який, але витривалий:</strong> еластичний матеріал не травмує ніжні ясна та стійкий до перших гострих зубчиків.</li>
-<li><strong>Легкий догляд:</strong> швидко миється теплою водою з милом або в посудомийній машині.</li>
-</ul>
-<p><em>Цей гризунець вирішує одразу дві задачі батьків: полегшує дискомфорт дитини у період прорізування зубів та надовго відволікає її від справжніх пультів і гаджетів.</em></p>
-<p><em></em></p>]]></description_ua>
+        <description_ua><![CDATA[<p>Дитячий силіконовий гризунець-прорізувач у вигляді пульта розроблений спеціально для безпечного зняття болю під час появи перших зубів. Стильний аксесуар замінить малюкові справжні гаджети та стане улюбленою іграшкою для розвитку.</p><p><strong>Основні переваги:</strong></p><ul><li><strong>Безпека матеріалу:</strong> виготовлений зі 100% харчового силікону без вмісту BPA та шкідливих домішок.</li><li><strong>Масаж ясен:</strong> рельєфна поверхня з кнопками ефективно знижує свербіж та дискомфорт у ротовій порожнині.</li><li><strong>Розвиток моторики:</strong> ергономічна форма тренує координацію рухів і тактильне сприйняття малюка.</li><li><strong>Простий догляд:</strong> виріб легко миється у теплій воді з милом та підходить для посудомийної машини.</li></ul><p><strong>Характеристики:</strong></p><ul><li><strong>Тип:</strong> прорізувач</li><li><strong>Вікова група:</strong> від 3 місяців</li><li><strong>Колір:</strong> чорний</li><li><strong>Матеріал виготовлення:</strong> харчовий силікон (BPA-free)</li><li><strong>Форма:</strong> пульт дистанційного керування</li><li><strong>Призначення:</strong> полегшення болю при прорізуванні зубів, розвиток дрібної моторики</li></ul>]]></description_ua>
         <param name="Тип">Прорезыватель</param>
         <param name="Возрастная группа">От 3-х месяцев</param>
         <param name="Цвет">Черный</param>
@@ -3898,89 +3432,6 @@
         <param name="Форм-фактор">Накладка</param>
         <param name="Матеріал">Штучна шкіра</param>
         <param name="Колір">Зелений</param>
-        <param name="Особливості">З MagSafe, Магнітний, Підтримка бездротової зарядки</param>
-        <param name="Країна-виробник товару">Китай</param>
-      </offer>
-      <offer id="2558248835" available="true">
-        <url>https://malmag.com.ua/p2558248835-kozhanyj-chehol-nakladka.html</url>
-        <price>450</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>380230</categoryId>
-        <picture>https://images.prom.ua/Gvt11Y8keVyrK7dFLz4TWZwtk0GKa2S8izAxEWFGfWQ=/6327677467_kozhanyj-chehol-nakladka-dlya.jpg</picture>
-        <picture>https://raw.githubusercontent.com/tolyakovtun/malmag-rozetka-feed/main/images/2558248835_info.png</picture>
-        <picture>https://images.prom.ua/BDc_1gQPQ7522kceWB7e9N-XOgX-ThMvCLRPgRUJN6o=/6577634374_kozhanyj-chehol-nakladka-dlya.jpg</picture>
-        <picture>https://images.prom.ua/Erb6Lgq3XVf_rbndQtkAfUPfWT89IZhw-oxKQKF4npU=/6588643018_kozhanyj-chehol-nakladka-dlya.jpg</picture>
-        <picture>https://images.prom.ua/NYuZTjzlPRoroJW7Sg15q4DIVp46CPo_7Q9464YGF1g=/6577633363_kozhanyj-chehol-nakladka-dlya.jpg</picture>
-        <picture>https://images.prom.ua/nYYFeW1QBHpfveSJZctjv6hHvXoX_W3_GiVCpuTQlz4=/6577633368_kozhanyj-chehol-nakladka-dlya.jpg</picture>
-        <vendor>Без бренду</vendor>
-        <article>S21 FE MagSafe</article>
-        <stock_quantity>10</stock_quantity>
-        <state>new</state>
-        <name>Чохол Samsung Galaxy S21 FE Синій з MagSafe (S21 FE MagSafe)</name>
-        <name_ua>Чохол Samsung Galaxy S21 FE Синій з MagSafe (S21 FE MagSafe)</name_ua>
-        <description><![CDATA[<p><strong> Кожаный чехол для Samsung Galaxy S21 FE с магнитной фиксацией</strong></p>
-<p><strong>Вдохновляющая Элегантность. Защита, которой доверяют.</strong></p>
-<p>Представляем стильный и практичный аксессуар, созданный специально для вашего <strong>Samsung Galaxy S21 FE</strong>. Этот чехол идеально сочетает в себе изящный дизайн и бескомпромиссную надежность.</p>
-<hr>
-<p><strong> Ключевые особенности:</strong></p>
-<ul>
-<li>
-<p><strong> Премиальные материалы:</strong> Выполнен из высококачественной кожи, что придает смартфону изысканный вид и приятные тактильные ощущения.</p>
-</li>
-<li>
-<p><strong> Встроенный магнит:</strong> Обеспечивает надежную фиксацию устройства и совместимость с магнитными аксессуарами.</p>
-</li>
-<li>
-<p><strong> Защита объектива:</strong> Специальная конструкция бортиков предотвращает контакт камеры с поверхностями, защищая линзы от царапин.</p>
-</li>
-<li>
-<p><strong>️ Ударопрочность:</strong> Гарантированная защита от ударов и падений, сохраняющая ваш смартфон в идеальном состоянии даже в сложных условиях.</p>
-</li>
-</ul>
-<hr>
-<p><strong> Преимущества для ежедневного использования:</strong></p>
-<ol>
-<li>
-<p><strong>Тонкий профиль:</strong> Чехол не добавляет лишнего объема, сохраняя эргономичность вашего телефона.</p>
-</li>
-<li>
-<p><strong>Полный доступ:</strong> Все порты, кнопки и динамики остаются легкодоступными благодаря точным технологическим вырезам.</p>
-</li>
-<li>
-<p><strong>Универсальный стиль:</strong> Подходит как для деловых встреч, подчеркивая статус владельца, так и для активного отдыха.</p>
-</li>
-<li>
-<p><strong>Комфортный монтаж:</strong> Аксессуар легко надевается и снимается за считанные секунды.</p>
-</li>
-</ol>
-<hr>
-<p><strong>️ Инвестиция в долговечность вашего гаджета</strong></p>
-<p>Выбирая этот чехол для <strong>Samsung S21 FE</strong>, вы делаете ставку на качество. Он станет гармоничным дополнением вашего образа и надежным щитом для смартфона на долгие годы.</p>
-<blockquote>
-<p><strong>Ваш телефон заслуживает лучшего. Доверьтесь профессиональным аксессуарам!</strong></p>
-</blockquote>
-<hr>
-<p><strong> Характеристики:</strong></p>
-<ul>
-<li>
-<p><strong>Совместимость:</strong> Samsung Galaxy S21 FE.</p>
-</li>
-<li>
-<p><strong>Материал:</strong> Качественная кожа + термополиуретановая основа.</p>
-</li>
-<li>
-<p><strong>Особенности:</strong> Магнитная фиксация, защитный бортик для камеры.</p>
-</li>
-<li>
-<p><strong>Стиль:</strong> Classic / Business.</p>
-</li>
-</ul>]]></description>
-        <description_ua><![CDATA[<p><b>Стильний та практичний чохол-накладка</b> для вашого смартфона, який поєднує витончений дизайн та надійний захист.</p><ul><li><b>Преміальні матеріали:</b> високоякісна екошкіра приємна на дотик і додає пристрою вишуканості.</li><li><b>Вбудований магніт:</b> забезпечує ідеальну сумісність з аксесуарами MagSafe та швидку бездротову зарядку.</li><li><b>Надійний захист:</b> продумана конструкція оберігає корпус та камеру від подряпин і пошкоджень під час щоденного використання.</li><li><b>Точна ергономіка:</b> тонкий профіль не збільшує габарити телефону, зберігаючи повний доступ до всіх портів і кнопок.</li></ul>]]></description_ua>
-        <param name="Сумісний бренд">Samsung</param>
-        <param name="Сумісна модель смартфона">Samsung Galaxy S21 FE</param>
-        <param name="Форм-фактор">Накладка</param>
-        <param name="Матеріал">Штучна шкіра</param>
-        <param name="Колір">Синій</param>
         <param name="Особливості">З MagSafe, Магнітний, Підтримка бездротової зарядки</param>
         <param name="Країна-виробник товару">Китай</param>
       </offer>
@@ -4912,12 +4363,13 @@
         <currencyId>UAH</currencyId>
         <categoryId>380230</categoryId>
         <picture>https://images.prom.ua/gBpcubLVVJOm6yBUYKCRSTjNZw_k4nW5hiOYHVOFVBw=/7333972202_kozhanyj-chehol-nakladka-dlya.jpg</picture>
+        <picture>https://raw.githubusercontent.com/tolyakovtun/malmag-rozetka-feed/main/images/2565105930_info.png</picture>
         <vendor>Без бренду</vendor>
         <article>S24 Plus MagSafe</article>
         <stock_quantity>10</stock_quantity>
         <state>new</state>
-        <name>Чохол-накладка з екошкіри для Samsung Galaxy S24 Plus з MagSafe Синій (S24 Plus MagSafe)</name>
-        <name_ua>Чохол-накладка з екошкіри для Samsung Galaxy S24 Plus з MagSafe Синій (S24 Plus MagSafe)</name_ua>
+        <name>Чохол Samsung Galaxy S24 Plus Синій з MagSafe (S24 Plus MagSafe)</name>
+        <name_ua>Чохол Samsung Galaxy S24 Plus Синій з MagSafe (S24 Plus MagSafe)</name_ua>
         <description><![CDATA[<p><strong> Кожаный чехол с магнитной фиксацией для Samsung Galaxy S24 Plus</strong></p>
 <p>Добавьте своему смартфону утонченности и обеспечьте ему бескомпромиссную защиту. Этот аксессуар создан для тех, кто ценит премиальное качество, функциональность и безупречный стиль.</p>
 <p><strong> Элегантный дизайн и премиальные материалы</strong></p>
@@ -4951,39 +4403,7 @@
 <p>Покупка чехла для <strong>Samsung Galaxy S24 Plus</strong> — это инвестиция в долговечность вашего гаджета. Выбирая этот аксессуар, вы сочетаете надежную "броню" для телефона с изысканным внешним видом.</p>
 </blockquote>
 <p><strong>Обеспечьте своему смартфону защиту высочайшего уровня уже сегодня!</strong></p>]]></description>
-        <description_ua><![CDATA[<p><strong> Шкіряний чохол з магнітною фіксацією для Samsung Galaxy S24 Plus</strong></p>
-<p>Додайте своєму смартфону витонченості та забезпечте йому бескомпромісний захист. Цей аксесуар створений для тих, хто цінує преміальну якість, функціональність та бездоганний стиль.</p>
-<p><strong> Елегантний дизайн та преміальні матеріали</strong></p>
-<p>Чохол виготовлений із <strong>високоякісної еко-шкіри</strong>, яка не тільки приємна на дотик, але й надає смартфону статусного вигляду. Він ідеально доповнить будь-який образ — від ділового костюма до повсякденного стилю.</p>
-<p><strong>️ Надійний захист кожного міліметра</strong></p>
-<ul>
-<li>
-<p><strong>Захист камери:</strong> Спеціальна конструкція з піднятими бортиками запобігає прямому контакту лінз із поверхнями, захищаючи їх від подряпин.</p>
-</li>
-<li>
-<p><strong>Ударостійкість:</strong> Чохол гарантує захист від ударів та падінь, зберігаючи ваш Samsung S24 Plus в ідеальному стані навіть у складних умовах.</p>
-</li>
-<li>
-<p><strong>Магнітна фіксація:</strong> Вбудований магніт забезпечує надійну посадку та стабільність пристрою.</p>
-</li>
-</ul>
-<p><strong> Зручність у деталях</strong></p>
-<ul>
-<li>
-<p><strong>Тонкий профіль:</strong> Аксесуар не додає зайвого об’єму, зберігаючи ергономіку вашого телефону.</p>
-</li>
-<li>
-<p><strong>Вільний доступ:</strong> Всі порти, кнопки та роз’єми залишаються легкодоступними.</p>
-</li>
-<li>
-<p><strong>Проста установка:</strong> Чохол легко надягається та знімається за лічені секунди.</p>
-</li>
-</ul>
-<p><strong>Чому варто обрати саме цей чохол?</strong></p>
-<blockquote>
-<p>Купівля чохла для <strong>Samsung Galaxy S24 Plus</strong> — це інвестиція у довговічність вашого гаджета. Обираючи цей аксесуар, ви поєднуєте надійну "броню" для телефона з вишуканим зовнішнім виглядом.</p>
-</blockquote>
-<p><strong>Забезпечте своєму смартфону захист найвищого рівня вже сьогодні!</strong></p>]]></description_ua>
+        <description_ua><![CDATA[<p>Стильний чохол-накладка з екошкіри для Samsung Galaxy S24 Plus поєднує в собі преміальний дизайн та надійний захист. Аксесуар забезпечує комфортне щоденне використання та підтримує бездротову зарядку.</p><br><p><strong>Основні переваги:</strong></p><ul><li><strong>Преміальні матеріали:</strong> якісна штучна шкіра приємна на дотик і довговічна у використанні.</li><li><strong>Підтримка MagSafe:</strong> вбудовані магніти гарантують надійну фіксацію та роботу бездротових зарядок.</li><li><strong>Захист від пошкоджень:</strong> накладка ефективно захищає корпус від подряпин, ударів та падінь.</li><li><strong>Тонкий профіль:</strong> чохол не збільшує габарити пристрою та зберігає його ергономіку.</li></ul><br><p><strong>Характеристики:</strong></p><ul><li>Сумісний бренд: Samsung</li><li>Сумісна модель: Samsung Galaxy S24 Plus</li><li>Форм-фактор: Накладка</li><li>Матеріал: Штучна шкіра</li><li>Колір: Синій</li><li>Особливості: З MagSafe, Магнітний, Підтримка бездротової зарядки</li></ul>]]></description_ua>
         <param name="Сумісний бренд">Samsung</param>
         <param name="Сумісна модель смартфона">Samsung Galaxy S24 Plus</param>
         <param name="Форм-фактор">Накладка</param>
