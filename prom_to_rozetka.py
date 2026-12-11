@@ -76,18 +76,24 @@ def clean_title_punctuation(title: str) -> str:
     return title
 
 
+ALLOWED_ROZETKA_TAGS = {"p", "br", "b", "strong", "ul", "ol", "li", "table", "tbody", "tr", "td", "th", "span"}
+
+
 def sanitize_rozetka_html(html_text: str) -> str:
     """Готує HTML-опис під вимоги Rozetka: тільки дозволені теги без <div>/<h2> і порожніх абзаців."""
     if not html_text:
         return ""
     text = clean_text(html_text)
-    # Замінюємо заголовки h1-h6 на жирний абзац (h1-h6 не підтримуються на Rozetka)
     text = re.sub(r"<h[1-6][^>]*>(.*?)</h[1-6]>", r"<p><strong>\1</strong></p>", text, flags=re.IGNORECASE | re.DOTALL)
-    # Прибираємо div-обгортки
-    text = re.sub(r"</?div[^>]*>", "", text, flags=re.IGNORECASE)
-    # Прибираємо атрибути з дозволених тегів (напр. style, class)
-    text = re.sub(r"<(p|ul|ol|li|b|strong|br|table|tbody|tr|td|th|span)\b[^>]*>", lambda m: f"<{m.group(1).lower()}>", text, flags=re.IGNORECASE)
-    # Прибираємо порожні абзаци
+    text = re.sub(r"<(/?)em\b[^>]*>", r"<\1strong>", text, flags=re.IGNORECASE)
+    text = re.sub(r"<hr\s*/?>", "<br>", text, flags=re.IGNORECASE)
+    # Залишаємо лише дозволені Rozetka теги та прибираємо з них атрибути
+    def _clean_tag(m):
+        slash, tag = m.group(1), m.group(2).lower()
+        if tag in ALLOWED_ROZETKA_TAGS:
+            return f"<{slash}{tag}>"
+        return ""
+    text = re.sub(r"<(/?)([a-zA-Z0-9]+)\b[^>]*>", _clean_tag, text)
     text = re.sub(r"<p>\s*(?:&nbsp;|<br\s*/?>)*\s*</p>", "", text, flags=re.IGNORECASE)
     text = text.replace("]]>", "")
     return text.strip()
