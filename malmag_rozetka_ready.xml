@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<yml_catalog date="2026-12-11 18:06">
+<yml_catalog date="2026-12-12 04:50">
   <shop>
     <name>MalMag – магазин...</name>
     <company>1010937</company>
@@ -30,6 +30,7 @@
       <category id="63715" rz_id="80027">Навушники</category>
       <category id="63719">Кабелі синхронізації</category>
       <category id="64404">Запчасти для пылесосов, пароочистителей</category>
+      <category id="71802">Комплектующие к игровым приставкам</category>
     </categories>
     <offers>
       <offer id="1484224116" available="true">
@@ -1033,6 +1034,106 @@
         <param name="Цветовая температура">2700К</param>
         <param name="Тип крепления">На поверхность</param>
         <param name="Источник питания">Аккумуляторный</param>
+      </offer>
+      <offer id="1741683395" available="true">
+        <url>https://malmag.com.ua/p1741683395-nastolnaya-hrustalnaya-led.html</url>
+        <price>440</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>39050509</categoryId>
+        <picture>https://images.prom.ua/cAjI0r_tEC3pRhrsksGgk56v3_elObMMmNiE4HrF83w=/7937252405_nastolnaya-hrustalnaya-led.jpg</picture>
+        <picture>https://raw.githubusercontent.com/tolyakovtun/malmag-rozetka-feed/main/images/1741683395_info.png</picture>
+        <picture>https://images.prom.ua/TN8HdhD5d7lr2bijraMCbC2vkU5pi7gqdKOchk22Fow=/7816796345_nastolnaya-hrustalnaya-led.jpg</picture>
+        <picture>https://images.prom.ua/1eFNevYRq4NtbmdlPtZRUPhD16gxrlf7dzBCFv-PX80=/4181301589_nastolnaya-hrustalnaya-led.jpg</picture>
+        <picture>https://images.prom.ua/tgv9iZKFWiYWd6UJBOjR3ti7BweI2BWVuZz05o1L6gw=/4181301597_nastolnaya-hrustalnaya-led.jpg</picture>
+        <picture>https://images.prom.ua/CRV45zIADs5FfjSa9mSxMDdVZTpCzVT9G18AgCe99hI=/7816802192_nastolnaya-hrustalnaya-led.jpg</picture>
+        <vendor>Без бренду</vendor>
+        <article>MM-1741683395</article>
+        <stock_quantity>10</stock_quantity>
+        <state>new</state>
+        <name>Нічник Crystal Table Lamp Різнокольоровий Алмаз (MM-1741683395)</name>
+        <name_ua>Нічник Crystal Table Lamp Різнокольоровий Алмаз (MM-1741683395)</name_ua>
+        <description><![CDATA[<p><strong> Настольная хрустальная LED лампа RGB с пультом (Crystal Table Lamp «Алмаз»)</strong></p>
+<p><strong>Невероятная атмосфера уюта, 16 цветов свечения и завораживающий эффект хрустальных граней!</strong></p>
+<p>Превратите интерьер вашей комнаты, спальни или гостиной с помощью изысканной настольной лампы <strong>Crystal Table Lamp «Алмаз»</strong>! Благодаря специальной огранковке прозрачного корпуса, при включении светильник создает на поверхности стола или стенах волшебный узор в виде распустившейся розы или сияющего алмаза. Встроенный аккумулятор делает лампу полностью автономной, позволяя использовать ее в любом месте дома или даже на улице во время вечерних посиделок.</p>
+<p><strong> Почему стоит выбрать именно эту кристальную лампу:</strong></p>
+<ol>
+<li>
+<p><strong> 16 RGB цветов и разнообразные режимы:</strong> Выбирайте подходящий цвет под ваше настроение – от теплого уютного белого до ярких динамичных оттенков для вечеринки или романтического ужина.</p>
+</li>
+<li>
+<p><strong> Двойное управление (Сенсор + Пульт ДУ):</strong></p>
+<ul>
+<li>
+<p><strong>Сенсорная панель:</strong> Коскайтесь верхушки лампы для легкого переключения цветов и включения/выключения.</p>
+</li>
+<li>
+<p><strong>Пульт дистанционного управления:</strong> Удобно регулируйте яркость, меняйте цвета и режимы свечения, не подходя с кровати или дивана.</p>
+</li>
+</ul>
+</li>
+<li>
+<p><strong> Полная автономность (Встроенный аккумулятор):</strong> Заряжается через стандартный USB кабель и работает без проводов, что делает ее незаменимым ночником и источником света во время отключений электроэнергии.</p>
+</li>
+<li>
+<p><strong> Завораживающий визуальный эффект «Алмаз»:</strong> Благодаря преломлению света сквозь хрустальные грани, лампа дарит сказочное 3D освещение, создавая невероятный уют в помещении.</p>
+</li>
+<li>
+<p><strong>️ Безопасный и прочный материал:</strong> Изготовлена из высококачественного прозрачного акрила, который по прозрачности не уступает настоящему хрусталю, но при этом устойчив к падениям и безопасен для детей.</p>
+</li>
+</ol>
+<p><strong> Технические характеристики:</strong></p>
+<table>
+
+<tr>
+<td><strong>Параметр</strong></td>
+<td><strong>Значение</strong></td>
+</tr>
+
+<tbody>
+<tr>
+<td><strong>Модель</strong></td>
+<td>Crystal Table Lamp «Алмаз»</td>
+</tr>
+<tr>
+<td><strong>Тип питания</strong></td>
+<td>Встроенный аккумулятор (зарядка через USB)</td>
+</tr>
+<tr>
+<td><strong>Источник света</strong></td>
+<td>Энергоэффективные RGB LED диоды</td>
+</tr>
+<tr>
+<td><strong>Количество цветов</strong></td>
+<td>16 оттенков + регулировка яркости</td>
+</tr>
+<tr>
+<td><strong>Способ управления</strong></td>
+<td>Сенсорный датчик на корпусе + Пульт ДУ</td>
+</tr>
+<tr>
+<td><strong>Материал корпуса</strong></td>
+<td>Прочный светопрозрачный акрил</td>
+</tr>
+<tr>
+<td><strong>Назначение</strong></td>
+<td>Ночник, настольная лампа, декоративная подсветка</td>
+</tr>
+</tbody>
+</table>]]></description>
+        <description_ua><![CDATA[<p>Сучасна настільна кришталева лампа створена для того, щоб наповнити ваш інтер'єр затишком та створити неймовірну атмосферу за допомогою світлових ефектів. Цей пристрій поєднує в собі функції елегантного нічника та стильного елемента декору.</p><p><strong>Основні переваги:</strong></p><ul><li><strong>Ефектний дизайн:</strong> Ограновування корпусу створює на поверхні навколо чарівні візерунки у вигляді алмаза.</li><li><strong>RGB підсвічування:</strong> Можливість вибору з безлічі кольорів та режимів свічення під будь-який настрій.</li><li><strong>Автономність:</strong> Вбудований акумулятор дозволяє розмістити світильник у будь-якому зручному місці без прив'язки до розетки.</li><li><strong>Зручне керування:</strong> Сенсорна панель на корпусі та пульт дистанційного керування забезпечують максимальний комфорт.</li></ul><p><strong>Характеристики:</strong></p><ul><li>Тип товару: Нічник</li><li>Живлення: Акумулятор</li><li>Час роботи: 8-10 годин</li><li>Керування: Сенсорне та пульт ДК</li><li>Потужність: 5 Вт</li></ul>]]></description_ua>
+        <param name="Тип выключателя">Сенсорный выключатель на корпусе</param>
+        <param name="Тип лампы">Светодиодная</param>
+        <param name="Цвет">Разные цвета</param>
+        <param name="Тип">Ночник</param>
+        <param name="Тип крепления">На поверхность</param>
+        <param name="Источник питания">Аккумуляторный</param>
+        <param name="Время работы">8-10 часов</param>
+        <param name="Режим питания">USB для подзарядки</param>
+        <param name="Режим управления">Сенсорное управление, пульт дистанционного управления</param>
+        <param name="Напряжение и мощность">5V &amp; 5 Вт</param>
+        <param name="Цвет СВЕТОДИОДА">Цветная (RGB)</param>
+        <param name="Лампа">Алмаз</param>
+        <param name="Коробка">Так</param>
       </offer>
       <offer id="1751442134" available="true">
         <url>https://malmag.com.ua/p1751442134-patron-elektricheskij-e27.html</url>
@@ -3017,6 +3118,147 @@
         <param name="Форм-фактор">Накладка</param>
         <param name="Матеріал">Штучна шкіра</param>
         <param name="Колір">Чорний</param>
+        <param name="Особливості">З MagSafe, Магнітний, Підтримка бездротової зарядки</param>
+        <param name="Країна-виробник товару">Китай</param>
+      </offer>
+      <offer id="2515448198" available="true">
+        <url>https://malmag.com.ua/p2515448198-dzhinsovyj-chehol-nakladka.html</url>
+        <price>440</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>380230</categoryId>
+        <picture>https://images.prom.ua/792gsWubTz9QgX1N_fVxM1d9Ot2MvcFjTgo1RTF-tgM=/7800634235_dzhinsovyj-chehol-nakladka-dlya.jpg</picture>
+        <picture>https://raw.githubusercontent.com/tolyakovtun/malmag-rozetka-feed/main/images/2515448198_info.png</picture>
+        <picture>https://images.prom.ua/agS4vX1pk_uqtZn_u3vg-N7C1rAuRUqRnx-Ui1azb8g=/6512845158_dzhinsovyj-chehol-nakladka-dlya.jpg</picture>
+        <picture>https://images.prom.ua/1O8P3qn7NE2cwfOu_VZjL0rYOVd3WW7rhzZwvLw8K18=/7800646289_dzhinsovyj-chehol-nakladka-dlya.jpg</picture>
+        <picture>https://images.prom.ua/ClEwOoMbTGw2JjmiOObxzBIMBLysC5wqCPn-mYXioOU=/7800877510_dzhinsovyj-chehol-nakladka-dlya.jpg</picture>
+        <picture>https://images.prom.ua/THsY1qCpkQwhGc6tU19uMF7vkbRFN2GCTyetdSEsmTI=/7800793844_dzhinsovyj-chehol-nakladka-dlya.jpg</picture>
+        <vendor>Без бренду</vendor>
+        <article>Case iPhone 16 Pro</article>
+        <stock_quantity>10</stock_quantity>
+        <state>new</state>
+        <name>Чохол Apple iPhone 16 Pro Синій MagSafe (Case iPhone 16 Pro)</name>
+        <name_ua>Чохол Apple iPhone 16 Pro Синій MagSafe (Case iPhone 16 Pro)</name_ua>
+        <description><![CDATA[<p><strong> Джинсовый чехол с MagSafe для Apple iPhone 16 Pro (Синий Denim)</strong></p>
+<p><strong>Стильный тканевый дизайн, приятная текстура джинсы и полная поддержка беспроводной зарядки!</strong></p>
+<p>Подчеркните свой индивидуальный стиль и обеспечьте надежную защиту для вашего iPhone 16 Pro! Тканевый чехол-накладка изготовлен из износостойкого денима синего цвета и украшен контрастными оранжевыми полосами, что придает смартфону выразительный и современный вид. Благодаря встроенному магнитному контуру <strong>MagSafe</strong>аксессуар обеспечивает мгновенную фиксацию на беспроводных зарядных устройствах, автодержателях и картхолдерах без необходимости снимать чехол.</p>
+<p><strong> Почему стоит выбрать именно этот джинсовый чехол:</strong></p>
+<ol>
+<li>
+<p><strong> Текстильная фактура Denim:</strong> Натуральная джинсовая ткань приятна на ощупь, устойчива к износу, не собирает отпечатков пальцев и отлично держится в руке, предотвращая случайное выскальзывание.</p>
+</li>
+<li>
+<p><strong> Полная совместимость с MagSafe:</strong> Мощное скрытое магнитное кольцо гарантирует быструю беспроводную зарядку и прочное крепление ко всем MagSafe-аксессуаров.</p>
+</li>
+<li>
+<p><strong> Оригинальный дизайн:</strong> Сочетание классического синего денима с акцентными оранжевыми полосками делает вид смартфона стильным и незабываемым.</p>
+</li>
+<li>
+<p><strong>️ Защита блока камер и дисплея:</strong> Усиленная защитная рамка вокруг камеры и выступающие бортики по контуру экрана оберегают линзы и стекло от царапин на плоских поверхностях.</p>
+</li>
+<li>
+<p><strong> Точное соответствие iPhone 16 Pro:</strong> Легкий доступ к портам, динамикам, новой сенсорной кнопке камеры и мягкий, четкий ход боковых дубликаторов кнопок.</p>
+</li>
+</ol>
+<p><strong> Технические характеристики:</strong></p>
+<table>
+
+<tr>
+<td><strong>Параметр</strong></td>
+<td><strong>Значение</strong></td>
+</tr>
+
+<tbody>
+<tr>
+<td><strong>Совместимость</strong></td>
+<td>
+<p>Apple iPhone 16 Pro</p>
+</td>
+</tr>
+<tr>
+<td><strong>Форм-фактор</strong></td>
+<td>
+<p>Накладка (Бампер)</p>
+</td>
+</tr>
+<tr>
+<td><strong>Внешний материал</strong></td>
+<td>
+<p>Текстиль (Джинс / Denim) + TPU</p>
+</td>
+</tr>
+<tr>
+<td><strong>Особенности</strong></td>
+<td>
+<p>Встроенный магнит MagSafe, поддержка беспроводной зарядки</p>
+</td>
+</tr>
+<tr>
+<td><strong>Защита камеры</strong></td>
+<td>
+<p>Приподнятая защитная рамка</p>
+</td>
+</tr>
+<tr>
+<td><strong>Цвет</strong></td>
+<td>
+<p>Синий с оранжевый акцентом (Blue Denim)</p>
+</td>
+</tr>
+</tbody>
+</table>]]></description>
+        <description_ua><![CDATA[<p>Стильний чохол-накладка з підтримкою MagSafe для надійного захисту вашого смартфона на кожен день.</p><p><strong>Основні переваги:</strong></p><ul><li><strong>Матеріал:</strong> зносостійкий денім синього кольору приємний на дотик і не ковзає в руці</li><li><strong>MagSafe:</strong> вбудовані потужні магніти для швидкої бездротової зарядки та аксесуарів</li><li><strong>Дизайн:</strong> стильне поєднання текстильної фактури та сучасного форм-фактора</li><li><strong>Захист:</strong> ефективно оберігає корпус від подряпин, потертостей і пошкоджень</li></ul><p><strong>Характеристики:</strong></p><ul><li>Сумісний бренд: Apple</li><li>Сумісна модель: Apple iPhone 16 Pro</li><li>Форм-фактор: Накладка</li><li>Матеріал: Джинс</li><li>Колір: Синій</li><li>Особливості: З MagSafe, Магнітний, Підтримка бездротової зарядки</li></ul>]]></description_ua>
+        <param name="Сумісний бренд">Apple</param>
+        <param name="Сумісна модель">Apple iPhone 16 Pro</param>
+        <param name="Форм-фактор">Накладка</param>
+        <param name="Матеріал">Джинс</param>
+        <param name="Колір">Синій</param>
+        <param name="Особливості">З MagSafe, Магнітний, Підтримка бездротової зарядки</param>
+        <param name="Країна-виробник товару">Китай</param>
+      </offer>
+      <offer id="2515449889" available="true">
+        <url>https://malmag.com.ua/p2515449889-kozhanyj-chehol-nakladka.html</url>
+        <price>440</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>380230</categoryId>
+        <picture>https://images.prom.ua/H2NOZBwrbKJaU6o-fCa76xyyJY-MGQgNK3L94qPTpr0=/7801859021_kozhanyj-chehol-nakladka-dlya.jpg</picture>
+        <picture>https://raw.githubusercontent.com/tolyakovtun/malmag-rozetka-feed/main/images/2515449889_info.png</picture>
+        <picture>https://images.prom.ua/C4UuqMPeC30gkkWgrBiG7jFnPPpJ1wAlwz6cggmWyvI=/7800768049_kozhanyj-chehol-nakladka-dlya.jpg</picture>
+        <picture>https://images.prom.ua/dCCIrYVa99Ml2hL-_J1-oRasSh9PLxRl9EyGSHBrnkc=/7800768048_kozhanyj-chehol-nakladka-dlya.jpg</picture>
+        <picture>https://images.prom.ua/SjTL7Kq6Ev8TwTMlOPvOe6hKd1AiNoDszeZRRvtceY0=/7800769353_kozhanyj-chehol-nakladka-dlya.jpg</picture>
+        <picture>https://images.prom.ua/az5-dN8Br4jjdcjTzWMVmQYRQF9XWLKbZZvWVd-uw1o=/7800768067_kozhanyj-chehol-nakladka-dlya.jpg</picture>
+        <vendor>Без бренду</vendor>
+        <article>Case iPhone 16 Pro</article>
+        <stock_quantity>10</stock_quantity>
+        <state>new</state>
+        <name>Чохол Apple iPhone 16 Pro коричневий з MagSafe (Case iPhone 16 Pro)</name>
+        <name_ua>Чохол Apple iPhone 16 Pro коричневий з MagSafe (Case iPhone 16 Pro)</name_ua>
+        <description><![CDATA[<p><strong> Кожаный чехол с MagSafe для Apple iPhone 16 Pro (Темно-коричневый / Brown)</strong></p>
+<p><strong>Солидный вид, премиальная кожаная фактура и полноценная поддержка беспроводной зарядки!</strong></p>
+<p>Подчеркните статус вашего iPhone 16 Pro с помощью элегантного кожаного чехла-накладки в глубоком темно-коричневом оттенке. Аксессуар сочетает в себе благородную фактуру выдержанной кожи, металлические защитные элементы и встроенное магнитное кольцо <strong>MagSafe</strong>. Он отлично защищает смартфон от ежедневных повреждений, приятно лежит в руке и придает гаджету изысканный вид.</p>
+<p><strong> Почему стоит выбрать именно этот кожаный чехол:</strong></p>
+<ol>
+<li>
+<p><strong> Премиальная экокожа с глубокой текстурой:</strong> Материал имеет приятную бархатисто-кожаную фактуру, устойчив к появлению царапин и отпечатков пальцев и не выскальзывает с ладони.</p>
+</li>
+<li>
+<p><strong> Полная поддержка MagSafe и беспроводной зарядки:</strong> Встроенное магнитное кольцо обеспечивает точное центрирование и быструю беспроводную зарядку, а также надежную фиксацию на автодержателях, павербанках и подставках.</p>
+</li>
+<li>
+<p><strong>️ Металлическая защита камеры и граней:</strong> Усиленная металлическая рамка вокруг блока камер защищает объективы от царапин на столешнице, а металлические окантовки по периметру придают дополнительную прочность при падениях.</p>
+</li>
+<li>
+<p><strong> Эргономика и точные вырезы:</strong> Разработан строго по габаритам iPhone 16 Pro с учетом разъема USB-C, динамиков и боковых кнопок.</p>
+</li>
+<li>
+<p><strong> Классический темно-коричневый стиль:</strong> Универсальный цвет, который подходит под любой дресс-код или стиль одежды.</p>
+</li>
+</ol>]]></description>
+        <description_ua><![CDATA[<p>Шкіряний чохол-накладка з MagSafe для Apple iPhone 16 Pro поєднує преміальний дизайн і надійний захист смартфона.</p><p><strong>Основні переваги:</strong></p><ul><li><strong>Преміальна екошкіра:</strong> матеріал стійкий до подряпин і приємно лежить у руці.</li><li><strong>Підтримка MagSafe:</strong> вбудовані магніти забезпечують швидку бездротову зарядку та фіксацію аксесуарів.</li><li><strong>Захист камери:</strong> посилені металеві елементи оберігають об'єктиви від пошкоджень.</li></ul><p><strong>Характеристики:</strong></p><ul><li>Тип: чохол-накладка</li><li>Матеріал: штучна шкіра</li><li>Колір: коричневий</li><li>Особливості: з MagSafe, підтримка бездротової зарядки</li></ul>]]></description_ua>
+        <param name="Сумісний бренд">Apple</param>
+        <param name="Сумісна модель">Apple iPhone 16 Pro</param>
+        <param name="Форм-фактор">Накладка</param>
+        <param name="Матеріал">Штучна шкіра</param>
+        <param name="Колір">Коричневый</param>
         <param name="Особливості">З MagSafe, Магнітний, Підтримка бездротової зарядки</param>
         <param name="Країна-виробник товару">Китай</param>
       </offer>
@@ -5254,6 +5496,90 @@
         <param name="Потужність">240 Вт</param>
         <param name="Колір">Чорний</param>
       </offer>
+      <offer id="3108275065" available="true">
+        <url>https://malmag.com.ua/p3108275065-kabel-samsung-usb.html</url>
+        <price>350</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>63719</categoryId>
+        <picture>https://images.prom.ua/DBg_pxs4FU9Dt9u1m0SyM5QPbVqUNSnPdP7QIaR8Qwo=/7802493472_kabel-samsung-usb-a.jpg</picture>
+        <picture>https://raw.githubusercontent.com/tolyakovtun/malmag-rozetka-feed/main/images/3108275065_info.png</picture>
+        <picture>https://images.prom.ua/wAMtol9NDTIsWpb6hjVUh7ZsbqKxFGOIAt8dIvj5moY=/7521764862_kabel-samsung-usb-a.jpg</picture>
+        <picture>https://images.prom.ua/HomAXJALPSorcbyBHRn-zNSJMtH07ezvUDZu8NEiu2I=/7521764860_kabel-samsung-usb-a.jpg</picture>
+        <picture>https://images.prom.ua/7mX4knUKN54tnRQ3OWmMljDriuAcPlJQQRoZy0xVGmI=/7182779225_kabel-samsung-usb-a.jpg</picture>
+        <picture>https://images.prom.ua/MVBTljdOU6vmKVY9wqp41YlmAiYIkOK2WD-JFAOBgPI=/7521771365_kabel-samsung-usb-a.jpg</picture>
+        <vendor>Samsung</vendor>
+        <article>MM-3108275065</article>
+        <stock_quantity>10</stock_quantity>
+        <state>new</state>
+        <name>Кабель USB Type-C 240 Вт Чорний 1.5 м (MM-3108275065)</name>
+        <name_ua>Кабель USB Type-C 240 Вт Чорний 1.5 м (MM-3108275065)</name_ua>
+        <description><![CDATA[<p><strong> Кабель Samsung USB-A to Type-C (1.5 м, Черный)</strong></p>
+<p><strong>Увеличенная длина, быстрая зарядка и надежная передача данных для вашего смартфона!</strong></p>
+<p>Ищете удобный и длительный в службе кабель для повседневного использования? Зарядний шнур <strong>Samsung USB-A to Type-C</strong> длиной <strong>1.5 метра</strong> обеспечивает дополнительный комфорт при пользовании смартфоном, когда розетка или повербанк находятся на расстоянии. Благодаря стандартному разъему USB-A его легко подключать к любым сетевым блокам питания, автозарядкам или компьютерам.</p>
+<p><strong> Ключевые преимущества и особенности:</strong></p>
+<ul>
+<li>
+<p><strong> Увеличенная длина (1.5 м):</strong> Позволяет свободно пользоваться гаджетом во время зарядки на диване, рабочем месте или на заднем сиденье автомобиля.</p>
+</li>
+<li>
+<p><strong> Поддержка быстрой зарядки:</strong> Обеспечивает стабильную подачу тока для быстрого и безопасного пополнения заряда аккумулятора без перегрева.</p>
+</li>
+<li>
+<p><strong> Синхронизация и передача данных:</strong> Позволяет мгновенно обмениваться фотографиями, видео и документами между смартфоном/планшетом и ПК.</p>
+</li>
+<li>
+<p><strong>️ Защита от износа:</strong> Мечная изоляция и усиленные хвостовики у коннекторов предотвращают перегибы и разрывы в самых уязвимых местах.</p>
+</li>
+<li>
+<p><strong> Сдержанный дизайн:</strong> Классический черный цвет устойчив к загрязнениям и отлично подходит к большинству аксессуаров.</p>
+</li>
+</ul>
+<p><strong> Технические характеристики:</strong></p>
+<table>
+
+<tr>
+<td><strong>Параметр</strong></td>
+<td><strong>Значение</strong></td>
+</tr>
+
+<tbody>
+<tr>
+<td><strong>Бренд</strong></td>
+<td>Samsung</td>
+</tr>
+<tr>
+<td><strong>Тип разъемов</strong></td>
+<td>USB-A to Type-C (USB to Type-C)</td>
+</tr>
+<tr>
+<td><strong>Назначение</strong></td>
+<td>Зарядка устройств + передача данных</td>
+</tr>
+<tr>
+<td><strong>Длина кабеля</strong></td>
+<td>1.5 метра (150 см)</td>
+</tr>
+<tr>
+<td><strong>Совместимость</strong></td>
+<td>Смартфоны, планшеты и другие гаджеты с разъемом Type-C</td>
+</tr>
+<tr>
+<td><strong>Материал</strong></td>
+<td>Износостойкий TPE / PVC</td>
+</tr>
+<tr>
+<td><strong>Цвет</strong></td>
+<td>Черный (Black)</td>
+</tr>
+</tbody>
+</table>]]></description>
+        <description_ua><![CDATA[<p>Якісний кабель USB - Type-C з підтримкою потужності 240 Вт для швидкого заряджання та передачі даних.</p><p><strong>Основні переваги:</strong></p><ul><li><strong>Потужність 240 Вт:</strong> Підтримка сучасного протоколу PD 3.1 для швидкого заряджання потужних пристроїв.</li><li><strong>Оптимальна довжина:</strong> Шнур на 1.5 м забезпечує зручність використання у будь-яких умовах.</li><li><strong>Надійність:</strong> Міцна конструкція стійка до зношування та частих згинань.</li></ul><p><strong>Характеристики:</strong></p><ul><li>Тип: Кабель</li><li>Тип роз'єму: USB - Type-C</li><li>Довжина кабелю: 1.5 м</li><li>Потужність: 240 Вт</li><li>Колір: Чорний</li></ul>]]></description_ua>
+        <param name="Тип">Кабель</param>
+        <param name="Тип роз'єму">USB - Type-C</param>
+        <param name="Довжина кабелю">1.5 м</param>
+        <param name="Потужність">240 Вт</param>
+        <param name="Колір">Чорний</param>
+      </offer>
       <offer id="3144047539" available="true">
         <url>https://malmag.com.ua/p3144047539-kozhanyj-chehol-nakladka.html</url>
         <price>400</price>
@@ -6038,6 +6364,243 @@
         <param name="Особливості">З MagSafe, Магнітний, Підтримка бездротової зарядки</param>
         <param name="Країна-виробник товару">Китай</param>
       </offer>
+      <offer id="3193191464" available="true">
+        <url>https://malmag.com.ua/p3193191464-chehol-nakladka-dlya.html</url>
+        <price>350</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>380230</categoryId>
+        <picture>https://images.prom.ua/2HEDsxIrAWva1cU__wU34wTb8RnursqpNqMO504t0hc=/7703475822_chehol-nakladka-dlya.jpg</picture>
+        <picture>https://raw.githubusercontent.com/tolyakovtun/malmag-rozetka-feed/main/images/3193191464_info.png</picture>
+        <picture>https://images.prom.ua/mwJ24OTx4Z8JMu3sxX3aJqYCoA_WhYEpB1IFEsk3kIg=/7703475825_chehol-nakladka-dlya.jpg</picture>
+        <picture>https://images.prom.ua/cWR2pynj9xfKy4ZknFbPumDizbijpe-OuObbS536z6A=/7703475823_chehol-nakladka-dlya.jpg</picture>
+        <picture>https://images.prom.ua/QoTOkGRCmjN2WhLDn0821P1pkgfvydUWWArdAOcvfmo=/7703475824_chehol-nakladka-dlya.jpg</picture>
+        <picture>https://images.prom.ua/I-Ce4r8WDNhJ8A32VAm3JpwU7balexaooQlUa189qno=/7702012319_chehol-nakladka-dlya.jpg</picture>
+        <vendor>Без бренду</vendor>
+        <article>Galaxy S25 Ultra</article>
+        <stock_quantity>10</stock_quantity>
+        <state>new</state>
+        <name>Чохол Samsung Galaxy S25 Ultra Сірий з MagSafe (Galaxy S25 Ultra)</name>
+        <name_ua>Чохол Samsung Galaxy S25 Ultra Сірий з MagSafe (Galaxy S25 Ultra)</name_ua>
+        <description><![CDATA[<p><strong> Чехол-накладка с текстурой кожи для Samsung Galaxy S25 Ultra (Серый)</strong></p>
+
+<p><strong>Элегантный дизайн, винтажная кожаная фактура и встроенное магнитное крепление!</strong></p>
+<p>Подчеркните стиль вашего флагмана и обеспечьте ему надежную защиту от ежедневных повреждений. Чехол-накладка серии <strong>X&amp;E</strong> для Samsung Galaxy S25 Ultra сочетает премиальную матовую экокожу с текстурой винтажной выбровки, эргономичность и поддержание магнитной фиксации. Чехол приятно лежит в руке, не оставляет отпечатков пальцев и отлично дополняет любой образ.</p>
+<p><strong> Ключевые преимущества и особенности:</strong></p>
+<ul>
+<li>
+<p><strong> Элегантная текстура кожи:</strong> Приятное на ощупь покрытие с эффектом выдержанной кожи устойчиво к износу, царапинам и загрязнениям.</p>
+</li>
+<li>
+<p><strong> Магнитная совместимость (Magnetic Absorbability):</strong> Скрытый внутренний магнитный слой обеспечивает удобную и прочную фиксацию с магнитными автодержателями и настольными подставками.</p>
+</li>
+<li>
+<p><strong>️ Защита камеры и экрана:</strong> Специальные выступающие бортики вокруг блока камер и по контуру экрана защищают линзы и дисплей от царапин при контакте с поверхностями.</p>
+</li>
+<li>
+<p><strong> Эргономика и точная посадка:</strong> Полное соответствие габаритам Samsung Galaxy S25 Ultra, с точными вырезами под динамики, разъем зарядки и мягким ходом дубликаторов кнопок.</p>
+</li>
+<li>
+<p><strong> Антискользящий эффект:</strong> Матовая фактурная поверхность предотвращает случайное выскальзывание смартфона из рук.</p>
+</li>
+</ul>
+<p><strong> Технические характеристики:</strong></p>
+<table>
+
+<tr>
+<td><strong>Параметр</strong></td>
+<td><strong>Значение</strong></td>
+</tr>
+
+<tbody>
+<tr>
+<td><strong>Совместимость</strong></td>
+<td>Samsung Galaxy S25 Ultra</td>
+</tr>
+<tr>
+<td><strong>Форм-фактор</strong></td>
+<td>Накладка (Бампер)</td>
+</tr>
+<tr>
+<td><strong>Материал</strong></td>
+<td>Текстурированная экокожа (PU) + TPU</td>
+</tr>
+<tr>
+<td><strong>Особенности</strong></td>
+<td>Скрытая магнитная пластина (Magnetic Absorbability)</td>
+</tr>
+<tr>
+<td><strong>Защита камеры</strong></td>
+<td>Приподнятая рамка вокруг объективов</td>
+</tr>
+</tbody>
+</table>]]></description>
+        <description_ua><![CDATA[<p>Стильний чохол-накладка з екошкіри та підтримкою MagSafe розроблений спеціально для вашого флагмана. Аксесуар забезпечує надійний захист та підкреслює елегантний дизайн пристрою.</p><p><strong>Основні переваги:</strong></p><ul><li><strong>Елегантна текстура:</strong> Приємне на дотик покриття стійке до подряпин та зношування.</li><li><strong>Магнітна сумісність:</strong> Вбудовані магніти забезпечують надійну фіксацію з зарядними пристроями та тримачами.</li><li><strong>Захист камери:</strong> Виступаючі бортики оберігають лінзи та екран від пошкоджень.</li><li><strong>Точна ергономіка:</strong> Повна відповідність габаритам смартфона з м'яким ходом кнопок.</li></ul><p><strong>Характеристики:</strong></p><ul><li>Тип товару: Чохол-накладка</li><li>Матеріал: Штучна шкіра</li><li>Колір: Сірий</li><li>Особливості: З MagSafe, Підтримка бездротової зарядки</li><li>Сумісність: Samsung Galaxy S25 Ultra</li></ul>]]></description_ua>
+        <param name="Сумісний бренд">Samsung</param>
+        <param name="Сумісна модель">Samsung Galaxy S25 Ultra</param>
+        <param name="Форм-фактор">Накладка</param>
+        <param name="Матеріал">Штучна шкіра</param>
+        <param name="Колір">Сірий</param>
+        <param name="Особливості">З MagSafe, Магнітний, Підтримка бездротової зарядки</param>
+        <param name="Країна-виробник товару">Китай</param>
+      </offer>
+      <offer id="3193191465" available="true">
+        <url>https://malmag.com.ua/p3193191465-chehol-nakladka-dlya.html</url>
+        <price>350</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>380230</categoryId>
+        <picture>https://images.prom.ua/1fanM6AHH-SyeSqmDCgQZLFeYPpB0D78c1qT8Voo-cM=/7703487767_chehol-nakladka-dlya.jpg</picture>
+        <picture>https://raw.githubusercontent.com/tolyakovtun/malmag-rozetka-feed/main/images/3193191465_info.png</picture>
+        <picture>https://images.prom.ua/9bjXajGtj5Emu79NpiNNAnXoz_93-cViZqFqpkDX_gg=/7703487768_chehol-nakladka-dlya.jpg</picture>
+        <picture>https://images.prom.ua/XHcebRSgXp0AKTfFYKx4CGYGetoRHbiWzmLFJq4POco=/7703487769_chehol-nakladka-dlya.jpg</picture>
+        <picture>https://images.prom.ua/bwMnjmDphNj_LeO9Xri4eEdoFZDrtIEx9jtbI7VmrXo=/7703489364_chehol-nakladka-dlya.jpg</picture>
+        <picture>https://images.prom.ua/I-Ce4r8WDNhJ8A32VAm3JpwU7balexaooQlUa189qno=/7702012319_chehol-nakladka-dlya.jpg</picture>
+        <vendor>Без бренду</vendor>
+        <article>Galaxy S25 Ultra</article>
+        <stock_quantity>10</stock_quantity>
+        <state>new</state>
+        <name>Чохол Samsung Galaxy S25 Ultra Синій З MagSafe (Galaxy S25 Ultra)</name>
+        <name_ua>Чохол Samsung Galaxy S25 Ultra Синій З MagSafe (Galaxy S25 Ultra)</name_ua>
+        <description><![CDATA[<p><strong> Чехол-накладка с текстурой кожи для Samsung Galaxy S25 Ultra (Серый)</strong></p>
+
+<p><strong>Элегантный дизайн, винтажная кожаная фактура и встроенное магнитное крепление!</strong></p>
+<p>Подчеркните стиль вашего флагмана и обеспечьте ему надежную защиту от ежедневных повреждений. Чехол-накладка серии <strong>X&amp;E</strong> для Samsung Galaxy S25 Ultra сочетает премиальную матовую экокожу с текстурой винтажной выбровки, эргономичность и поддержание магнитной фиксации. Чехол приятно лежит в руке, не оставляет отпечатков пальцев и отлично дополняет любой образ.</p>
+<p><strong> Ключевые преимущества и особенности:</strong></p>
+<ul>
+<li>
+<p><strong> Элегантная текстура кожи:</strong> Приятное на ощупь покрытие с эффектом выдержанной кожи устойчиво к износу, царапинам и загрязнениям.</p>
+</li>
+<li>
+<p><strong> Магнитная совместимость (Magnetic Absorbability):</strong> Скрытый внутренний магнитный слой обеспечивает удобную и прочную фиксацию с магнитными автодержателями и настольными подставками.</p>
+</li>
+<li>
+<p><strong>️ Защита камеры и экрана:</strong> Специальные выступающие бортики вокруг блока камер и по контуру экрана защищают линзы и дисплей от царапин при контакте с поверхностями.</p>
+</li>
+<li>
+<p><strong> Эргономика и точная посадка:</strong> Полное соответствие габаритам Samsung Galaxy S25 Ultra, с точными вырезами под динамики, разъем зарядки и мягким ходом дубликаторов кнопок.</p>
+</li>
+<li>
+<p><strong> Антискользящий эффект:</strong> Матовая фактурная поверхность предотвращает случайное выскальзывание смартфона из рук.</p>
+</li>
+</ul>
+<p><strong> Технические характеристики:</strong></p>
+<table>
+
+<tr>
+<td><strong>Параметр</strong></td>
+<td><strong>Значение</strong></td>
+</tr>
+
+<tbody>
+<tr>
+<td><strong>Совместимость</strong></td>
+<td>Samsung Galaxy S25 Ultra</td>
+</tr>
+<tr>
+<td><strong>Форм-фактор</strong></td>
+<td>Накладка (Бампер)</td>
+</tr>
+<tr>
+<td><strong>Материал</strong></td>
+<td>Текстурированная экокожа (PU) + TPU</td>
+</tr>
+<tr>
+<td><strong>Особенности</strong></td>
+<td>Скрытая магнитная пластина (Magnetic Absorbability)</td>
+</tr>
+<tr>
+<td><strong>Защита камеры</strong></td>
+<td>Приподнятая рамка вокруг объективов</td>
+</tr>
+</tbody>
+</table>]]></description>
+        <description_ua><![CDATA[<p>Стильний чохол-накладка з екошкіри для вашого смартфона забезпечує надійний захист та комфортне щоденне використання.</p><p><strong>Основні переваги:</strong></p><ul><li><strong>Елегантний дизайн:</strong> приємна на дотик фактура якісної екошкіри підкреслює статус пристрою.</li><li><strong>Підтримка MagSafe:</strong> вбудовані магніти дозволяють використовувати бездротову зарядку та аксесуари без зняття чохла.</li><li><strong>Надійний захист:</strong> виступаючі бортики захищають екран і блок камери від подряпин.</li><li><strong>Точна посадка:</strong> ідеально відповідає розмірам корпусу з усіма необхідними вирізами.</li></ul><p><strong>Характеристики:</strong></p><ul><li>Сумісний бренд: Samsung</li><li>Сумісна модель: Samsung Galaxy S25 Ultra</li><li>Форм-фактор: Накладка</li><li>Матеріал: Штучна шкіра</li><li>Колір: Синій</li><li>Особливості: З MagSafe, Магнітний</li></ul>]]></description_ua>
+        <param name="Сумісний бренд">Samsung</param>
+        <param name="Сумісна модель">Samsung Galaxy S25 Ultra</param>
+        <param name="Форм-фактор">Накладка</param>
+        <param name="Матеріал">Штучна шкіра</param>
+        <param name="Колір">Синій</param>
+        <param name="Особливості">З MagSafe, Магнітний, Підтримка бездротової зарядки</param>
+        <param name="Країна-виробник товару">Китай</param>
+      </offer>
+      <offer id="3193191467" available="true">
+        <url>https://malmag.com.ua/p3193191467-chehol-nakladka-dlya.html</url>
+        <price>350</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>380230</categoryId>
+        <picture>https://images.prom.ua/8QERlvqVSRKCcR_ccBEZ4IeNovkVgFCxuz8JLSl4jbw=/7703491657_chehol-nakladka-dlya.jpg</picture>
+        <picture>https://raw.githubusercontent.com/tolyakovtun/malmag-rozetka-feed/main/images/3193191467_info.png</picture>
+        <picture>https://images.prom.ua/5pTZtv4vJmZwwXNWEkPqcE3avD-yw4UtBiyc-nKQ5ss=/7703491656_chehol-nakladka-dlya.jpg</picture>
+        <picture>https://images.prom.ua/mNgTRDqSmapgwRPMgR6j8YGhS5BBKVOFQEtk7HJBKlQ=/7703491658_chehol-nakladka-dlya.jpg</picture>
+        <picture>https://images.prom.ua/Scim12-kGjVjkBYhWyiH0qfBfIGoLTfDnBorTQ-P3Ec=/7703491659_chehol-nakladka-dlya.jpg</picture>
+        <picture>https://images.prom.ua/I-Ce4r8WDNhJ8A32VAm3JpwU7balexaooQlUa189qno=/7702012319_chehol-nakladka-dlya.jpg</picture>
+        <vendor>Без бренду</vendor>
+        <article>Galaxy S25 Ultra</article>
+        <stock_quantity>10</stock_quantity>
+        <state>new</state>
+        <name>Чохол Samsung Galaxy S25 Ultra Зелений Магнітний з MagSafe (Galaxy S25 Ultra)</name>
+        <name_ua>Чохол Samsung Galaxy S25 Ultra Зелений Магнітний з MagSafe (Galaxy S25 Ultra)</name_ua>
+        <description><![CDATA[<p><strong> Чехол-накладка с текстурой кожи для Samsung Galaxy S25 Ultra (Серый)</strong></p>
+
+<p><strong>Элегантный дизайн, винтажная кожаная фактура и встроенное магнитное крепление!</strong></p>
+<p>Подчеркните стиль вашего флагмана и обеспечьте ему надежную защиту от ежедневных повреждений. Чехол-накладка серии <strong>X&amp;E</strong> для Samsung Galaxy S25 Ultra сочетает премиальную матовую экокожу с текстурой винтажной выбровки, эргономичность и поддержание магнитной фиксации. Чехол приятно лежит в руке, не оставляет отпечатков пальцев и отлично дополняет любой образ.</p>
+<p><strong> Ключевые преимущества и особенности:</strong></p>
+<ul>
+<li>
+<p><strong> Элегантная текстура кожи:</strong> Приятное на ощупь покрытие с эффектом выдержанной кожи устойчиво к износу, царапинам и загрязнениям.</p>
+</li>
+<li>
+<p><strong> Магнитная совместимость (Magnetic Absorbability):</strong> Скрытый внутренний магнитный слой обеспечивает удобную и прочную фиксацию с магнитными автодержателями и настольными подставками.</p>
+</li>
+<li>
+<p><strong>️ Защита камеры и экрана:</strong> Специальные выступающие бортики вокруг блока камер и по контуру экрана защищают линзы и дисплей от царапин при контакте с поверхностями.</p>
+</li>
+<li>
+<p><strong> Эргономика и точная посадка:</strong> Полное соответствие габаритам Samsung Galaxy S25 Ultra, с точными вырезами под динамики, разъем зарядки и мягким ходом дубликаторов кнопок.</p>
+</li>
+<li>
+<p><strong> Антискользящий эффект:</strong> Матовая фактурная поверхность предотвращает случайное выскальзывание смартфона из рук.</p>
+</li>
+</ul>
+<p><strong> Технические характеристики:</strong></p>
+<table>
+
+<tr>
+<td><strong>Параметр</strong></td>
+<td><strong>Значение</strong></td>
+</tr>
+
+<tbody>
+<tr>
+<td><strong>Совместимость</strong></td>
+<td>Samsung Galaxy S25 Ultra</td>
+</tr>
+<tr>
+<td><strong>Форм-фактор</strong></td>
+<td>Накладка (Бампер)</td>
+</tr>
+<tr>
+<td><strong>Материал</strong></td>
+<td>Текстурированная экокожа (PU) + TPU</td>
+</tr>
+<tr>
+<td><strong>Особенности</strong></td>
+<td>Скрытая магнитная пластина (Magnetic Absorbability)</td>
+</tr>
+<tr>
+<td><strong>Защита камеры</strong></td>
+<td>Приподнятая рамка вокруг объективов</td>
+</tr>
+</tbody>
+</table>]]></description>
+        <description_ua><![CDATA[<p>Стильний чохол-накладка з екошкіри та підтримкою MagSafe для надійного захисту та зручного щоденного використання вашого смартфона.</p><p><strong>Основні переваги:</strong></p><ul><li><strong>Елегантний дизайн:</strong> Фактурна екошкіра приємна на дотик і стійка до зношування.</li><li><strong>MagSafe:</strong> Вбудовані магніти забезпечують надійну фіксацію з аксесуарами та зарядними пристроями.</li><li><strong>Захист екрана:</strong> Виступаючі бортики запобігають появі подряпин на камери та дисплеї.</li><li><strong>Точна посадка:</strong> Повна сумісність з усіма роз'ємами та елементами управління смартфона.</li></ul><p><strong>Характеристики:</strong></p><ul><li>Сумісний бренд: Samsung</li><li>Сумісна модель: Samsung Galaxy S25 Ultra</li><li>Форм-фактор: Накладка</li><li>Матеріал: Штучна шкіра</li><li>Колір: Зелений</li><li>Особливості: З MagSafe, Магнітний, Підтримка бездротової зарядки</li></ul>]]></description_ua>
+        <param name="Сумісний бренд">Samsung</param>
+        <param name="Сумісна модель">Samsung Galaxy S25 Ultra</param>
+        <param name="Форм-фактор">Накладка</param>
+        <param name="Матеріал">Штучна шкіра</param>
+        <param name="Колір">Зелений</param>
+        <param name="Особливості">З MagSafe, Магнітний, Підтримка бездротової зарядки</param>
+        <param name="Країна-виробник товару">Китай</param>
+      </offer>
       <offer id="3193248311" available="true">
         <url>https://malmag.com.ua/p3193248311-portativnyj-besprovodnoj-podogrevatel.html</url>
         <price>550</price>
@@ -6282,6 +6845,100 @@
         <param name="Радіус дії">10 м</param>
         <param name="Особливості">Вологозахист, сенсорний екран на кейсі</param>
       </offer>
+      <offer id="3237731320" available="true">
+        <url>https://malmag.com.ua/p3237731320-dzhinsovyj-chehol-nakladka.html</url>
+        <price>440</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>380230</categoryId>
+        <picture>https://images.prom.ua/W7QIf_vgu4qqMB_f_SEXI1fnzGfUtEDMpoon6mPFReM=/7800850362_dzhinsovyj-chehol-nakladka-dlya.jpg</picture>
+        <picture>https://raw.githubusercontent.com/tolyakovtun/malmag-rozetka-feed/main/images/3237731320_info.png</picture>
+        <picture>https://images.prom.ua/-a_7vFVoAKsjb8FMDGx_LGyihRJChvojqaK5dVzsOtg=/7800850359_dzhinsovyj-chehol-nakladka-dlya.jpg</picture>
+        <picture>https://images.prom.ua/OQb5lm5jAHhp9H76j10VnuGtkdKVHriyQBiwqGkehVQ=/7800850364_dzhinsovyj-chehol-nakladka-dlya.jpg</picture>
+        <picture>https://images.prom.ua/ArtNY5RkldNnIAPbP0YsDk4DWupemVAld1ya35XeFrI=/7800881815_dzhinsovyj-chehol-nakladka-dlya.jpg</picture>
+        <picture>https://images.prom.ua/D6kqaKgU7lr96260pfYYv6GI5akO4OmWI82XK_OYlYA=/7800851260_dzhinsovyj-chehol-nakladka-dlya.jpg</picture>
+        <vendor>Без бренду</vendor>
+        <article>Case iPhone 16 Pro</article>
+        <stock_quantity>10</stock_quantity>
+        <state>new</state>
+        <name>Чохол Apple iPhone 16 Pro Рожевий з MagSafe (Case iPhone 16 Pro)</name>
+        <name_ua>Чохол Apple iPhone 16 Pro Рожевий з MagSafe (Case iPhone 16 Pro)</name_ua>
+        <description><![CDATA[<p><strong> Джинсовый чехол с MagSafe для Apple iPhone 16 Pro (Синий Denim)</strong></p>
+<p><strong>Стильный тканевый дизайн, приятная текстура джинсы и полная поддержка беспроводной зарядки!</strong></p>
+<p>Подчеркните свой индивидуальный стиль и обеспечьте надежную защиту для вашего iPhone 16 Pro! Тканевый чехол-накладка изготовлен из износостойкого денима синего цвета и украшен контрастными оранжевыми полосами, что придает смартфону выразительный и современный вид. Благодаря встроенному магнитному контуру <strong>MagSafe</strong>аксессуар обеспечивает мгновенную фиксацию на беспроводных зарядных устройствах, автодержателях и картхолдерах без необходимости снимать чехол.</p>
+<p><strong> Почему стоит выбрать именно этот джинсовый чехол:</strong></p>
+<ol>
+<li>
+<p><strong> Текстильная фактура Denim:</strong> Натуральная джинсовая ткань приятна на ощупь, устойчива к износу, не собирает отпечатков пальцев и отлично держится в руке, предотвращая случайное выскальзывание.</p>
+</li>
+<li>
+<p><strong> Полная совместимость с MagSafe:</strong> Мощное скрытое магнитное кольцо гарантирует быструю беспроводную зарядку и прочное крепление ко всем MagSafe-аксессуаров.</p>
+</li>
+<li>
+<p><strong> Оригинальный дизайн:</strong> Сочетание классического синего денима с акцентными оранжевыми полосками делает вид смартфона стильным и незабываемым.</p>
+</li>
+<li>
+<p><strong>️ Защита блока камер и дисплея:</strong> Усиленная защитная рамка вокруг камеры и выступающие бортики по контуру экрана оберегают линзы и стекло от царапин на плоских поверхностях.</p>
+</li>
+<li>
+<p><strong> Точное соответствие iPhone 16 Pro:</strong> Легкий доступ к портам, динамикам, новой сенсорной кнопке камеры и мягкий, четкий ход боковых дубликаторов кнопок.</p>
+</li>
+</ol>
+<p><strong> Технические характеристики:</strong></p>
+<table>
+
+<tr>
+<td><strong>Параметр</strong></td>
+<td><strong>Значение</strong></td>
+</tr>
+
+<tbody>
+<tr>
+<td><strong>Совместимость</strong></td>
+<td>
+<p>Apple iPhone 16 Pro</p>
+</td>
+</tr>
+<tr>
+<td><strong>Форм-фактор</strong></td>
+<td>
+<p>Накладка (Бампер)</p>
+</td>
+</tr>
+<tr>
+<td><strong>Внешний материал</strong></td>
+<td>
+<p>Текстиль (Джинс / Denim) + TPU</p>
+</td>
+</tr>
+<tr>
+<td><strong>Особенности</strong></td>
+<td>
+<p>Встроенный магнит MagSafe, поддержка беспроводной зарядки</p>
+</td>
+</tr>
+<tr>
+<td><strong>Защита камеры</strong></td>
+<td>
+<p>Приподнятая защитная рамка</p>
+</td>
+</tr>
+<tr>
+<td><strong>Цвет</strong></td>
+<td>
+<p>Синий с оранжевый акцентом (Blue Denim)</p>
+</td>
+</tr>
+</tbody>
+</table>]]></description>
+        <description_ua><![CDATA[<p>Стильний чохол-накладка забезпечує надійний захист смартфона та повну підтримку бездротових технологій. Аксесуар гармонійно поєднує практичні матеріали та сучасний дизайн.</p><p><strong>Основні переваги:</strong></p><ul><li><strong>Матеріал:</strong> зносостійка поверхня стійка до повсякденного використання та приємна на дотик.</li><li><strong>MagSafe:</strong> вбудовані магніти гарантують швидку зарядку та надійне кріплення аксесуарів.</li><li><strong>Захист:</strong> надійно оберігає корпус від подряпин, потертостей та випадкових ударів.</li><li><strong>Ергономіка:</strong> точні вирізи під усі роз'єми та кнопки забезпечують комфортне керування.</li></ul><p><strong>Характеристики:</strong></p><ul><li>Сумісний бренд: Apple</li><li>Сумісна модель: Apple iPhone 16 Pro</li><li>Форм-фактор: Накладка</li><li>Матеріал: Джинс</li><li>Колір: Рожевий</li><li>Особливості: З MagSafe, Магнітний, Підтримка бездротової зарядки</li></ul>]]></description_ua>
+        <param name="Сумісний бренд">Apple</param>
+        <param name="Сумісна модель">Apple iPhone 16 Pro</param>
+        <param name="Форм-фактор">Накладка</param>
+        <param name="Матеріал">Джинс</param>
+        <param name="Колір">Розовый</param>
+        <param name="Особливості">З MagSafe, Магнітний, Підтримка бездротової зарядки</param>
+        <param name="Країна-виробник товару">Китай</param>
+      </offer>
       <offer id="3238231015" available="true">
         <url>https://malmag.com.ua/p3238231015-kabel-type-type.html</url>
         <price>750</price>
@@ -6422,6 +7079,245 @@
         <param name="Потужність">240 Вт</param>
         <param name="Колір">Зелений</param>
         <param name="Матеріал">Мідь</param>
+      </offer>
+      <offer id="3242707754" available="true">
+        <url>https://malmag.com.ua/p3242707754-kabel-type-type.html</url>
+        <price>300</price>
+        <price_old>440</price_old>
+        <currencyId>UAH</currencyId>
+        <categoryId>5090319</categoryId>
+        <picture>https://images.prom.ua/0OdvucMCRMGZL9q6FVGMTZvRQfPsikwdiXw02ei_f3A=/7937193783_kabel-type-c--.jpg</picture>
+        <picture>https://raw.githubusercontent.com/tolyakovtun/malmag-rozetka-feed/main/images/3242707754_info.png</picture>
+        <picture>https://images.prom.ua/4Bqxq7fZTWllNGwzReKcpK5-y1h2yeb7xWI06gPS2uM=/7815428629_kabel-type-c--.jpg</picture>
+        <picture>https://images.prom.ua/qSRZRnx6oeHpv-WuawPebfe00qPv7jsOMj__JjBY_Ig=/7815429354_kabel-type-c--.jpg</picture>
+        <picture>https://images.prom.ua/m5mqBImXPJTgLycf4Stu4x_XxM-U9IHp7KCU9FCwlCo=/7815429341_kabel-type-c--.jpg</picture>
+        <picture>https://images.prom.ua/eIBxnxPmZ_wt9VjocV0tmlXE6CD3Y2f-ZcH8tH8cN-g=/7815429352_kabel-type-c--.jpg</picture>
+        <vendor>Без бренду</vendor>
+        <article>MM-3242707754</article>
+        <stock_quantity>10</stock_quantity>
+        <state>new</state>
+        <name>Кабель Type-C Type-C 2 в 1 помаранчевий 66W 150см (MM-3242707754)</name>
+        <name_ua>Кабель Type-C Type-C 2 в 1 помаранчевий 66W 150см (MM-3242707754)</name_ua>
+        <description><![CDATA[<p><strong>Кабель Type-C – Type-C 2 в 1 с подставкой для телефона, оранжевый</strong></p>
+<p><strong>Заряжай смартфон и наслаждайся любимым контентом с максимальным комфортом!</strong></p>
+<p>Кабель <strong>Type-C – Type-C 2 в 1</strong> — это практичный аксессуар, который сочетает две полезные функции: зарядка устройств и удобную подставку для смартфона.</p>
+<p>Благодаря компактной конструкции и яркому оранжевому цвету он станет незаменимым помощником дома, в офисе, во время путешествий или отдыха.</p>
+<p><strong>Преимущества кабеля 2 в 1</strong></p>
+<ul>
+<li>
+<p><strong>Две функции в одном аксессуаре.</strong> Используй кабель для зарядки устройств с разъемом USB-C, а встроенную подставку — для комфортного размещения смартфона.</p>
+</li>
+<li>
+<p><strong>Удобный просмотр видео.</strong> Смотри фильмы, общайся в видеочатах, просматривай рецепты или учебные материалы, не держа телефон в руках.</p>
+</li>
+<li>
+<p><strong>Компактный и легкий.</strong> Кабель и подставка не занимают много места, поэтому их удобно носить с собой в сумке или рюкзаке.</p>
+</li>
+<li>
+<p><strong>Практичная складная конструкция.</strong> Металлические опоры подставки легко раскладываются и складываются для хранения.</p>
+</li>
+<li>
+<p><strong>Стильный дизайн.</strong> Насыщенный оранжевый цвет добавляет аксессуару оригинальности и помогает быстро находить его среди других вещей.</p>
+</li>
+<li>
+<p><strong>Всегда под рукой.</strong> Подставку можно прикрепить с помощью предусмотренного шнурка, чтобы удобно брать ее с собой.</p>
+</li>
+</ul>
+<p><strong>Почему стоит выбрать именно этот кабель?</strong></p>
+<p>Вместо двух отдельных аксессуаров ты получаешь <strong>одно компактное решение для зарядки и комфортного пользования смартфоном</strong>.</p>
+<p>Больше не нужно искать, на что опереть телефон во время просмотра видео или видеозвонка. Просто расклади подставку, установи смартфон и наслаждайся свободными руками.</p>
+<p><strong>Основные характеристики</strong></p>
+<ul>
+<li>
+<p><strong>Тип товара:</strong> кабель для зарядки с подставкой для телефона</p>
+</li>
+<li>
+<p><strong>Разъемы:</strong> USB Type-C – USB Type-C</p>
+</li>
+<li>
+<p><strong>Функциональность:</strong> 2 в 1 (зарядка + подставка)</p>
+</li>
+<li>
+<p><strong>Конструкция подставки:</strong> складная, с металлическими опорами</p>
+</li>
+<li>
+<p><strong>Цвет:</strong> оранжевый</p>
+</li>
+<li>
+<p><strong>Особенности:</strong> компактный дизайн, шнурок для крепления</p>
+</li>
+<li>
+<p><strong>Совместимость:</strong> устройства с соответствующим разъемом USB-C</p>
+</li>
+</ul>
+<p><strong>Кабель Type-C – Type-C 2 в 1 – это удобство в каждой детали!</strong> Практичный выбор для ежедневного использования и оригинальный небольшой подарок для любителей полезных гаджетов.</p>]]></description>
+        <description_ua><![CDATA[<p>Кабель Type-C – Type-C 2 в 1 поєднує функцію швидкого заряджання та зручну підставку для телефону. Аксесуар забезпечує максимальний комфорт під час використання вдома чи в офісі.</p><p><strong>Основні переваги:</strong></p><ul><li><strong>Дві функції в одному:</strong> заряджання пристроїв та зручна підставка для смартфона.</li><li><strong>Зручний перегляд відео:</strong> дозволяє дивитися фільми та спілкуватися в чатах без необхідності тримати телефон у руках.</li><li><strong>Швидка зарядка:</strong> підтримка вихідної потужності 66W для ефективного живлення ваших гаджетів.</li><li><strong>Стильний дизайн:</strong> яскравий помаранчевий колір та практична складна конструкція.</li></ul><p><strong>Характеристики:</strong></p><ul><li><strong>Призначення:</strong> Універсальне</li><li><strong>Тип роз'єму:</strong> Type-C на Type-C</li><li><strong>Вихідна потужність:</strong> 66 Вт</li><li><strong>Довжина кабелю:</strong> 150 см</li><li><strong>Швидка зарядка:</strong> Так</li><li><strong>Колір:</strong> Оранжевый</li></ul>]]></description_ua>
+        <param name="Назначение">Универсальное</param>
+        <param name="Выходная мощность">66</param>
+        <param name="Цвет">Оранжевый</param>
+        <param name="Быстрая зарядка">Да</param>
+        <param name="Длинна кабеля">150</param>
+      </offer>
+      <offer id="3242715910" available="true">
+        <url>https://malmag.com.ua/p3242715910-kabel-type-type.html</url>
+        <price>300</price>
+        <price_old>440</price_old>
+        <currencyId>UAH</currencyId>
+        <categoryId>5090319</categoryId>
+        <picture>https://images.prom.ua/1pcEPWIIn0SFuvAbpfbBRFeIBpOBMG_EpbQwOv1kRoY=/7937193457_kabel-type-c--.jpg</picture>
+        <picture>https://raw.githubusercontent.com/tolyakovtun/malmag-rozetka-feed/main/images/3242715910_info.png</picture>
+        <picture>https://images.prom.ua/DcoWZevrng16gKkfBgpnAiZt5G87G5w13PfJP7jS0fg=/7815518188_kabel-type-c--.jpg</picture>
+        <picture>https://images.prom.ua/dkWKjVaJU-PdAsdN4BWy2oRnJOyP2AFTD0-YPf7E4IY=/7815518182_kabel-type-c--.jpg</picture>
+        <picture>https://images.prom.ua/W7HaefpCQbijVpk0Nz15jftICQ43GHr7YtwZozXg8QM=/7815518195_kabel-type-c--.jpg</picture>
+        <picture>https://images.prom.ua/GKoGjr4uLRac9c-xWMMvRV8mwIYZ-s7ul-SI6kwCmic=/7815518190_kabel-type-c--.jpg</picture>
+        <picture>https://images.prom.ua/eh-niivuETlUo4t37kBf7mZSTA6x5hERhG_NgcZxdvo=/7815518187_kabel-type-c--.jpg</picture>
+        <vendor>Без бренду</vendor>
+        <article>MM-3242715910</article>
+        <stock_quantity>10</stock_quantity>
+        <state>new</state>
+        <name>Кабель Type-C Type-C 2 в 1 з підставкою чорний 66W 150см (MM-3242715910)</name>
+        <name_ua>Кабель Type-C Type-C 2 в 1 з підставкою чорний 66W 150см (MM-3242715910)</name_ua>
+        <description><![CDATA[<p><strong>Кабель Type-C – Type-C 2 в 1 со встроенной подставкой для телефона, черный</strong></p>
+<p><strong>Заряжай смартфон и наслаждайся любимым контентом с максимальным комфортом!</strong></p>
+<p>Кабель <strong>Type-C – Type-C 2 в 1</strong> — это практичный аксессуар, который сочетает две полезные функции: зарядка устройств и удобную подставку для смартфона.</p>
+<p>Благодаря компактной конструкции и яркому оранжевому цвету он станет незаменимым помощником дома, в офисе, во время путешествий или отдыха.</p>
+<p><strong>Преимущества кабеля 2 в 1</strong></p>
+<ul>
+<li>
+<p><strong>Две функции в одном аксессуаре.</strong> Используй кабель для зарядки устройств с разъемом USB-C, а встроенную подставку — для комфортного размещения смартфона.</p>
+</li>
+<li>
+<p><strong>Удобный просмотр видео.</strong> Смотри фильмы, общайся в видеочатах, просматривай рецепты или учебные материалы, не держа телефон в руках.</p>
+</li>
+<li>
+<p><strong>Компактный и легкий.</strong> Кабель и подставка не занимают много места, поэтому их удобно носить с собой в сумке или рюкзаке.</p>
+</li>
+<li>
+<p><strong>Практичная складная конструкция.</strong> Металлические опоры подставки легко раскладываются и складываются для хранения.</p>
+</li>
+<li>
+<p><strong>Стильный дизайн.</strong> </p>
+</li>
+<li>
+<p><strong>Всегда под рукой.</strong> Подставку можно прикрепить с помощью предусмотренного шнурка, чтобы удобно брать ее с собой.</p>
+</li>
+</ul>
+<p><strong>Почему стоит выбрать именно этот кабель?</strong></p>
+<p>Вместо двух отдельных аксессуаров ты получаешь <strong>одно компактное решение для зарядки и комфортного пользования смартфоном</strong>.</p>
+<p>Больше не нужно искать, на что опереть телефон во время просмотра видео или видеозвонка. Просто расклади подставку, установи смартфон и наслаждайся свободными руками.</p>
+<p><strong>Основные характеристики</strong></p>
+<ul>
+<li>
+<p><strong>Тип товара:</strong> кабель для зарядки с подставкой для телефона</p>
+</li>
+<li>
+<p><strong>Разъемы:</strong> USB Type-C – USB Type-C</p>
+</li>
+<li>
+<p><strong>Функциональность:</strong> 2 в 1 (зарядка + подставка)</p>
+</li>
+<li>
+<p><strong>Конструкция подставки:</strong> складная, с металлическими опорами</p>
+</li>
+<li>
+<p><strong>Цвет:</strong> черный</p>
+</li>
+<li>
+<p><strong>Особенности:</strong> компактный дизайн, шнурок для крепления</p>
+</li>
+<li>
+<p><strong>Совместимость:</strong> устройства с соответствующим разъемом USB-C</p>
+</li>
+</ul>
+<p><strong>Кабель Type-C – Type-C 2 в 1 – это удобство в каждой детали!</strong> Практичный выбор для ежедневного использования и оригинальный небольшой подарок для любителей полезных гаджетов.</p>]]></description>
+        <description_ua><![CDATA[<p>Універсальний кабель Type-C – Type-C 2 в 1 із вбудованою підставкою забезпечує швидку зарядку гаджетів та комфортний перегляд відео.</p><p><strong>Основні переваги:</strong></p><ul><li><strong>2 в 1:</strong> Поєднує функцію швидкої зарядки та зручної настільної підставки для смартфона.</li><li><strong>Потужність 66W:</strong> Підтримує швидку зарядку сумісних мобільних пристроїв.</li><li><strong>Довжина 150 см:</strong> Оптимальний розмір кабелю для комфортного підключення вдома чи в офісі.</li><li><strong>Компактність:</strong> Складна конструкція зручна для транспортування у сумці або рюкзаку.</li></ul><p><strong>Характеристики:</strong></p><ul><li><strong>Призначення:</strong> Універсальне</li><li><strong>Вихідна потужність:</strong> 66 Вт</li><li><strong>Колір:</strong> Чорний</li><li><strong>Швидка зарядка:</strong> Так</li><li><strong>Довжина кабелю:</strong> 150 см</li></ul>]]></description_ua>
+        <param name="Назначение">Универсальное</param>
+        <param name="Выходная мощность">66</param>
+        <param name="Цвет">Черный</param>
+        <param name="Быстрая зарядка">Да</param>
+        <param name="Длинна кабеля">150</param>
+      </offer>
+      <offer id="3243208439" available="true">
+        <url>https://malmag.com.ua/p3243208439-komplekt-schetok-filtra.html</url>
+        <price>520</price>
+        <price_old>570</price_old>
+        <currencyId>UAH</currencyId>
+        <categoryId>64404</categoryId>
+        <picture>https://images.prom.ua/o3OotX00S61JgYhJYrU1FrCtzk2ZhQ30nBywgRsQJG0=/7937236030_komplekt-schetok-i.jpg</picture>
+        <picture>https://images.prom.ua/MZHYbPtGoowhzc-wlCjQuBSWn6Wu6zkDyHexv7t8B2I=/7816690864_komplekt-schetok-i.jpg</picture>
+        <picture>https://images.prom.ua/-6zyCFlTrOOKrJ5xJEo0b3069_MLv-v6islyxQcXMUU=/7816690932_komplekt-schetok-i.jpg</picture>
+        <picture>https://images.prom.ua/xOHDPNWu-y7IkfnFeZh2JzTYP0aevBWmtLlsjbcv1qw=/7816690925_komplekt-schetok-i.jpg</picture>
+        <picture>https://images.prom.ua/HMR6PfZy0ne9a2cxzWYVYn1J-LVSsj_vNLQM-XjAhv8=/7816690929_komplekt-schetok-i.jpg</picture>
+        <picture>https://images.prom.ua/h9Ca2M0VbRYKBLSn9iJWq0E-BSeucWW33WYgaoACr6c=/7816695194_komplekt-schetok-i.jpg</picture>
+        <vendor>Xiaomi</vendor>
+        <article>Lydsto</article>
+        <stock_quantity>10</stock_quantity>
+        <state>new</state>
+        <name>Комплект щіток і фільтра для робота-пилососа Xiaomi Lydsto R1 (основна щітка бічна щітка HEPA-фільтр) (Lydsto)</name>
+        <name_ua>Комплект щіток і фільтра для робота-пилососа Xiaomi Lydsto R1 (основна щітка бічна щітка HEPA-фільтр) (Lydsto)</name_ua>
+        <description><![CDATA[<p><strong>Комплект щеток и фильтра для робота пылесоса Xiaomi Lydsto R1</strong></p>
+<p><strong>Комплект сменных аксессуаров для робота пылесоса Xiaomi Lydsto R1</strong> — практичный набор для замены изношенных элементов и поддержания эффективной уборки.</p>
+<p><strong>В комплект входят:</strong></p>
+<ul>
+<li>
+<p><strong>Боковая щетка</strong> - помогает убирать пыль и мусор вдоль стен, в углах и у мебели.</p>
+</li>
+<li>
+<p><strong>Основная щетка</strong> - собирает пыль, волосы и другой мусор с поверхности пола.</p>
+</li>
+<li>
+<p><strong>Фильтр</strong> - задерживает мелкие частицы пыли во время работы пылесоса.</p>
+</li>
+</ul>
+<p><strong>Преимущества комплекта</strong></p>
+<ul>
+<li>
+<p>Три необходимые сменные элементы в одном наборе.</p>
+</li>
+<li>
+<p>Совместимость с роботом-пылесосом Xiaomi Lydsto R1.</p>
+</li>
+<li>
+<p>Удобная замена изношенных аксессуаров.</p>
+</li>
+<li>
+<p>Помогает поддерживать качество ежедневной уборки.</p>
+</li>
+</ul>
+<p><strong>Совместимость:</strong> Xiaomi Lydsto R1.</p>
+<p><strong>Комплектация:</strong> 1 боковая щетка, 1 основная щетка, 1 фильтр.</p>]]></description>
+        <description_ua><![CDATA[<p><strong>Комплект щіток і фільтра для робота-пилососа Xiaomi Lydsto R1</strong></p>
+<p><strong>Комплект змінних аксесуарів для робота-пилососа Xiaomi Lydsto R1</strong> — практичний набір для заміни зношених елементів і підтримання ефективного прибирання.</p>
+<p><strong>У комплект входять:</strong></p>
+<ul>
+<li>
+<p><strong>Бічна щітка</strong> — допомагає прибирати пил і сміття вздовж стін, у кутах та біля меблів.</p>
+</li>
+<li>
+<p><strong>Основна щітка</strong> — збирає пил, волосся та інше сміття з поверхні підлоги.</p>
+</li>
+<li>
+<p><strong>Фільтр</strong> — затримує дрібні частинки пилу під час роботи пилососа.</p>
+</li>
+</ul>
+<p><strong>Переваги комплекту</strong></p>
+<ul>
+<li>
+<p>Три необхідні змінні елементи в одному наборі.</p>
+</li>
+<li>
+<p>Сумісність із роботом-пилососом Xiaomi Lydsto R1.</p>
+</li>
+<li>
+<p>Зручна заміна зношених аксесуарів.</p>
+</li>
+<li>
+<p>Допомагає підтримувати якість щоденного прибирання.</p>
+</li>
+</ul>
+<p><strong>Сумісність:</strong> Xiaomi Lydsto R1.</p>
+<p><strong>Комплектація:</strong> 1 бічна щітка, 1 основна щітка, 1 фільтр.</p>]]></description_ua>
+        <param name="Назначение">Для робота-пылесоса</param>
       </offer>
       <offer id="3249836411" available="true">
         <url>https://malmag.com.ua/p3249836411-kabel-usb-type.html</url>
@@ -6884,6 +7780,407 @@
         <param name="Колір">Чорний</param>
         <param name="Особливості">З MagSafe, Магнітний, Підтримка бездротової зарядки</param>
         <param name="Країна-виробник товару">Китай</param>
+      </offer>
+      <offer id="3254767315" available="true">
+        <url>https://malmag.com.ua/p3254767315-zaryadnaya-stantsiya-dobe.html</url>
+        <price>550</price>
+        <price_old>660</price_old>
+        <currencyId>UAH</currencyId>
+        <categoryId>71802</categoryId>
+        <picture>https://images.prom.ua/1576ddIdgKbEvjyyxtzB7mLUsWqujUcCKcjbzER-43c=/7921646967_zaryadnaya-stantsiya-dobe.jpg</picture>
+        <picture>https://images.prom.ua/7jMo737RJ3LtYW7b-B6XiAjxOehwWB7Lx79gbQ0QgS8=/7843328525_zaryadnaya-stantsiya-dobe.jpg</picture>
+        <picture>https://images.prom.ua/6rkl2rF9hIRipul1XHtrhOxJiniasSQqCbiOlkZI9D0=/7843328524_zaryadnaya-stantsiya-dobe.jpg</picture>
+        <picture>https://images.prom.ua/AzeAfc_DVelRYbiJeI628ip1bwqOmuL55RHS2Vx9nMg=/7843328523_zaryadnaya-stantsiya-dobe.jpg</picture>
+        <picture>https://images.prom.ua/QBjAExY6QWw7Svx4WjNgrcyfXr1Mvctjp4TWY1tL18Y=/7843328521_zaryadnaya-stantsiya-dobe.jpg</picture>
+        <vendor>Sony</vendor>
+        <article>MM-3254767315</article>
+        <stock_quantity>10</stock_quantity>
+        <state>new</state>
+        <name>Зарядна станція Dobe Dual Charging Dock Station для Sony PS5 Controllers (MM-3254767315)</name>
+        <name_ua>Зарядна станція Dobe Dual Charging Dock Station для Sony PS5 Controllers (MM-3254767315)</name_ua>
+        <description><![CDATA[<p><strong> Зарядная станция Dobe Dual Charging Dock Station для геймпадов Sony PS5 (DualSense)</strong></p>
+<p><strong>Одновременная быстрая зарядка двух контроллеров, порядок на игровом месте и идеальная стилистика PS5!</strong></p>
+<p>Забудьте о разряженных геймпадах в разгар игровой сессии и хаосе с проводами возле консоли! Зарядная станция <strong>Dobe Dual Charging Dock (TP5-0504)</strong> позволяет удобно хранить и быстро заряжать сразу два беспроводных контроллера DualSense для PlayStation 5. Благодаря продуманной форме слотов с интерфейсом Type-C, геймпады легко устанавливаются на станцию одним движением, высвобождая USB-порты самой консоли.</p>
+<p><strong> Почему стоит выбрать именно зарядную станцию Dobe для PS5:</strong></p>
+<ol>
+<li>
+<p><strong> Одновременная быстрая зарядка (Fast Charge):</strong> Позволяет пополнять аккумуляторы двух геймпадов DualSense одновременно на максимальной скорости при 2.5-3 часа.</p>
+</li>
+<li>
+<p><strong> Сохранение USB портов консоли:</strong> Станцию можно подключить к любому сетевой адаптеру (5V/2A) или внешнему повербанку через комплектный кабель Type-C, не занимая разъемы на самой PS5.</p>
+</li>
+<li>
+<p><strong> Идеальный дизайн в стиле PlayStation 5:</strong> Элегантное сочетание черного и белого цветов отлично дополняет футуристический вид консоли и геймпадов.</p>
+</li>
+<li>
+<p><strong>️ Интеллектуальная защита и безопасность:</strong> Встроенный контроллер предохраняет аккумуляторы DualSense от короткого замыкания, перегрева, чрезмерного напряжения и перезарядки, продлевая срок их службы.</p>
+</li>
+<li>
+<p><strong> Организация пространства:</strong> Служит удобной подставкой для аккуратного хранения геймпадов, когда вы не играете, защищая их от случайных падений или царапин.</p>
+</li>
+</ol>
+<p><strong> Технические характеристики:</strong></p>
+<table>
+
+<tr>
+<td><strong>Параметр</strong></td>
+<td><strong>Значение</strong></td>
+</tr>
+
+<tbody>
+<tr>
+<td><strong>Бренд</strong></td>
+<td>
+<p>Dobe (Fomis Electronics)</p>
+</td>
+</tr>
+<tr>
+<td><strong>Модель</strong></td>
+<td>
+<p>TP5-0504</p>
+</td>
+</tr>
+<tr>
+<td><strong>Совместимость</strong></td>
+<td>
+<p>Геймпады Sony PlayStation 5 DualSense</p>
+</td>
+</tr>
+<tr>
+<td><strong>Количество слотов</strong></td>
+<td>
+<p>2 (двумисная док-станция)</p>
+</td>
+</tr>
+<tr>
+<td><strong>Входное напряжение/ток</strong></td>
+<td>
+<p>5V / 2A (или выше)</p>
+</td>
+</tr>
+<tr>
+<td><strong>Интерфейс подключения</strong></td>
+<td>
+<p>USB Type-C</p>
+</td>
+</tr>
+<tr>
+<td><strong>Габариты устройства</strong></td>
+<td>
+<p>65 х 27 х 142 мм</p>
+</td>
+</tr>
+<tr>
+<td><strong>Цвет</strong></td>
+<td>
+<p>Бело-черный (White/Black)</p>
+</td>
+</tr>
+</tbody>
+</table>
+<p><strong> Комплектация:</strong></p>
+<ol>
+<li>
+<p>Зарядная станция Dobe Dual Charging Dock для двух геймпадов PS5.</p>
+</li>
+<li>
+<p>Зарядный кабель USB to Type-C.</p>
+</li>
+<li>
+<p>Фирменная упаковка Dobe.</p>
+</li>
+</ol>]]></description>
+        <description_ua><![CDATA[<p><strong> Зарядна станція Dobe Dual Charging Dock Station для геймпадів Sony PS5 (DualSense)</strong></p>
+<p><strong>Одночасна швидка зарядка двох контролерів, порядок на ігровому місці та ідеальна стилістика PS5!</strong></p>
+<p>Забудьте про розряджені геймпади в розпал ігрової сесії та хаос із дротами біля консолі! Зарядна станція <strong>Dobe Dual Charging Dock (TP5-0504)</strong> дозволяє зручно зберігати та швидко заряджати одразу два бездротові контролери DualSense для PlayStation 5. Завдяки продуманій формі слотів з інтерфейсом Type-C, геймпади легко встановлюються на станцію одним рухом, вивільняючи USB-порти самої консолі.</p>
+<p><strong> Чому варто обрати саме зарядну станцію Dobe для PS5:</strong></p>
+<ol>
+<li>
+<p><strong> Одночасна швидка зарядка (Fast Charge):</strong> Дозволяє поповнювати акумулятори двох геймпадів DualSense одночасно на максимальній швидкості за 2.5–3 години.</p>
+</li>
+<li>
+<p><strong> Збереження USB-портів консолі:</strong> Станцію можна підключити до будь-якого мережевого адаптера (5V/2A) або зовнішнього повербанка через комплектний кабель Type-C, не займаючи роз'єми на самій PS5.</p>
+</li>
+<li>
+<p><strong> Ідеальний дизайн у стилі PlayStation 5:</strong> Елегантне поєднання чорного та білого кольорів чудово доповнює футуристичний вигляд консолі та геймпадів.</p>
+</li>
+<li>
+<p><strong>️ Інтелектуальний захист та безпека:</strong> Вбудований контролер оберігає акумулятори DualSense від короткого замикання, перегріву, надмірної напруги та перезаряджання, продовжуючи термін їх служби.</p>
+</li>
+<li>
+<p><strong> Організація простору:</strong> Слугує зручною підставкою для акуратного зберігання геймпадів, коли ви не граєте, захищаючи їх від випадкових падінь чи подряпин.</p>
+</li>
+</ol>
+<p><strong> Технічні характеристики:</strong></p>
+<table>
+
+<tr>
+<td><strong>Параметр</strong></td>
+<td><strong>Значення</strong></td>
+</tr>
+
+<tbody>
+<tr>
+<td><strong>Бренд</strong></td>
+<td>
+<p>Dobe (Fomis Electronics)</p>
+</td>
+</tr>
+<tr>
+<td><strong>Модель</strong></td>
+<td>
+<p>TP5-0504</p>
+</td>
+</tr>
+<tr>
+<td><strong>Сумісність</strong></td>
+<td>
+<p>Геймпади Sony PlayStation 5 DualSense</p>
+</td>
+</tr>
+<tr>
+<td><strong>Кількість слотів</strong></td>
+<td>
+<p>2 (двомісна док-станція)</p>
+</td>
+</tr>
+<tr>
+<td><strong>Вхідна напруга/струм</strong></td>
+<td>
+<p>5V / 2A (або вище)</p>
+</td>
+</tr>
+<tr>
+<td><strong>Інтерфейс підключення</strong></td>
+<td>
+<p>USB Type-C</p>
+</td>
+</tr>
+<tr>
+<td><strong>Габарити пристрою</strong></td>
+<td>
+<p>65 х 27 х 142 мм</p>
+</td>
+</tr>
+<tr>
+<td><strong>Колір</strong></td>
+<td>
+<p>Біло-чорний (White/Black)</p>
+</td>
+</tr>
+</tbody>
+</table>
+<p><strong> Комплектація:</strong></p>
+<ol>
+<li>
+<p>Зарядна станція Dobe Dual Charging Dock для двох геймпадів PS5.</p>
+</li>
+<li>
+<p>Зарядний кабель USB to Type-C.</p>
+</li>
+<li>
+<p>Фірмова упаковка Dobe.</p>
+</li>
+</ol>]]></description_ua>
+        <param name="Тип комплектующего">Зарядное устройство</param>
+      </offer>
+      <offer id="3254793430" available="true">
+        <url>https://malmag.com.ua/p3254793430-elektronnyj-tsifrovoj-termometr.html</url>
+        <price>150</price>
+        <price_old>220</price_old>
+        <currencyId>UAH</currencyId>
+        <categoryId>162516</categoryId>
+        <picture>https://images.prom.ua/jp338drmQCuvUcdGRrVWcieT4TCxaj232qzc7o9mA7c=/7921644846_elektronnyj-tsifrovoj-termometr.jpg</picture>
+        <picture>https://images.prom.ua/NDF4-W_5bRMlrXoNTpDSlXjTsOrbCVLQAUx5KppWVFA=/7843386735_elektronnyj-tsifrovoj-termometr.jpg</picture>
+        <picture>https://images.prom.ua/Bqi6qeyMWR7oJP07_Dx1GV6nP_dnJb2sIjlsLH__DQ0=/7843388687_elektronnyj-tsifrovoj-termometr.jpg</picture>
+        <picture>https://images.prom.ua/NO8LTgzBXj-jPXIz868Wr9H3UT7G92C3LxLiBF96_eg=/7843387455_elektronnyj-tsifrovoj-termometr.jpg</picture>
+        <picture>https://images.prom.ua/PxEQv5KGa5WuR3XsGAxF_wTJGhHXErxLjcqUT6KyDRU=/7843393013_elektronnyj-tsifrovoj-termometr.jpg</picture>
+        <vendor>Без бренду</vendor>
+        <article>MM-3254793430</article>
+        <stock_quantity>10</stock_quantity>
+        <state>new</state>
+        <name>Електронний цифровий термометр (градусник) із звуковим сигналом та чохлом (MM-3254793430)</name>
+        <name_ua>Електронний цифровий термометр (градусник) із звуковим сигналом та чохлом (MM-3254793430)</name_ua>
+        <description><![CDATA[<p><strong>️ Электронный цифровой термометр (градусник) с звуковым сигналом и чехлом</strong></p>
+<p><strong>Абсолютная безопасность без ртути, высокая точность измерения и быстрый результат для всей семьи!</strong></p>
+<p>Позаботьтесь о здоровье и комфорте своих близких с помощью современного электронного термометра! В отличие от устаревших ртутных градусников, этот прибор является на 100% безопасным: он изготовлен из прочных материалов, не содержит токсичных веществ и стеклянных деталей, поэтому идеально подходит как для взрослых, так и для маленьких детей. Цифровой LCD-дисплей четко отображает температуру, а громкий звуковой сигнал оповестит об окончании измерения.</p>
+<p><strong> Почему стоит выбрать именно этот электронный термометр:</strong></p>
+<ol>
+<li>
+<p><strong>️ 100% Безопасность без ртути и стекла:</strong> Отсутствие риска разбить градусник или отрубиться испарами ртути, что делает его незаменимым для детской аптечки.</p>
+</li>
+<li>
+<p><strong> Быстрое измерение (Fast 1 minute readout):</strong> Точная фиксация температуры тела всего за 60 секунд.</p>
+</li>
+<li>
+<p><strong> Висока точність (±0.1°C):</strong> Чувствительный датчик обеспечивает надежное измерение с минимальной погрешностью.</p>
+</li>
+<li>
+<p><strong> Звуковой сигнал (With Beeper):</strong> Прибор подает выразительный звуковой сигнал, когда температура зафиксирована, так что вам не придется засекать время за часами.</p>
+</li>
+<li>
+<p><strong> Память последнего измерения (Memory):</strong> При включении градусник отображает предварительный результат, позволяющий легко отслеживать динамику температуры.</p>
+</li>
+<li>
+<p><strong> Энергоэффективность и автоотключение:</strong> Функция Automatic Shut-off автоматически отключает термометр через несколько минут бездействия, сохраняя заряд батарейки.</p>
+</li>
+<li>
+<p><strong> Прозрачный чехол в комплекте:</strong> Пластиковый футляр предохраняет термометр от грязи, пыли и повреждений при хранении или транспортировке.</p>
+</li>
+</ol>
+<p><strong> Технические характеристики:</strong></p>
+<table>
+
+<tr>
+<td><strong>Параметр</strong></td>
+<td><strong>Значение</strong></td>
+</tr>
+
+<tbody>
+<tr>
+<td><strong>Модель</strong></td>
+<td>
+<p>GF-MT502</p>
+</td>
+</tr>
+<tr>
+<td><strong>Тип устройства</strong></td>
+<td>
+<p>Цифровой электронный термометр</p>
+</td>
+</tr>
+<tr>
+<td><strong>Диапазон измерения</strong></td>
+<td>32.0°C – 42.9°C</td>
+</tr>
+<tr>
+<td><strong>Точность</strong></td>
+<td>
+<p>±0.1°C</p>
+</td>
+</tr>
+<tr>
+<td><strong>Время измерения</strong></td>
+<td>
+<p>~ 60 секунд</p>
+</td>
+</tr>
+<tr>
+<td><strong>Дисплей</strong></td>
+<td>
+<p>Жидкокристаллический (LCD)</p>
+</td>
+</tr>
+<tr>
+<td><strong>Особенности</strong></td>
+<td>
+<p>Звуковой сигнал, память последнего измерения, автоотключение</p>
+</td>
+</tr>
+<tr>
+<td><strong>Питание</strong></td>
+<td>
+<p>Элемент питания LR41 / AG3 (входит в комплект)</p>
+</td>
+</tr>
+<tr>
+<td><strong>Цвет</strong></td>
+<td>
+<p>Бело-синий (White/Blue)</p>
+</td>
+</tr>
+</tbody>
+</table>]]></description>
+        <description_ua><![CDATA[<p><strong>️ Електронний цифровий термометр (градусник) із звуковим сигналом та чохлом</strong></p>
+<p><strong>Абсолютна безпека без ртуті, висока точність вимірювання та швидкий результат для всієї родини!</strong></p>
+<p>Подбайте про здоров'я та комфорт своїх близьких за допомогою сучасного електронного термометра! На відміну від застарілих ртутних градусників, цей прилад є на 100% безпечним: він виготовлений із міцних матеріалів, не містить токсичних речовин і скляних деталей, тому ідеально підходить як для дорослих, так і для маленьких дітей. Цифровий LCD-дисплей чітко відображає температуру, а гучний звуковий сигнал сповістить про завершення вимірювання.</p>
+<p><strong> Чому варто обрати саме цей електронний термометр:</strong></p>
+<ol>
+<li>
+<p><strong>️ 100% Безпека без ртуті та скла:</strong> Немає ризику розбити градусник чи отруїтися випарами ртуті, що робить його незамінним для дитячої аптечки.</p>
+</li>
+<li>
+<p><strong> Швидкий вимір (Fast 1 minute readout):</strong> Точна фіксація температури тіла всього за 60 секунд.</p>
+</li>
+<li>
+<p><strong> Висока точність (±0.1°C):</strong> Чутливий датчик забезпечує надійне вимірювання з мінімальною похибкою.</p>
+</li>
+<li>
+<p><strong> Звуковий сигнал (With Beeper):</strong> Прилад подає виразний звуковий сигнал, коли температура зафіксована, тож вам не доведеться засікати час за годинником.</p>
+</li>
+<li>
+<p><strong> Пам'ять останнього виміру (Memory):</strong> При увімкненні градусник відображає попередній результат, що дозволяє легко відстежувати динаміку температури.</p>
+</li>
+<li>
+<p><strong> Енергоефективність та автовимкнення:</strong> Функція Automatic Shut-off автоматично вимикає термометр через декілька хвилин бездіяльності, зберігаючи заряд батарейки.</p>
+</li>
+<li>
+<p><strong> Прозорий чохол у комплекті:</strong> Пластиковий футляр оберігає термометр від бруду, пилу та пошкоджень під час зберігання або транспортування.</p>
+</li>
+</ol>
+<p><strong> Технічні характеристики:</strong></p>
+<table>
+
+<tr>
+<td><strong>Параметр</strong></td>
+<td><strong>Значення</strong></td>
+</tr>
+
+<tbody>
+<tr>
+<td><strong>Модель</strong></td>
+<td>
+<p>GF-MT502</p>
+</td>
+</tr>
+<tr>
+<td><strong>Тип пристрою</strong></td>
+<td>
+<p>Цифровий електронний термометр</p>
+</td>
+</tr>
+<tr>
+<td><strong>Діапазон вимірювання</strong></td>
+<td>32.0°C – 42.9°C</td>
+</tr>
+<tr>
+<td><strong>Точність</strong></td>
+<td>
+<p>±0.1°C</p>
+</td>
+</tr>
+<tr>
+<td><strong>Час вимірювання</strong></td>
+<td>
+<p>~ 60 секунд</p>
+</td>
+</tr>
+<tr>
+<td><strong>Дисплей</strong></td>
+<td>
+<p>Рідкокристалічний (LCD)</p>
+</td>
+</tr>
+<tr>
+<td><strong>Особливості</strong></td>
+<td>
+<p>Звуковий сигнал, пам'ять останнього виміру, автовимкнення</p>
+</td>
+</tr>
+<tr>
+<td><strong>Живлення</strong></td>
+<td>
+<p>Елемент живлення LR41 / AG3 (входить у комплект)</p>
+</td>
+</tr>
+<tr>
+<td><strong>Колір</strong></td>
+<td>
+<p>Біло-синій (White/Blue)</p>
+</td>
+</tr>
+</tbody>
+</table>]]></description_ua>
       </offer>
       <offer id="3298774053" available="true">
         <url>https://malmag.com.ua/p3298774053-rele-napryazheniya-toka.html</url>
