@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<yml_catalog date="2026-12-14 01:29">
+<yml_catalog date="2026-12-14 16:37">
   <shop>
     <name>MalMag – магазин...</name>
     <company>1010937</company>
@@ -486,9 +486,6 @@
         <categoryId>150402</categoryId>
         <picture>https://images.prom.ua/cFsYJq0vFSDf7N38rITUhxPKE92qo0IbMOTlkdqrDzk=/7850828603_dekorativnaya-led-lampa.jpg</picture>
         <picture>https://raw.githubusercontent.com/tolyakovtun/malmag-rozetka-feed/main/images/1555610318_info.png</picture>
-        <picture>https://images.prom.ua/Mgd-Y3PRn0tRqUJeYD2eO-wPf1enadUIYgjCN3nEibI=/7850830431_dekorativnaya-led-lampa.jpg</picture>
-        <picture>https://images.prom.ua/t466ZbEyxd6sihtreTI2V5PYEHd6GSqA1tbrgmRdNn4=/7816756526_dekorativnaya-led-lampa.jpg</picture>
-        <picture>https://images.prom.ua/7inKGOm5LclCuDbvl7iBItWFdH6H4HwmOtqYm9sh5Jg=/7816760628_dekorativnaya-led-lampa.jpg</picture>
         <vendor>Без бренду</vendor>
         <article>lamp4</article>
         <stock_quantity>10</stock_quantity>
@@ -516,6 +513,7 @@
 <p><strong> Универсальный декор:</strong> Отличное решение для оформления интерьера квартиры, загородного дома, ресторанов, кофеен, отелей, беседок и праздничных мероприятий.</p>
 </li>
 </ol>
+
 <p><strong> Технические характеристики:</strong></p>
 <table>
 
