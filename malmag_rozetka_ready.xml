@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<yml_catalog date="2026-12-14 16:37">
+<yml_catalog date="2026-12-15 13:36">
   <shop>
     <name>MalMag – магазин...</name>
     <company>1010937</company>
@@ -24,7 +24,6 @@
       <category id="390201">Патроны для ламп</category>
       <category id="39050509">Настольные лампы</category>
       <category id="5090319">Зарядные устройства для смартфонов и планшетов</category>
-      <category id="53004">Электрические розетки</category>
       <category id="623">ДУ пульты</category>
       <category id="6300420">Вакуумные упаковщики</category>
       <category id="63715" rz_id="80027">Навушники</category>
@@ -722,6 +721,268 @@
         <param name="Радіус дії">10 м</param>
         <param name="Особливості">Вологозахист, сенсорний екран на кейсі</param>
       </offer>
+      <offer id="1653146376" available="true">
+        <url>https://malmag.com.ua/p1653146376-originalnyj-kabel-samsung.html</url>
+        <price>350</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>63719</categoryId>
+        <picture>https://images.prom.ua/19lloAFWH7fN0v4d59Ch4IlKjCkt0KL29q2j0NIibug=/7802507655_originalnyj-kabel-samsung.jpg</picture>
+        <picture>https://raw.githubusercontent.com/tolyakovtun/malmag-rozetka-feed/main/images/1653146376_info.png</picture>
+        <picture>https://images.prom.ua/4zJoDkamN9i18hJgqA9RXe7Cr-DyWJCozNPEESMQ1aY=/7664839677_originalnyj-kabel-samsung.jpg</picture>
+        <picture>https://images.prom.ua/vS-HIn2Zwlr-BpdQNOXmrXfTJE0Vr5fN0iqFqzvnTEQ=/7664839684_originalnyj-kabel-samsung.jpg</picture>
+        <picture>https://images.prom.ua/YXK1OObrqy0miKX4ALwb-jJQCC15lqeHRTXIShCXhaY=/7664839678_originalnyj-kabel-samsung.jpg</picture>
+        <picture>https://images.prom.ua/U5RnZtVRYoqlZQ3Y5blukv56oDyaRbTt9x77kaOoXAs=/6305475972_originalnyj-kabel-samsung.jpg</picture>
+        <vendor>Samsung</vendor>
+        <article>MM-1653146376</article>
+        <stock_quantity>10</stock_quantity>
+        <state>new</state>
+        <name>Кабель USB Type-C 240 Вт 1.5 м Чорний (MM-1653146376)</name>
+        <name_ua>Кабель USB Type-C 240 Вт 1.5 м Чорний (MM-1653146376)</name_ua>
+        <description><![CDATA[<p><strong> Оригинальный кабель Samsung Type-C to Type-C (1 метр) - Черный</strong></p>
+<p><strong>Быстрая зарядка и надежная передача данных для вашего смартфона или планшета!</strong></p>
+<p>Ищете надежный кабель для вашего гаджета? Оригинальный кабель <strong>Samsung Type-C to Type-C</strong> гарантирует стабильную и безопасную зарядку устройств с поддержкой технологий Power Delivery и Super Fast Charging. Благодаря высокому качеству исполнения, он защищает аккумулятор смартфона от перепадов напряжения при подключении к мощным сетевым адаптерам.</p>
+<p><strong> Ключевые преимущества и особенности:</strong></p>
+<ul>
+<li>
+<p><strong> Поддержка быстрой зарядки:</strong> Обеспечивает работу технологий Super Fast Charging и Power Delivery для быстрого пополнения заряда ваших гаджетов.</p>
+</li>
+<li>
+<p><strong> Высокоскоростная передача данных:</strong> Позволяет мгновенно синхронизировать фотографии, видео, музыку и документы между смартфоном, планшетом или ноутбуком.</p>
+</li>
+<li>
+<p><strong>️ Оригинальное качество Samsung (EP-DN980):</strong> Официальная маркировка, соответствие высоким стандартам бренда и надежная изоляция для долговечного использования.</p>
+</li>
+<li>
+<p><strong> Защита от заломов:</strong> Усиленные штекеры с гибкими хвостовиками предотвращают перегибы и разрывы кабеля в самых уязвимых местах.</p>
+</li>
+<li>
+<p><strong> Оптимальная длина:</strong> 1 метр – идеальный размер для удобного использования дома, в офисе или в автомобиле.</p>
+</li>
+</ul>
+<p><strong> Технические характеристики:</strong></p>
+<table>
+
+<tr>
+<td><strong>Параметр</strong></td>
+<td><strong>Значение</strong></td>
+</tr>
+
+<tbody>
+<tr>
+<td><strong>Бренд</strong></td>
+<td>Samsung</td>
+</tr>
+<tr>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>Тип разъемов</strong></td>
+<td>Type-C to Type-C (USB-C – USB-C)</td>
+</tr>
+<tr>
+<td><strong>Назначение</strong></td>
+<td>Зарядка устройств и передача данных</td>
+</tr>
+<tr>
+<td><strong>Поддержка быстрой зарядки</strong></td>
+<td>Super Fast Charging / Power Delivery</td>
+</tr>
+<tr>
+<td><strong>Длина кабеля</strong></td>
+<td>1 метр (100 см)</td>
+</tr>
+<tr>
+<td><strong>Цвет</strong></td>
+<td>Черный (Black)</td>
+</tr>
+<tr>
+<td><strong>Страна производитель</strong></td>
+<td>Вьетнам (Vietnam)</td>
+</tr>
+</tbody>
+</table>]]></description>
+        <description_ua><![CDATA[<p>Надійний кабель USB - Type-C із підтримкою потужності до 240 Вт для швидкої зарядки та передачі даних.</p><p><strong>Основні переваги:</strong></p><ul><li><strong>Потужність 240 Вт:</strong> Підтримка сучасних технологій швидкої зарядки для найвибагливіших пристроїв.</li><li><strong>Висока швидкість:</strong> Швидка синхронізація файлів між гаджетами та комп'ютером.</li><li><strong>Надійність:</strong> Зносостійкі матеріали та захист від заломів забезпечують тривалий термін служби.</li><li><strong>Універсальність:</strong> Підходить для смартфонів, планшетів, ноутбуків та інших пристроїв із роз'ємом Type-C.</li></ul><p><strong>Характеристики:</strong></p><ul><li>Тип: Кабель</li><li>Тип роз'єму: USB - Type-C</li><li>Довжина кабелю: 1.5 м</li><li>Потужність: 240 Вт</li><li>Колір: Чорний</li></ul>]]></description_ua>
+        <param name="Тип">Кабель</param>
+        <param name="Тип роз'єму">USB - Type-C</param>
+        <param name="Довжина кабелю">1.5 м</param>
+        <param name="Потужність">240 Вт</param>
+        <param name="Колір">Чорний</param>
+      </offer>
+      <offer id="1653148561" available="true">
+        <url>https://malmag.com.ua/p1653148561-originalnyj-kabel-samsung.html</url>
+        <price>350</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>63719</categoryId>
+        <picture>https://images.prom.ua/oMF2cIcj7StfK9Hw9_UtbOv-3yI9ja13RO3JBwBiJBM=/7802358121_originalnyj-kabel-samsung.jpg</picture>
+        <picture>https://raw.githubusercontent.com/tolyakovtun/malmag-rozetka-feed/main/images/1653148561_info.png</picture>
+        <picture>https://images.prom.ua/axxbj8QI9klTk-cI1fBOYPNbtCh0GUnPUIMAlguEn64=/7610825133_originalnyj-kabel-samsung.jpg</picture>
+        <picture>https://images.prom.ua/bI9GA5mDWKTGLLlRXYFEKlGfXd1pJmUYrSZ3Ow0wZYE=/7664913184_originalnyj-kabel-samsung.jpg</picture>
+        <picture>https://images.prom.ua/Ym4Ax--YiU-Qary-uKnQHqOmPHXwHmBM7Ga2hH-pLUg=/7664907569_originalnyj-kabel-samsung.jpg</picture>
+        <picture>https://images.prom.ua/yDhFA02eHqIrSobH3QkrzSVZGPEN3DnJ8GjSI7liMMk=/7664915789_originalnyj-kabel-samsung.jpg</picture>
+        <vendor>Samsung</vendor>
+        <article>MM-1653148561</article>
+        <stock_quantity>10</stock_quantity>
+        <state>new</state>
+        <name>Кабель USB Type-C 240 Вт PD 3.1 1.5 м Білий (MM-1653148561)</name>
+        <name_ua>Кабель USB Type-C 240 Вт PD 3.1 1.5 м Білий (MM-1653148561)</name_ua>
+        <description><![CDATA[<p><strong> Оригинальный кабель Samsung Type-C to Type-C для быстрой зарядки (EP-DN980) - Белый</strong></p>
+<p><strong>Максимальная скорость зарядки, надежная передача данных и 100% совместимость с устройствами Samsung!</strong></p>
+<p>Ищете оригинальный и безопасный кабель для вашего смартфона, планшета или ноутбука? Оригинальный кабель <strong>Samsung Type-C to Type-C</strong> предназначен для быстрого пополнения заряда аккумулятора по технологиям <strong>Super Fast Charging</strong> и <strong>Power Delivery (PD)</strong>. Он гарантирует стабильную подачу тока, защищая ваш гаджет от перегрева и скачков напряжения.</p>
+<p><strong> Ключевые преимущества и особенности:</strong></p>
+<ul>
+<li>
+<p><strong> Поддержка Super Fast Charging</strong> Полноценная совместимость с мощными сетевыми адаптерами Type-C (25W, 45W и более) для сверхбыстрой зарядки.</p>
+</li>
+<li>
+<p><strong> Высокоскоростная синхронизация:</strong> Позволяет мгновенно передавать фотографии, видео, музыку и документы между смартфоном, планшетом или ноутбуком.</p>
+</li>
+<li>
+<p><strong>️ Оригинальное качество Samsung (EP-DN980):</strong> Официальная маркировка, соответствие высоким стандартам бренда и надежная изоляция для долговечного использования.</p>
+</li>
+<li>
+<p><strong> Защита от заломов:</strong> Усиленные хвостовики на штекерах предотвращают перегибы и разрывы кабеля в самых уязвимых местах.</p>
+</li>
+<li>
+<p><strong> Лаконичный дизайн:</strong> Классический белый цвет идеально подходит к оригинальным зарядным блокам Samsung.</p>
+</li>
+</ul>
+<p><strong> Технические характеристики:</strong></p>
+<table>
+
+<tr>
+<td><strong>Параметр</strong></td>
+<td><strong>Значение</strong></td>
+</tr>
+
+<tbody>
+<tr>
+<td><strong>Бренд</strong></td>
+<td>Samsung</td>
+</tr>
+<tr>
+<td><strong>Страна производитель</strong></td>
+<td>Вьетнам (Vietnam)</td>
+</tr>
+<tr>
+<td><strong>Тип разъемов</strong></td>
+<td>Type-C to Type-C (USB-C – USB-C)</td>
+</tr>
+<tr>
+<td><strong>Назначение</strong></td>
+<td>Зарядка устройств и передача данных</td>
+</tr>
+<tr>
+<td><strong>Поддержка быстрой зарядки</strong></td>
+<td>Super Fast Charging / Power Delivery (PD)</td>
+</tr>
+<tr>
+<td><strong>Длина кабеля</strong></td>
+<td>1 метр (100 см)</td>
+</tr>
+<tr>
+<td><strong>Цвет</strong></td>
+<td>Белый (White)</td>
+</tr>
+<tr>
+<td> </td>
+<td> </td>
+</tr>
+</tbody>
+</table>]]></description>
+        <description_ua><![CDATA[<p>Надійний кабель USB - Type-C із підтримкою потужності 240 Вт та стандарту PD 3.1 для швидкого й безпечного заряджання вашої техніки.</p><p><strong>Основні переваги:</strong></p><ul><li><strong>Потужність:</strong> підтримка надшвидкої зарядки до 240 Вт для сумісних пристроїв.</li><li><strong>Синхронізація:</strong> швидка передача даних між гаджетами та комп'ютером.</li><li><strong>Довжина:</strong> оптимальні 1.5 метра для зручного використання вдома чи в офісі.</li><li><strong>Якість:</strong> міцні матеріали та стійкість до зношування.</li></ul><p><strong>Характеристики:</strong></p><ul><li>Тип: Кабель</li><li>Тип роз'єму: USB - Type-C</li><li>Довжина кабелю: 1.5 м</li><li>Потужність: 240 Вт</li><li>Колір: Білий</li></ul>]]></description_ua>
+        <param name="Тип">Кабель</param>
+        <param name="Тип роз'єму">USB - Type-C</param>
+        <param name="Довжина кабелю">1.5 м</param>
+        <param name="Потужність">240 Вт</param>
+        <param name="Колір">Білий</param>
+      </offer>
+      <offer id="1679024370" available="true">
+        <url>https://malmag.com.ua/p1679024370-kabel-type-lightning.html</url>
+        <price>350</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>5090319</categoryId>
+        <picture>https://images.prom.ua/CkZ1eOmbyINq-99zEpWPGhqMWhQKgFFysXum3Zz2a3o=/7802340938_kabel-type-c-to.jpg</picture>
+        <picture>https://raw.githubusercontent.com/tolyakovtun/malmag-rozetka-feed/main/images/1679024370_info.png</picture>
+        <picture>https://images.prom.ua/atYziUYkCSBxpnJVwBoyMCZda9Q2XCxwAy7tofsHtpM=/7802346280_kabel-type-c-to.jpg</picture>
+        <picture>https://images.prom.ua/mNL_cW6xEv39M05PzeJaA7HVltkII922xhFYTfr7QQw=/7802346450_kabel-type-c-to.jpg</picture>
+        <picture>https://images.prom.ua/T_Yg1Pr66XcVSOjNedkMa1hymISh78mITfLrmDEU3k4=/3986725749_kabel-type-c-to.jpg</picture>
+        <picture>https://images.prom.ua/zRquKTzSILXeoB-dxzqAGWz6hSS87Cr21t9xeNYOXXo=/7626963969_kabel-type-c-to.jpg</picture>
+        <vendor>Без бренду</vendor>
+        <article>Lightning</article>
+        <stock_quantity>10</stock_quantity>
+        <state>new</state>
+        <name>Кабель Type-C to Lightning 1м Білий 20W (Lightning)</name>
+        <name_ua>Кабель Type-C to Lightning 1м Білий 20W (Lightning)</name_ua>
+        <description><![CDATA[<p><strong> Зарядный кабель Type-C to Lightning для Apple iPhone / iPad (1 метр) - Белый</strong></p>
+<p><strong>Быстрая зарядка Power Delivery и стабильная синхронизация для ваших гаджетов Apple!</strong></p>
+<p>Качественный и надежный кабель <strong>Type-C to Lightning</strong> предназначен для быстрой зарядки и безопасной передачи данных между устройствами Apple и ПК или ноутбуками. Благодаря поддержке технологии <strong>USB Power Delivery (PD)</strong>, в сочетании с соответствующим сетевым адаптером Type-C, этот кабель позволяет зарядить ваш iPhone до 50% всего за 30 минут.</p>
+<p><strong> Ключевые преимущества и особенности:</strong></p>
+<ul>
+<li>
+<p><strong> Поддержка быстрой зарядки (Power Delivery):</strong> Обеспечивает максимально быстрое пополнение заряда аккумулятора вашего iPhone или iPad.</p>
+</li>
+<li>
+<p><strong> Синхронизация и передача данных:</strong> Позволяет легко и быстро подключать iPhone / iPad к MacBook, ПК или Type-C накопителей для обмена файлами, фото и музыкой.</p>
+</li>
+<li>
+<p><strong>️ Защита батареи и безопасность:</strong> Интеллектуальное управление током предотвращает перегрев аккумулятора и защищает устройство от перепадов напряжения.</p>
+</li>
+<li>
+<p><strong> Устойчивость к перегибам:</strong> Усиленные места соединения коннекторов гарантируют длительный срок службы даже при ежедневном интенсивном использовании.</p>
+</li>
+<li>
+<p><strong> Классический дизайн Apple:</strong> Сдержанный белый цвет и длина 1 метр делают кабель идеальным выбором для дома, офиса или поездок.</p>
+</li>
+</ul>
+<p><strong> Технические характеристики:</strong></p>
+<table>
+
+<tr>
+<td><strong>Параметр</strong></td>
+<td><strong>Значение</strong></td>
+</tr>
+
+<tbody>
+<tr>
+<td><strong>Тип разъемов</strong></td>
+<td>Type-C (USB-C) to Lightning</td>
+</tr>
+<tr>
+<td><strong>Назначение</strong></td>
+<td>Зарядка + передача данных</td>
+</tr>
+<tr>
+<td><strong>Поддержка PD (Power Delivery)</strong></td>
+<td>Так</td>
+</tr>
+<tr>
+<td><strong>Совместимость</strong></td>
+<td>Все модели Apple iPhone, iPad, AirPods с портом Lightning</td>
+</tr>
+<tr>
+<td><strong>Длина кабеля</strong></td>
+<td>1 метр (100 см)</td>
+</tr>
+<tr>
+<td><strong>Цвет</strong></td>
+<td>Белый (White)</td>
+</tr>
+</tbody>
+</table>
+
+<span></span>]]></description>
+        <description_ua><![CDATA[<p>Якісний зарядний кабель Type-C to Lightning для швидкого поповнення енергії ваших пристроїв Apple.</p><p><strong>Основні переваги:</strong></p><ul><li><strong>Швидка зарядка:</strong> Підтримка технології Power Delivery 20W дозволяє зарядити iPhone до 50% за 30 хвилин.</li><li><strong>Синхронізація:</strong> Швидкий обмін файлами та фото між iPhone, iPad та ноутбуком.</li><li><strong>Безпека:</strong> Захист від перегріву та перепадів напруги для збереження акумулятора.</li><li><strong>Довговічність:</strong> Міцна конструкція стійка до щоденних перегинів.</li></ul><p><strong>Характеристики:</strong></p><ul><li><strong>Тип кабелю:</strong> Type-C - Lightning</li><li><strong>Довжина:</strong> 1м</li><li><strong>Колір:</strong> Білий</li><li><strong>Потужність:</strong> 20W</li></ul>]]></description_ua>
+        <param name="Цвет">Белый</param>
+        <param name="Тип">Кабель USB</param>
+        <param name="Вид">Адаптер</param>
+        <param name="Тип кабеля">Type-C - Lightning</param>
+        <param name="Быстрая зарядка">20W</param>
+        <param name="Кабель">Type C - Lightning</param>
+        <param name="Колір">Белый</param>
+        <param name="Длинна">1м</param>
+        <param name="Совместимость">iphone/11/12/13/Pro</param>
+      </offer>
       <offer id="1696354779" available="true">
         <url>https://malmag.com.ua/p1696354779-umnyj-kodovyj-zamok.html</url>
         <price>2200</price>
@@ -1212,6 +1473,77 @@
         <param name="Тип">Патрон</param>
         <param name="Цоколь">E27</param>
         <param name="Тип монтажа">Накладной</param>
+      </offer>
+      <offer id="1790188373" available="true">
+        <url>https://malmag.com.ua/p1790188373-zaryadnoe-ustrojstvo-dlya.html</url>
+        <price>550</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>5090319</categoryId>
+        <picture>https://images.prom.ua/0JafcK9c4aFPJWDFNR0L1_H2bE39P4_LMZBsqtp5eyM=/7843430185_zaryadnoe-ustrojstvo-dlya.jpg</picture>
+        <picture>https://raw.githubusercontent.com/tolyakovtun/malmag-rozetka-feed/main/images/1790188373_info.png</picture>
+        <picture>https://images.prom.ua/KuTJf43zbB2BYOwNIBofUGLdr2skZoq1Tl5lxutlqEE=/7843433215_zaryadnoe-ustrojstvo-dlya.jpg</picture>
+        <picture>https://images.prom.ua/j7sY2hc44udV8S9VpLlX5T28k39dqJq6i7DUnCYlCDg=/7843442445_zaryadnoe-ustrojstvo-dlya.jpg</picture>
+        <picture>https://images.prom.ua/G92JJAkr1aj3VYjwB2LxeqzNPPThE__uE-GLlfhzIsU=/7843438988_zaryadnoe-ustrojstvo-dlya.jpg</picture>
+        <picture>https://images.prom.ua/M3njrCQc_ph5yI7gh2aXuRk7LVrFI7-hLkeOsaRbSNU=/4334496358_zaryadnoe-ustrojstvo-dlya.jpg</picture>
+        <vendor>Samsung</vendor>
+        <article>MM-1790188373</article>
+        <stock_quantity>10</stock_quantity>
+        <state>new</state>
+        <name>Зарядний пристрій Samsung USB Type-C Чорний 15W (MM-1790188373)</name>
+        <name_ua>Зарядний пристрій Samsung USB Type-C Чорний 15W (MM-1790188373)</name_ua>
+        <description><![CDATA[<p><strong> Сетевое зарядное устройство Samsung (15W) + Кабель Type-C</strong></p>
+<p><strong>Надежное решение для быстрой и безопасной зарядки ваших гаджетов.</strong></p>
+<p>Качественный блок питания от Samsung в комплекте с USB Type-C обеспечит стабильную работу вашего смартфона или планшета. Благодаря встроенной системе защиты, вы можете быть спокойны за безопасность своего устройства.</p>
+<p><strong> Почему стоит выбрать этот набор:</strong></p>
+<ul>
+<li>
+<p><strong>Полная совместимость:</strong> Идеально подходит для современных смартфонов и планшетов.</p>
+</li>
+<li>
+<p><strong>Многоуровневая защита:</strong> Надежная защита от скачков напряжения, перегрева и перепадов тока.</p>
+</li>
+<li>
+<p><strong>Готовое решение:</strong> Вам не нужно искать провод по отдельности — качественный кабель Type-C уже в комплекте.</p>
+</li>
+</ul>
+<p><strong> Технические характеристики:</strong></p>
+<ul>
+<li>
+<p><strong>Мощность:</strong> 15 W</p>
+</li>
+<li>
+<p><strong>Тип устройства:</strong> Сетевое зарядное устройство (СЗУ)</p>
+</li>
+<li>
+<p><strong>Разъем адаптера:</strong> USB</p>
+</li>
+<li>
+<p><strong>Интерфейс кабеля:</strong> Type-C</p>
+</li>
+<li>
+<p><strong>Назначение:</strong> Смартфоны, планшеты и другие совместимые гаджеты.</p>
+</li>
+</ul>
+<p><strong> Комплектация:</strong></p>
+<ol>
+<li>
+<p>Сетевой адаптер (блок).</p>
+</li>
+<li>
+<p>Кабель USB Type-C.</p>
+</li>
+<li>
+<p>Заводская упаковка.</p>
+</li>
+</ol>]]></description>
+        <description_ua><![CDATA[<p>Надійне та безпечне рішення для заряджання ваших гаджетів із комплектом із блоку живлення та кабелю.</p><p><strong>Основні переваги:</strong></p><ul><li><strong>Повна сумісність:</strong> Ідеально підходить для сучасних смартфонів та планшетів.</li><li><strong>Безпека:</strong> Вбудований захист від перегріву та стрибків напруги.</li><li><strong>Готове рішення:</strong> Якісний кабель USB Type-C уже в комплекті.</li></ul><p><strong>Характеристики:</strong></p><ul><li><strong>Вид:</strong> Зарядний пристрій</li><li><strong>Тип:</strong> Мережевий</li><li><strong>Потужність:</strong> 15W</li><li><strong>Колір:</strong> Чорний</li><li><strong>Роз'єм:</strong> USB Type-C</li></ul>]]></description_ua>
+        <param name="Вид">Зарядное устройство</param>
+        <param name="Тип">Сетевой</param>
+        <param name="Тип разъема">USB Type-C</param>
+        <param name="Мощность">15</param>
+        <param name="Цвет">Черный</param>
+        <param name="Блок живлення">USB</param>
+        <param name="Колір">Черный</param>
       </offer>
       <offer id="1837085152" available="true">
         <url>https://malmag.com.ua/p1837085152-besprovodnye-naushniki-bluetooth.html</url>
@@ -1799,6 +2131,77 @@
         <param name="Стиль">Молодежный</param>
         <param name="Цвет">Черный</param>
       </offer>
+      <offer id="1945714702" available="true">
+        <url>https://malmag.com.ua/p1945714702-setevoe-zaryadnoe-ustrojstvo.html</url>
+        <price>550</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>5090319</categoryId>
+        <picture>https://images.prom.ua/v5_SDYm28oxQL7tHRCvRQJHzTBlKYX3YsXYutQzqUZY=/7843489021_setevoe-zaryadnoe-ustrojstvo.jpg</picture>
+        <picture>https://raw.githubusercontent.com/tolyakovtun/malmag-rozetka-feed/main/images/1945714702_info.png</picture>
+        <picture>https://images.prom.ua/cLuWMC2bMJQMcx5ChuZk3MIWb6SP2BOVy67ot6MLGsI=/7843489026_setevoe-zaryadnoe-ustrojstvo.jpg</picture>
+        <picture>https://images.prom.ua/nJkDXrvqAndpXKY_dXMwaoG_hBh8xDqDwJlxykbEYLA=/7843489034_setevoe-zaryadnoe-ustrojstvo.jpg</picture>
+        <picture>https://images.prom.ua/VAuSl_dml6ZHBzUJiFE4pizjnDRVISRkwHdLE16l1_w=/7843489032_setevoe-zaryadnoe-ustrojstvo.jpg</picture>
+        <picture>https://images.prom.ua/1L-8m-5VUu76C-tbtDkWxyC4f8lNEZLgYaZF87qkTbc=/7843489031_setevoe-zaryadnoe-ustrojstvo.jpg</picture>
+        <vendor>Samsung</vendor>
+        <article>MM-1945714702</article>
+        <stock_quantity>10</stock_quantity>
+        <state>new</state>
+        <name>Мережевий зарядний пристрій Samsung Білий 15W (MM-1945714702)</name>
+        <name_ua>Мережевий зарядний пристрій Samsung Білий 15W (MM-1945714702)</name_ua>
+        <description><![CDATA[<p><strong> Сетевое зарядное устройство Samsung (15W) + Кабель Type-C</strong></p>
+<p><strong>Надежное решение для быстрой и безопасной зарядки ваших гаджетов.</strong></p>
+<p>Качественный блок питания от Samsung в комплекте с USB Type-C обеспечит стабильную работу вашего смартфона или планшета. Благодаря встроенной системе защиты, вы можете быть спокойны за безопасность своего устройства.</p>
+<p><strong> Почему стоит выбрать этот набор:</strong></p>
+<ul>
+<li>
+<p><strong>Полная совместимость:</strong> Идеально подходит для современных смартфонов и планшетов.</p>
+</li>
+<li>
+<p><strong>Многоуровневая защита:</strong> Надежная защита от скачков напряжения, перегрева и перепадов тока.</p>
+</li>
+<li>
+<p><strong>Готовое решение:</strong> Вам не нужно искать провод по отдельности — качественный кабель Type-C уже в комплекте.</p>
+</li>
+</ul>
+<p><strong> Технические характеристики:</strong></p>
+<ul>
+<li>
+<p><strong>Мощность:</strong> 15 W</p>
+</li>
+<li>
+<p><strong>Тип устройства:</strong> Сетевое зарядное устройство (СЗУ)</p>
+</li>
+<li>
+<p><strong>Разъем адаптера:</strong> USB</p>
+</li>
+<li>
+<p><strong>Интерфейс кабеля:</strong> Type-C</p>
+</li>
+<li>
+<p><strong>Назначение:</strong> Смартфоны, планшеты и другие совместимые гаджеты.</p>
+</li>
+</ul>
+<p><strong> Комплектация:</strong></p>
+<ol>
+<li>
+<p>Сетевой адаптер (блок).</p>
+</li>
+<li>
+<p>Кабель USB Type-C.</p>
+</li>
+<li>
+<p>Заводская упаковка.</p>
+</li>
+</ol>]]></description>
+        <description_ua><![CDATA[<p>Надійне та безпечне рішення для швидкого заряджання ваших мобільних пристроїв від відомого виробника.</p><p><strong>Основні переваги:</strong></p><ul><li><strong>Повна сумісність:</strong> Ідеально підходить для сучасних смартфонів та планшетів.</li><li><strong>Багаторівневий захист:</strong> Захист від стрибків напруги, перегріву та перепадів струму.</li><li><strong>Готове рішення:</strong> Якісний кабель USB Type-C уже в комплекті.</li></ul><p><strong>Характеристики:</strong></p><ul><li><strong>Потужність:</strong> 15 W</li><li><strong>Тип:</strong> Мережевий зарядний пристрій</li><li><strong>Роз'єм:</strong> USB Type-C</li><li><strong>Колір:</strong> Білий</li></ul>]]></description_ua>
+        <param name="Вид">Зарядное устройство</param>
+        <param name="Тип">Сетевой</param>
+        <param name="Тип разъема">USB Type-C</param>
+        <param name="Мощность">15</param>
+        <param name="Цвет">Белый</param>
+        <param name="Блок живлення">USB</param>
+        <param name="Колір">Черный</param>
+      </offer>
       <offer id="1996302195" available="true">
         <url>https://malmag.com.ua/p1996302195-sumka-sling-cherez.html</url>
         <price>950</price>
@@ -2129,131 +2532,6 @@
         <param name="Радіус дії">10 м</param>
         <param name="Особливості">Вологозахист, сенсорний екран на кейсі</param>
       </offer>
-      <offer id="2059298948" available="true">
-        <url>https://malmag.com.ua/p2059298948-ulichnaya-umnaya-rozetka.html</url>
-        <price>950</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>53004</categoryId>
-        <picture>https://images.prom.ua/bLyt0o2weOpMo9ih88u72D2yIBZsHbdKJ52HRybz38E=/7944114424_ulichnaya-umnaya-wi-fi.jpg</picture>
-        <picture>https://raw.githubusercontent.com/tolyakovtun/malmag-rozetka-feed/main/images/2059298948_info.png</picture>
-        <picture>https://images.prom.ua/0UGEdpWKWWi8cZFfalqRQIKsjrChDdsz-yU9VKWFyL4=/7944105357_ulichnaya-umnaya-wi-fi.jpg</picture>
-        <picture>https://images.prom.ua/5Z6EEfABh4RojHwpW8dUwY5b6Mj7JBFpMhLklzLwLOQ=/7944107832_ulichnaya-umnaya-wi-fi.jpg</picture>
-        <picture>https://images.prom.ua/ippx4y1236UQjiwHhP4uv4W6M-cJlMsIqhG5JYsxmFg=/5254042415_ulichnaya-umnaya-wi-fi.jpg</picture>
-        <picture>https://images.prom.ua/3Wm6h294dkdBi7UaAcbdqxySPI4AZE4VI5ii_mEm8e0=/5254043239_ulichnaya-umnaya-wi-fi.jpg</picture>
-        <vendor>Primera</vendor>
-        <article>MM-2059298948</article>
-        <stock_quantity>10</stock_quantity>
-        <state>new</state>
-        <name>Розети розумні Tuya Smart 16A Чорний вулична Wi-Fi (MM-2059298948)</name>
-        <name_ua>Розети розумні Tuya Smart 16A Чорний вулична Wi-Fi (MM-2059298948)</name_ua>
-        <description><![CDATA[<p><strong> Умная Wi-Fi розетка Tuya Smart 16A (3680W) с мониторингом энергопотребления - Уличная влагозащищенная смарт розетка IP44 (Черная)</strong></p>
-<p><strong><strong>Полный дистанционный контроль, влагозащита для улицы и энергоэффективность вашего дома!</strong></strong></p>
-<p>Автоматизируйте работу уличного и домашнего электрооборудования за считанные минуты! Вулична смарт-розетка <strong>Tuya Smart 16A</strong> разработана специально для безопасного использования на открытом воздухе, в гараже, на террасе или в саду. Благодаря стандарту влагозащиты <strong>IP44</strong> с откидной защитной крышкой, устройство надежно защищено от брызг воды, дождя и пыли. Мощность до <strong>3680 Вт (16А)</strong> позволяет подключать высоконагруженные приборы: садовые насосы, уличное освещение, обогреватели, гирлянды или бойлеры.</p>
-<p><strong> Почему стоит выбрать именно эту уличную смарт-розетку:</strong></p>
-<ol>
-<li>
-<p><strong>️ Надежная влагозащита IP44:</strong> Защитная откидная крышка и уплотненный корпус сохранят контакты розетки от попадания дождевых капель, влаги и грязи.</p>
-</li>
-<li>
-<p><strong> Мониторинг энергопотребления (Electricity Statistics):</strong> Отслеживайте потребление электроэнергии подключенными приборами в режиме реального времени и просматривайте статистику затрат в приложении, чтобы оптимизировать коммунальные платежи.</p>
-</li>
-<li>
-<p><strong> Дистанционное управление из любой точки мира:</strong> Управляйте включением и отключением приборов напрямую со смартфона через бесплатные приложения <strong>Tuya Smart</strong> или <strong>Smart Life</strong>.</p>
-</li>
-<li>
-<p><strong>⏱️ Таймеры, расклады и сценарии (Time Control):</strong> Настраивайте автоматическое включение уличного освещения при настании сумерек, график полива сада или запуск обогрева по расписанию.</p>
-</li>
-<li>
-<p><strong>️ Голосовое управление:</strong> Полная поддержка <strong>Google Assistant</strong> и <strong>Amazon Alexa</strong> — управляйте питанием устройств простыми голосовыми командами.</p>
-</li>
-<li>
-<p><strong> Высокая мощность 16А (до 3.68 кВт):</strong> Безопасно выдерживает высокие нагрузки бытовой и садовой техники без риска перегрева.</p>
-</li>
-</ol>
-<p><strong><strong> Управление и автоматизация через Tuya Smart / Smart Life</strong></strong></p>
-<ul>
-<li><strong>Дистанционный контроль через Wi-Fi 2.4 GHz:</strong> Управляйте подключенными приборами на террасе, в саду или в гараже через приложение <strong>Tuya Smart</strong> или <strong>Smart Life</strong></li>
-<li><strong>Мониторинг энергопотребления (kWh):</strong> Встроенный учет позволяет отслеживать статистику потребления электроэнергии в киловатт-часах (<strong>kWh</strong>)</li>
-<li><strong>Автоматизация для уличного света и обогрева:</strong> Розетка подходит для автоматизации работы уличного освещения, гирлянд, обогревателей, садовых насосов и бойлеров. <strong>(Примечание для заполнения: здесь уместно добавить 1-2 примеры доступных в вашем приложении режимов — например, настройки таймеров или расписания включения/выключения).</strong></li>
-<li><strong>Голосовое управление:</strong> Поддержка <strong>Google Assistant</strong> и <strong>Amazon Alexa</strong> для управления устройством голосом</li>
-</ul>
-
-<p><strong> Технические характеристики:</strong></p>
-<table>
-
-<tr>
-<td><strong>Параметр</strong></td>
-<td><strong>Значение</strong></td>
-</tr>
-
-<tbody>
-<tr>
-<td><strong>Бренд / Экосистема</strong></td>
-<td>
-<p>Tuya Smart / Smart Life</p>
-</td>
-</tr>
-<tr>
-<td><strong>Максимальный ток</strong></td>
-<td>
-<p>16 А</p>
-</td>
-</tr>
-<tr>
-<td><strong>Максимальная мощность</strong></td>
-<td>
-<p>До 3680 Вт (3.68 кВт)</p>
-</td>
-</tr>
-<tr>
-<td><strong>Стандарт защиты</strong></td>
-<td>
-<p>IP44 (влаго- и пылезащищенная)</p>
-</td>
-</tr>
-<tr>
-<td><strong>Беспроводная связь</strong></td>
-<td>
-<p>Wi-Fi 2.4 GHz</p>
-</td>
-</tr>
-<tr>
-<td><strong>Мониторинг энергии</strong></td>
-<td>
-<p>Да (статистика потребления в kWh)</p>
-</td>
-</tr>
-<tr>
-<td><strong>Голосовое управление</strong></td>
-<td>
-<p>Google Assistant, Amazon Alexa</p>
-</td>
-</tr>
-<tr>
-<td><strong>Материал корпуса</strong></td>
-<td>
-<p>Огнеупорный ABS пластик с защитной крышкой</p>
-</td>
-</tr>
-<tr>
-<td><strong>Цвет</strong></td>
-<td>
-<p>Черный (Black)</p>
-</td>
-</tr>
-</tbody>
-</table>]]></description>
-        <description_ua><![CDATA[<p>Вулична розумна Wi-Fi розетка Tuya Smart створена для дистанційного керування приладами та захисту від вологи за стандартом IP44.</p><p><strong>Основні переваги:</strong></p><ul><li><strong>Вологозахист IP44:</strong> безпечне використання на вулиці завдяки захисній кришке.</li><li><strong>Енергомоніторинг:</strong> контроль споживання електроенергії в реальному часі через додаток.</li><li><strong>Дистанційне керування:</strong> керування пристроями з будь-якого місця через Wi-Fi.</li><li><strong>Потужність 3680 Вт:</strong> підтримка підключення енергоємних побутових приладів.</li></ul><p><strong>Характеристики:</strong></p><ul><li>Тип: розумна розетка</li><li>Номінальний струм: 16 А</li><li>Максимальна потужність: 3680 Вт</li><li>Степень захисту: IP44</li><li>Колір: чорний</li><li>Додаток: Smart Life / Tuya Smart</li></ul>]]></description_ua>
-        <param name="Цвет корпуса">Черный</param>
-        <param name="Номинальный ток">16</param>
-        <param name="Степень защиты IP">44</param>
-        <param name="Программа">Smart Life / Tuya Smart</param>
-        <param name="Мощность">3680 Вт</param>
-        <param name="Енергомоніторинг">Так</param>
-        <param name="Голосове керування">Так</param>
-        <param name="Вогнетривкий пластик">Так</param>
-        <param name="Захищає від бризок">Так (IP44)</param>
-      </offer>
       <offer id="2067341540" available="true">
         <url>https://malmag.com.ua/p2067341540-ruchnaya-tochilka-dlya.html</url>
         <price>650</price>
@@ -2343,6 +2621,258 @@
         <param name="Цвет">Черный</param>
         <param name="Назначение">Для ножей и ножниц</param>
         <param name="Размещение">Настольное</param>
+      </offer>
+      <offer id="2247517803" available="true">
+        <url>https://malmag.com.ua/p2247517803-kabel-dlya-samsung.html</url>
+        <price>250</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>63719</categoryId>
+        <picture>https://images.prom.ua/qbUUtsESx-8lBFwt8orSVhbAmzwTR7cCTlu3vy-8xeM=/7772830525_kabel-dlya-samsung.jpg</picture>
+        <picture>https://raw.githubusercontent.com/tolyakovtun/malmag-rozetka-feed/main/images/2247517803_info.png</picture>
+        <picture>https://images.prom.ua/tvT9poth0OtUzhG-HndUbHd1-hYFlK1bkzR-AgqIB04=/7626395108_kabel-dlya-samsung.jpg</picture>
+        <picture>https://images.prom.ua/kSxbv-auwTkuZmLcxkje0G1P6ixuLzHVwdL9V7r0ZO0=/7182779227_kabel-dlya-samsung.jpg</picture>
+        <picture>https://images.prom.ua/9ynoSZTvzDx12qLMmJcSfOK19DhDBPU6SdMjo9umG2k=/7182779773_kabel-dlya-samsung.jpg</picture>
+        <picture>https://images.prom.ua/7mX4knUKN54tnRQ3OWmMljDriuAcPlJQQRoZy0xVGmI=/7182779225_kabel-dlya-samsung.jpg</picture>
+        <vendor>Samsung</vendor>
+        <article>MM-2247517803</article>
+        <stock_quantity>10</stock_quantity>
+        <state>new</state>
+        <name>Кабель USB Type-C 1 м Чорний 240 Вт PD 3.1 (MM-2247517803)</name>
+        <name_ua>Кабель USB Type-C 1 м Чорний 240 Вт PD 3.1 (MM-2247517803)</name_ua>
+        <description><![CDATA[<p><strong> Кабель для Samsung USB to Type-C (Черный)</strong></p>
+<p><strong>Надежное решение для быстрой зарядки и высокоскоростной синхронизации данных!</strong></p>
+<p>Качественный зарядный кабель <strong>USB to Type-C</strong> предназначен для быстрой и безопасной подзарядки смартфонов, планшетов, наушников и других гаджетов Samsung. Благодаря стандартному разъему USB-A его удобно подключать к сетевым адаптерам, повербанкам, автозарядкам или компьютеру.</p>
+<p><strong> Ключевые преимущества и особенности:</strong></p>
+<ul>
+<li>
+<p><strong> Поддержка быстрой зарядки:</strong> Позволяет эффективно и безопасно заряжать устройства без перегрева аккумулятора.</p>
+</li>
+<li>
+<p><strong> Синхронизация и передача данных:</strong> Обеспечивает стабильный и быстрый обмен файлами между смартфоном и ПК или ноутбуком.</p>
+</li>
+<li>
+<p><strong>️ Защита от износа:</strong> Прочная изоляция и усиленные хвостовики коннекторов предотвращают перегибы и взломы в самых уязвимых местах.</p>
+</li>
+<li>
+<p><strong> Универсальная совместимость:</strong> Подходит для всех устройств с портом Type-C (смартфоны, планшеты, акустические колонки, павербанки).</p>
+</li>
+<li>
+<p><strong> Практичный дизайн:</strong> Классический черный цвет устойчив к загрязнениям и отлично подходит к любым аксессуарам.</p>
+</li>
+</ul>
+<p><strong> Технические характеристики:</strong></p>
+<table>
+
+<tr>
+<td><strong>Параметр</strong></td>
+<td><strong>Значение</strong></td>
+</tr>
+
+<tbody>
+<tr>
+<td><strong>Тип разъемов</strong></td>
+<td>USB-A to Type-C</td>
+</tr>
+<tr>
+<td><strong>Назначение</strong></td>
+<td>Зарядка устройств + передача данных</td>
+</tr>
+<tr>
+<td><strong>Совместимость</strong></td>
+<td>Устройства Samsung и другие гаджеты с разъемом Type-C</td>
+</tr>
+<tr>
+<td><strong>Материал</strong></td>
+<td>Износостойкий PVC / TPE</td>
+</tr>
+<tr>
+<td><strong>Цвет</strong></td>
+<td>Черный (Black)</td>
+</tr>
+</tbody>
+</table>]]></description>
+        <description_ua><![CDATA[<p>Якісний кабель USB - Type-C з підтримкою потужності 240 Вт забезпечує швидку зарядку та надійну передачу даних для ваших гаджетів.</p><p><strong>Основні переваги:</strong></p><ul><li><strong>Потужність 240 Вт:</strong> Підтримка сучасного стандарту PD 3.1 для надшвидкої зарядки сумісних пристроїв.</li><li><strong>Висока швидкість:</strong> Стабільна синхронізація та передача даних між пристроями.</li><li><strong>Довговічність:</strong> Зносостійкі матеріали та захист від заломів у місцях з'єднань.</li><li><strong>Універсальність:</strong> Підходить для смартфонів, планшетів та інших гаджетів з роз'ємом Type-C.</li></ul><p><strong>Характеристики:</strong></p><ul><li>Тип: Кабель</li><li>Тип роз'єму: USB - Type-C</li><li>Довжина кабелю: 1 м</li><li>Потужність: 240 Вт</li><li>Колір: Чорний</li></ul>]]></description_ua>
+        <param name="Тип">Кабель</param>
+        <param name="Тип роз'єму">USB - Type-C</param>
+        <param name="Довжина кабелю">1 м</param>
+        <param name="Потужність">240 Вт</param>
+        <param name="Колір">Чорний</param>
+      </offer>
+      <offer id="2374594418" available="true">
+        <url>https://malmag.com.ua/p2374594418-kabel-samsung-type.html</url>
+        <price>450</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>63719</categoryId>
+        <picture>https://images.prom.ua/xvq-TZHOwEvLiB-NJQZwDCfrC7P_MS60kF862wVS5ds=/7921631400_kabel-samsung-type-c.jpg</picture>
+        <picture>https://raw.githubusercontent.com/tolyakovtun/malmag-rozetka-feed/main/images/2374594418_info.png</picture>
+        <picture>https://images.prom.ua/3-ZD8Q6HvynSXeZIZM-oXeCCF8bkaeZ_HbUFh-pYN6c=/7802377818_kabel-samsung-type-c.jpg</picture>
+        <picture>https://images.prom.ua/IlYrlsQbL49jHk3FNBQ_qwjHNYV8rej8Pxpc4iPxneo=/6305475969_kabel-samsung-type-c.jpg</picture>
+        <picture>https://images.prom.ua/6uQ4lzp2FQaviu55pMn6cD3GPn86MNDIv_y7mY7C6js=/6305475970_kabel-samsung-type-c.jpg</picture>
+        <picture>https://images.prom.ua/U5RnZtVRYoqlZQ3Y5blukv56oDyaRbTt9x77kaOoXAs=/6305475972_kabel-samsung-type-c.jpg</picture>
+        <vendor>Samsung</vendor>
+        <article>MM-2374594418</article>
+        <stock_quantity>10</stock_quantity>
+        <state>new</state>
+        <name>Кабель USB Type-C Чорний 240 Вт 1.5 м (MM-2374594418)</name>
+        <name_ua>Кабель USB Type-C Чорний 240 Вт 1.5 м (MM-2374594418)</name_ua>
+        <description><![CDATA[<p><strong> Оригинальный кабель Samsung Type-C to Type-C (1 метр) - Черный</strong></p>
+<p><strong>Быстрая зарядка и надежная передача данных для вашего смартфона или планшета!</strong></p>
+<p>Ищете надежный кабель для вашего гаджета? Оригинальный кабель <strong>Samsung Type-C to Type-C</strong> гарантирует стабильную и безопасную зарядку устройств с поддержкой технологий Power Delivery и Super Fast Charging. Благодаря высокому качеству исполнения, он защищает аккумулятор смартфона от перепадов напряжения при подключении к мощным сетевым адаптерам.</p>
+<p><strong> Ключевые преимущества и особенности:</strong></p>
+<ul>
+<li>
+<p><strong> Поддержка быстрой зарядки:</strong> Обеспечивает работу технологий Super Fast Charging и Power Delivery для быстрого пополнения заряда ваших гаджетов.</p>
+</li>
+<li>
+<p><strong> Высокоскоростная передача данных:</strong> Позволяет мгновенно синхронизировать фотографии, видео, музыку и документы между смартфоном, планшетом или ноутбуком.</p>
+</li>
+<li>
+<p><strong>️ Оригинальное качество Samsung (EP-DN980):</strong> Официальная маркировка, соответствие высоким стандартам бренда и надежная изоляция для долговечного использования.</p>
+</li>
+<li>
+<p><strong> Защита от заломов:</strong> Усиленные штекеры с гибкими хвостовиками предотвращают перегибы и разрывы кабеля в самых уязвимых местах.</p>
+</li>
+<li>
+<p><strong> Оптимальная длина:</strong> 1 метр – идеальный размер для удобного использования дома, в офисе или в автомобиле.</p>
+</li>
+</ul>
+<p><strong> Технические характеристики:</strong></p>
+<table>
+
+<tr>
+<td><strong>Параметр</strong></td>
+<td><strong>Значение</strong></td>
+</tr>
+
+<tbody>
+<tr>
+<td><strong>Бренд</strong></td>
+<td>Samsung</td>
+</tr>
+<tr>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td><strong>Тип разъемов</strong></td>
+<td>Type-C to Type-C (USB-C – USB-C)</td>
+</tr>
+<tr>
+<td><strong>Назначение</strong></td>
+<td>Зарядка устройств и передача данных</td>
+</tr>
+<tr>
+<td><strong>Поддержка быстрой зарядки</strong></td>
+<td>Super Fast Charging / Power Delivery</td>
+</tr>
+<tr>
+<td><strong>Длина кабеля</strong></td>
+<td>1 метр (100 см)</td>
+</tr>
+<tr>
+<td><strong>Цвет</strong></td>
+<td>Черный (Black)</td>
+</tr>
+<tr>
+<td><strong>Страна производитель</strong></td>
+<td>Вьетнам (Vietnam)</td>
+</tr>
+</tbody>
+</table>]]></description>
+        <description_ua><![CDATA[<p>Надійний кабель USB - Type-C із підтримкою потужності 240 Вт та технології PD 3.1 для швидкого заряджання ваших пристроїв.</p><p><strong>Основні переваги:</strong></p><ul><li><strong>Висока потужність:</strong> підтримка зарядки до 240 Вт для найсучасніших гаджетів.</li><li><strong>Швидка передача даних:</strong> стабільна синхронізація файлів між пристроями.</li><li><strong>Оптимальна довжина:</strong> 1.5 метра для зручного використання вдома чи в офісі.</li><li><strong>Довговічність:</strong> якісні матеріали та міцна конструкція для щоденного застосування.</li></ul><p><strong>Характеристики:</strong></p><ul><li><strong>Тип:</strong> Кабель</li><li><strong>Тип роз'єму:</strong> USB - Type-C</li><li><strong>Довжина кабелю:</strong> 1.5 м</li><li><strong>Потужність:</strong> 240 Вт</li><li><strong>Колір:</strong> Чорний</li></ul>]]></description_ua>
+        <param name="Тип">Кабель</param>
+        <param name="Тип роз'єму">USB - Type-C</param>
+        <param name="Довжина кабелю">1.5 м</param>
+        <param name="Потужність">240 Вт</param>
+        <param name="Колір">Чорний</param>
+      </offer>
+      <offer id="2374598322" available="true">
+        <url>https://malmag.com.ua/p2374598322-originalnyj-kabel-samsung.html</url>
+        <price>450</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>63719</categoryId>
+        <picture>https://images.prom.ua/9xgxt2Kr65A-qskRjZiJbVO7Zj1NxVwknzj-0kmTmxE=/7712212746_originalnyj-kabel-samsung.jpg</picture>
+        <picture>https://raw.githubusercontent.com/tolyakovtun/malmag-rozetka-feed/main/images/2374598322_info.png</picture>
+        <picture>https://images.prom.ua/zjUzBYodsPGo11sU_i_E1_1OqLS8ylaET8ypywUOAVg=/7610829988_originalnyj-kabel-samsung.jpg</picture>
+        <picture>https://images.prom.ua/G-k8cs1nqGLAX0IsoPqf4Z0vd7P2TgYSprfwapArnb8=/7712269426_originalnyj-kabel-samsung.jpg</picture>
+        <picture>https://images.prom.ua/0NQIb-LEGH9UrDPvgkY0EypoijDWNNVte0ePAU0QmTg=/7712257391_originalnyj-kabel-samsung.jpg</picture>
+        <picture>https://images.prom.ua/g8gVlAmcpHHRRCSZAOLkqKRHAPbsjk0cgfjCWgn_VLI=/7712262059_originalnyj-kabel-samsung.jpg</picture>
+        <vendor>Samsung</vendor>
+        <article>MM-2374598322</article>
+        <stock_quantity>10</stock_quantity>
+        <state>new</state>
+        <name>Кабель Samsung EP-DN980 Білий USB - Type-C 240 Вт 1.5 м (MM-2374598322)</name>
+        <name_ua>Кабель Samsung EP-DN980 Білий USB - Type-C 240 Вт 1.5 м (MM-2374598322)</name_ua>
+        <description><![CDATA[<p><strong> Оригинальный кабель Samsung Type-C to Type-C для быстрой зарядки (EP-DN980) - Белый</strong></p>
+<p><strong>Максимальная скорость зарядки, надежная передача данных и 100% совместимость с устройствами Samsung!</strong></p>
+<p>Ищете оригинальный и безопасный кабель для вашего смартфона, планшета или ноутбука? Оригинальный кабель <strong>Samsung Type-C to Type-C</strong> предназначен для быстрого пополнения заряда аккумулятора по технологиям <strong>Super Fast Charging</strong> и <strong>Power Delivery (PD)</strong>. Он гарантирует стабильную подачу тока, защищая ваш гаджет от перегрева и скачков напряжения.</p>
+<p><strong> Ключевые преимущества и особенности:</strong></p>
+<ul>
+<li>
+<p><strong> Поддержка Super Fast Charging</strong> Полноценная совместимость с мощными сетевыми адаптерами Type-C (25W, 45W и более) для сверхбыстрой зарядки.</p>
+</li>
+<li>
+<p><strong> Высокоскоростная синхронизация:</strong> Позволяет мгновенно передавать фотографии, видео, музыку и документы между смартфоном, планшетом или ноутбуком.</p>
+</li>
+<li>
+<p><strong>️ Оригинальное качество Samsung (EP-DN980):</strong> Официальная маркировка, соответствие высоким стандартам бренда и надежная изоляция для долговечного использования.</p>
+</li>
+<li>
+<p><strong> Защита от заломов:</strong> Усиленные хвостовики на штекерах предотвращают перегибы и разрывы кабеля в самых уязвимых местах.</p>
+</li>
+<li>
+<p><strong> Лаконичный дизайн:</strong> Классический белый цвет идеально подходит к оригинальным зарядным блокам Samsung.</p>
+</li>
+</ul>
+<p><strong> Технические характеристики:</strong></p>
+<table>
+
+<tr>
+<td><strong>Параметр</strong></td>
+<td><strong>Значение</strong></td>
+</tr>
+
+<tbody>
+<tr>
+<td><strong>Бренд</strong></td>
+<td>Samsung</td>
+</tr>
+<tr>
+<td><strong>Страна производитель</strong></td>
+<td>Вьетнам (Vietnam)</td>
+</tr>
+<tr>
+<td><strong>Тип разъемов</strong></td>
+<td>Type-C to Type-C (USB-C – USB-C)</td>
+</tr>
+<tr>
+<td><strong>Назначение</strong></td>
+<td>Зарядка устройств и передача данных</td>
+</tr>
+<tr>
+<td><strong>Поддержка быстрой зарядки</strong></td>
+<td>Super Fast Charging / Power Delivery (PD)</td>
+</tr>
+<tr>
+<td><strong>Длина кабеля</strong></td>
+<td>1 метр (100 см)</td>
+</tr>
+<tr>
+<td><strong>Цвет</strong></td>
+<td>Белый (White)</td>
+</tr>
+<tr>
+<td> </td>
+<td> </td>
+</tr>
+</tbody>
+</table>]]></description>
+        <description_ua><![CDATA[<p>Надійний оригінальний кабель Samsung Type-C to Type-C для швидкої зарядки та передачі даних.</p><p><strong>Основні переваги:</strong></p><ul><li><strong>Швидка зарядка:</strong> Підтримка технологій Power Delivery та Super Fast Charging для максимальної потужності.</li><li><strong>Синхронізація:</strong> Швидка передача файлів між пристроями без затримок.</li><li><strong>Безпека:</strong> Захист від стрибків напруги та перегріву гаджета.</li><li><strong>Довговічність:</strong> Надійна ізоляція та якісні матеріали для тривалого використання.</li></ul><p><strong>Характеристики:</strong></p><ul><li>Тип: Кабель</li><li>Тип роз'єму: USB - Type-C</li><li>Довжина кабелю: 1.5 м</li><li>Потужність: 240 Вт</li><li>Колір: Білий</li></ul>]]></description_ua>
+        <param name="Тип">Кабель</param>
+        <param name="Тип роз'єму">USB - Type-C</param>
+        <param name="Довжина кабелю">1.5 м</param>
+        <param name="Потужність">240 Вт</param>
+        <param name="Колір">Білий</param>
       </offer>
       <offer id="2388102099" available="true">
         <url>https://malmag.com.ua/p2388102099-kozhanyj-chehol-nakladka.html</url>
@@ -5408,6 +5938,96 @@
         <param name="Колір">Сірий</param>
         <param name="Матеріал">Мідь</param>
       </offer>
+      <offer id="2973445586" available="true">
+        <url>https://malmag.com.ua/p2973445586-kabel-dlya-samsung.html</url>
+        <price>250</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>63719</categoryId>
+        <picture>https://images.prom.ua/CoPKJXhuPrqo8tYJoLiJbm179fsEiCwd2U_AYA9UjfM=/7802353754_kabel-dlya-samsung.jpg</picture>
+        <picture>https://raw.githubusercontent.com/tolyakovtun/malmag-rozetka-feed/main/images/2973445586_info.png</picture>
+        <picture>https://images.prom.ua/TcNemUUpOyMruZTeRv0gBx-1tvuasQdmCY22lcVRZrg=/7182788732_kabel-dlya-samsung.jpg</picture>
+        <picture>https://images.prom.ua/xaWEWnuvkP526wtPk1jQG1SNYm4kUGcyEpU7YmrON4s=/7182791010_kabel-dlya-samsung.jpg</picture>
+        <picture>https://images.prom.ua/dOgmH88bPHsuDk_lrPvJaov_MTKR57eS4l3f-ks2k6o=/7182791011_kabel-dlya-samsung.jpg</picture>
+        <picture>https://images.prom.ua/Cv2jYswHT7h6weGjfOhxl-pNUrF-qOD2vLoViejpMH0=/7843301212_kabel-dlya-samsung.jpg</picture>
+        <vendor>Samsung</vendor>
+        <article>MM-2973445586</article>
+        <stock_quantity>10</stock_quantity>
+        <state>new</state>
+        <name>Кабель USB Type-C 240 Вт 1 м Білий (MM-2973445586)</name>
+        <name_ua>Кабель USB Type-C 240 Вт 1 м Білий (MM-2973445586)</name_ua>
+        <description><![CDATA[<p><strong> Кабель для Samsung USB to Type-C (1м) - Зарядный кабель USB to Type-C (Белый)</strong></p>
+<p><strong>Стабильная быстрая зарядка, надежная передача данных и 100% совместимость с вашими гаджетами!</strong></p>
+<p>Ищете надежный и практичный кабель для ежедневного питания вашего смартфона, планшета или беспроводных наушников? Зарядный кабель <strong>Samsung USB-A to USB-C</strong> разработан для быстрого и безопасного восполнения энергии устройств от любых сетевых зарядных блоков, павербанков или автомобильного адаптера с разъемом USB-A. Шнур рассчитан на высокие нагрузки и защищает аккумулятор от перегрева и прыжков напруги.</p>
+<p><strong> Почему стоит выбрать именно этот кабель Samsung:</strong></p>
+<ol>
+<li>
+<p><strong> Поддержка быстрой зарядки Fast Charging:</strong> Обеспечивает стабильную передачу тока для быстрого пополнения заряда аккумулятора вашего смартфона без потери мощности.</p>
+</li>
+<li>
+<p><strong> Быстрая передача данных:</strong> Позволяет мгновенно и бесперебойно синхронизировать фотографии, видео, музыку и документы между смартфоном и ПК или ноутбуком.</p>
+</li>
+<li>
+<p><strong> Универсальная совместимость:</strong> Стандартный разъем USB-A подходит к большинству классических зарядных блоков, автозарядк и компьютеров, а штекер Type-C подключается к современным гаджетам.</p>
+</li>
+<li>
+<p><strong> Защита от заломов и износа:</strong> Усиленные хвостовики у коннекторов предотвращают перегибы, разрывы и преждевременный износ кабеля в местах наибольшей нагрузки.</p>
+</li>
+<li>
+<p><strong>️ Безопасность для аккумулятора:</strong> Встроенные элементы защиты предотвращают короткое замыкание и перегрев устройства во время зарядки.</p>
+</li>
+</ol>
+<p><strong> Технические характеристики:</strong></p>
+<table>
+
+<tr>
+<td><strong>Параметр</strong></td>
+<td><strong>Значение</strong></td>
+</tr>
+
+<tbody>
+<tr>
+<td><strong>Бренд</strong></td>
+<td>
+<p>Samsung</p>
+</td>
+</tr>
+<tr>
+<td><strong>Тип разъемов</strong></td>
+<td>
+<p>USB-A to USB-C (USB to Type-C)</p>
+</td>
+</tr>
+<tr>
+<td><strong>Назначение</strong></td>
+<td>Зарядка устройств + синхронизация и передача данных</td>
+</tr>
+<tr>
+<td><strong>Поддержка быстрой зарядки</strong></td>
+<td>Так (Fast Charging)</td>
+</tr>
+<tr>
+<td><strong>Длина кабеля</strong></td>
+<td>1 метр (100 см)</td>
+</tr>
+<tr>
+<td><strong>Материал изоляции</strong></td>
+<td>Износостойкий PVC / TPE</td>
+</tr>
+<tr>
+<td><strong>Цвет</strong></td>
+<td>
+<p>Белый (White)</p>
+</td>
+</tr>
+</tbody>
+</table>]]></description>
+        <description_ua><![CDATA[<p>Надійний кабель USB - Type-C завдовжки 1 м підтримує потужність до 240 Вт та забезпечує швидку зарядку й стабільну передачу даних ваших пристроїв.</p><p><strong>Основні переваги:</strong></p><ul><li><strong>Потужність 240 Вт:</strong> підтримка передової технології PD 3.1 для надшвидкого заряджання потужних гаджетів.</li><li><strong>Універсальність:</strong> сумісність із різноманітними пристроями завдяки роз'ємам USB та Type-C.</li><li><strong>Надійність:</strong> якісні матеріали гарантують тривалий термін експлуатації без заломів.</li></ul><p><strong>Характеристики:</strong></p><ul><li>Тип: кабель</li><li>Тип роз'єму: USB - Type-C</li><li>Довжина кабелю: 1 м</li><li>Потужність: 240 Вт</li><li>Колір: білий</li></ul>]]></description_ua>
+        <param name="Тип">Кабель</param>
+        <param name="Тип роз'єму">USB - Type-C</param>
+        <param name="Довжина кабелю">1 м</param>
+        <param name="Потужність">240 Вт</param>
+        <param name="Колір">Білий</param>
+      </offer>
       <offer id="3005319053" available="true">
         <url>https://malmag.com.ua/p3005319053-kabel-type-type.html</url>
         <price>650</price>
@@ -6842,6 +7462,222 @@
         <param name="Час автономної роботи">до 5 год</param>
         <param name="Радіус дії">10 м</param>
         <param name="Особливості">Вологозахист, сенсорний екран на кейсі</param>
+      </offer>
+      <offer id="3229330316" available="true">
+        <url>https://malmag.com.ua/p3229330316-setevoe-zaryadnoe-ustrojstvo.html</url>
+        <price>850</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>5090319</categoryId>
+        <picture>https://images.prom.ua/YosblmGFKOpc2JcqOLR_vd0E7ratyEL2wSQphLTHZFM=/7843291730_setevoe-zaryadnoe-ustrojstvo.jpg</picture>
+        <picture>https://raw.githubusercontent.com/tolyakovtun/malmag-rozetka-feed/main/images/3229330316_info.png</picture>
+        <picture>https://images.prom.ua/OUVk3EiIPakLQt8vjdkIYpE6XkRqzutDPKdOvxaviqU=/7802370924_setevoe-zaryadnoe-ustrojstvo.jpg</picture>
+        <picture>https://images.prom.ua/6CxSYG8QPtoxzspcDTv-qMFg4Is-lmyUltbIHTFX2-g=/7802370916_setevoe-zaryadnoe-ustrojstvo.jpg</picture>
+        <picture>https://images.prom.ua/avcjOvquKPS63xjZ5ke8ydA0j7D6kC9sQTQ-VQzoOs8=/7802370917_setevoe-zaryadnoe-ustrojstvo.jpg</picture>
+        <picture>https://images.prom.ua/sXWVe34f-4zwrdklVgb1xnh9K3MkJ9DBFnwSimZWOTY=/7802370919_setevoe-zaryadnoe-ustrojstvo.jpg</picture>
+        <vendor>Samsung</vendor>
+        <article>MM-3229330316</article>
+        <stock_quantity>10</stock_quantity>
+        <state>new</state>
+        <name>Мережевий зарядний пристрій Samsung 45W PD Adapter Чорний з кабелем Type-C (MM-3229330316)</name>
+        <name_ua>Мережевий зарядний пристрій Samsung 45W PD Adapter Чорний з кабелем Type-C (MM-3229330316)</name_ua>
+        <description><![CDATA[<p><strong> Сетевое зарядное устройство Samsung 45W PD Adapter + кабель Type-C to Type-C 5A (1м) — Черное</strong></p>
+<p><strong>Максимальная скорость Super Fast Charging 2.0, мощный ток 5А и готовый комплект для вашей техники!</strong></p>
+<p>Забудьте о длительных часах ожидания возле розетки! Мощный комплект из зарядного адаптера <strong>45W Power Delivery</strong> и высокоточного кабеля <strong>Type-C to Type-C (5А, 1 метр)</strong> обеспечивает сверхбыстрое и безопасное пополнение энергии ваших гаджетов. Этот набор разработан для быстрой зарядки современных флагманских смартфонов (включая Samsung Super Fast Charging 2.0), планшетов, павербанков и компактных ноутбуков.</p>
+<p><strong> Почему стоит выбрать именно этот комплект 45W PD:</strong></p>
+<ol>
+<li>
+<p><strong> Супербыстрая зарядка 45W (PD 3.0 / PPS):</strong> Обеспечивает максимальную скорость зарядки для устройств, поддерживающих технологии Power Delivery и Super Fast Charging 2.0, заряжая смартфон до 65–70% всего за 30 минут.</p>
+</li>
+<li>
+<p><strong> Высокоточный кабель 5A в комплекте:</strong> Вместе с блоком идет качественный усиленный кабель Type-C to Type-C, который выдерживает нагрузку током до 5 Ампер и гарантирует передачу всей мощности 45 Вт без потерь и перегрева.</p>
+</li>
+<li>
+<p><strong> Универсальность для многих гаджетов:</strong> Одно решение для всей вашей техники — от смартфонов Samsung, Google Pixel, iPhone / iPad до планшетов, беспроводных колонок и легких ноутбуков (MacBook Air и т.д.).</p>
+</li>
+<li>
+<p><strong>️ Интеллектуальная многоуровневая защита:</strong> Встроенный смарт чип автоматически распознает подключенное устройство и защищает его от перегрева, короткого замыкания, чрезмерного напряжения и перезарядки.</p>
+</li>
+<li>
+<p><strong> Компактность и готовая комплектация:</strong> Вам не нужно докупать кабель отдельно — полноценный комплект полностью готов к использованию дома, в офисе или в путешествиях.</p>
+</li>
+</ol>
+<p><strong> Технические характеристики:</strong></p>
+<table>
+
+<tr>
+<td><strong>Параметр</strong></td>
+<td><strong>Значение</strong></td>
+</tr>
+
+<tbody>
+<tr>
+<td><strong>Тип устройства</strong></td>
+<td>Сетевой зарядный адаптер + кабель</td>
+</tr>
+<tr>
+<td><strong>Выходная мощность</strong></td>
+<td>До 45 Вт (45W)</td>
+</tr>
+<tr>
+<td><strong>Выходной разъем</strong></td>
+<td>USB Type-C</td>
+</tr>
+<tr>
+<td><strong>Стандарты зарядки</strong></td>
+<td>Power Delivery 3.0 (PD), PPS, Super Fast Charging 2.0</td>
+</tr>
+<tr>
+<td><strong>Параметры кабеля</strong></td>
+<td>Type-C to Type-C, пропускная способность 5A, длина 1м</td>
+</tr>
+<tr>
+<td><strong>Питание</strong></td>
+<td>100–240 В (евро вилка)</td>
+</tr>
+<tr>
+<td><strong>Цвет</strong></td>
+<td>Черный (Black)</td>
+</tr>
+</tbody>
+</table>]]></description>
+        <description_ua><![CDATA[<p>Мережевий зарядний пристрій Samsung 45W PD Adapter з кабелем Type-C to Type-C 5A довжиною 1 метр забезпечує швидке та безпечне відновлення енергії ваших гаджетів.</p><p><strong>Основні переваги:</strong></p><ul><li><strong>Швидка зарядка:</strong> підтримка технології Power Delivery потужністю 45W для максимальної продуктивності.</li><li><strong>Комплектний кабель:</strong> високострумовий дріт на 5A гарантує передачу енергії без втрат.</li><li><strong>Універсальність:</strong> сумісність із сучасними смартфонами, планшетами та іншими мобільними пристроями.</li><li><strong>Безпека:</strong> вбудований захист від перегріву та стрибків напруги.</li></ul><p><strong>Характеристики:</strong></p><ul><li>Тип: мережевий адаптер</li><li>Вихідна потужність: 45 Вт</li><li>Кількість USB-портів: 1</li><li>Колір: чорний</li><li>Довжина кабелю: 100 см</li></ul>]]></description_ua>
+        <param name="Назначение">Универсальное</param>
+        <param name="Вид">Адаптер</param>
+        <param name="Тип">Сетевой</param>
+        <param name="Выходная мощность">45</param>
+        <param name="Мощность">45</param>
+        <param name="Количество USB-портов">1</param>
+        <param name="Цвет">Черный</param>
+        <param name="Быстрая зарядка">Да</param>
+        <param name="Длинна кабеля">100</param>
+      </offer>
+      <offer id="3231916223" available="true">
+        <url>https://malmag.com.ua/p3231916223-chehol-nakladka-alkantary.html</url>
+        <price>1500</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>380230</categoryId>
+        <picture>https://images.prom.ua/oJjnkqFuJf7rP-qb4TJgtUVdeifKDpy5ZuihC4pAAlo=/7829402012_chehol-nakladka-iz-alkantary.jpg</picture>
+        <picture>https://images.prom.ua/2ikX-8JiWDdL8k8j5Yjyy_hlLQHIvUNc-_BA-DpSEBM=/7826283575_chehol-nakladka-iz-alkantary.jpg</picture>
+        <picture>https://images.prom.ua/itFG_M8jufRQU5K_HbiQ_-CisVq4HGC_IB7MzmB_96M=/7826290877_chehol-nakladka-iz-alkantary.jpg</picture>
+        <picture>https://images.prom.ua/h4tCdKAo0X2757dohkdIwKQqMMgUzVI9PW8l7BTufhM=/7826277327_chehol-nakladka-iz-alkantary.jpg</picture>
+        <picture>https://images.prom.ua/iIUoh502Sm7ANdy1cAXovYEIp84Ri6DlRZWSQBEeAqI=/7786717359_chehol-nakladka-iz-alkantary.jpg</picture>
+        <vendor>Без бренду</vendor>
+        <article>Case iPhone 17</article>
+        <stock_quantity>10</stock_quantity>
+        <state>new</state>
+        <name>Чохол-накладка з екошкіри для Apple iPhone 17 з MagSafe Чорний (Case iPhone 17)</name>
+        <name_ua>Чохол-накладка з екошкіри для Apple iPhone 17 з MagSafe Чорний (Case iPhone 17)</name_ua>
+        <description><![CDATA[<p><strong> Чехол из премиальной алькантары с MagSafe для Apple iPhone 17</strong></p>
+<p><strong>Роскошная замшевая фактура, приятный тактильный комфорт и надежная защита вашего флагмана!</strong></p>
+<p>Ищете аксессуар, который подчеркнет изысканный стиль вашего iPhone 17 и обеспечит приятные ощущения при каждом прикосновении? Чехол-накладка из материала <strong>Alcantara</strong> — это идеальное сочетание премиального вида, защиты от царапин и совместимости с технологией MagSafe. Мягкая бархатистая поверхность не скользит в руке, а внутренний слой защищает корпус смартфона от микроповреждений.</p>
+<p><strong> Ключевые преимущества и особенности:</strong></p>
+<ul>
+<li>
+<p><strong> Премиальный материал Alcantara:</strong> Износостойкая искусственная замша приятна на ощупь, легко чистится и придает смартфону элегантный вид.</p>
+</li>
+<li>
+<p><strong> Встроенное магнитное кольцо (MagSafe):</strong> Обеспечивает прочное крепление и быструю беспроводную зарядку, а также полную совместимость с MagSafe-аксессуарами (автодержателями, павербанками, кошельками).</p>
+</li>
+<li>
+<p><strong>️ Защита блока камер и дисплея:</strong> Специально поднятая защитная рамка вокруг камеры и экрана предотвращает контакт линз с твердыми поверхностями.</p>
+</li>
+<li>
+<p><strong> Точное соответствие формам iPhoneche</strong> Полное соответствие разъемам, динамикам и боковым кнопкам для максимально комфортного нажатия.</p>
+</li>
+<li>
+<p><strong> Мягкая защита изнутри:</strong> Благодаря бархатному покрытию на внутренней стороне чехла корпус смартфона остается в идеальном состоянии без царапин.</p>
+</li>
+</ul>
+<p><strong> Технические характеристики:</strong></p>
+<table>
+
+<tr>
+<td><strong>Параметр</strong></td>
+<td><strong>Значение</strong></td>
+</tr>
+
+<tbody>
+<tr>
+<td><strong>Совместимость</strong></td>
+<td>Apple iPhone 17</td>
+</tr>
+<tr>
+<td><strong>Форм-фактор</strong></td>
+<td>Чохол-накладка (Бампер)</td>
+</tr>
+<tr>
+<td><strong>Внешний материал</strong></td>
+<td>Алькантара (Alcantara / Штучна замша)</td>
+</tr>
+<tr>
+<td><strong>Особенности</strong></td>
+<td>Поддержка MagSafe, защита блока камер</td>
+</tr>
+<tr>
+<td><strong>Тактильный эффект</strong></td>
+<td>Мягкий, бархатный, антискользящий</td>
+</tr>
+</tbody>
+</table>]]></description>
+        <description_ua><![CDATA[<p><strong> Чохол із преміальної алькантари з MagSafe для Apple iPhone 17</strong></p>
+<p><strong>Роскошна замшева фактура, приємний тактильний комфорт та надійний захист вашого флагмана!</strong></p>
+<p>Шукаєте аксесуар, який підкреслить вишуканий стиль вашого iPhone 17 та забезпечить приємні відчуття при кожному дотику? Чохол-накладка з матеріалу <strong>Alcantara</strong> — це ідеальне поєднання преміального вигляду, захисту від подряпин та сумісності з технологією MagSafe. М'яка оксамитова поверхня не ковзає в руці, а внутрішній шар захищає корпус смартфона від мікропошкоджень.</p>
+<p><strong> Ключові переваги та особливості:</strong></p>
+<ul>
+<li>
+<p><strong> Преміальний матеріал Alcantara:</strong> Зносостійка штучна замша приємна на дотик, легко чиститься та надає смартфону елегантного вигляду.</p>
+</li>
+<li>
+<p><strong> Вбудоване магнітне кільце (MagSafe):</strong> Забезпечує міцне кріплення та швидку бездротову зарядку, а також повну сумісність із MagSafe-аксесуарами (автотримачами, павербанками, гаманцями).</p>
+</li>
+<li>
+<p><strong>️ Захист блоку камер та дисплея:</strong> Спеціально піднята захисна рамка навколо камери та екрана запобігає контакту лінз із твердими поверхнями.</p>
+</li>
+<li>
+<p><strong> Точна відповідність формам iPhone 17:</strong> Повна відповідність роз'ємам, динамікам та бічним кнопкам для максимально комфортного натискання.</p>
+</li>
+<li>
+<p><strong> М'який захист зсередини:</strong> Завдяки оксамитовому покриттю на внутрішній стороні чохла корпус смартфона залишається в ідеальному стані без подряпин.</p>
+</li>
+</ul>
+<p><strong> Технічні характеристики:</strong></p>
+<table>
+
+<tr>
+<td><strong>Параметр</strong></td>
+<td><strong>Значення</strong></td>
+</tr>
+
+<tbody>
+<tr>
+<td><strong>Сумісність</strong></td>
+<td>Apple iPhone 17</td>
+</tr>
+<tr>
+<td><strong>Форм-фактор</strong></td>
+<td>Чохол-накладка (Бампер)</td>
+</tr>
+<tr>
+<td><strong>Зовнішній матеріал</strong></td>
+<td>Алькантара (Alcantara / Штучна замша)</td>
+</tr>
+<tr>
+<td><strong>Особливості</strong></td>
+<td>Підтримка MagSafe, захист блоку камер</td>
+</tr>
+<tr>
+<td><strong>Тактильний ефект</strong></td>
+<td>М'який, оксамитовий, антиковзний</td>
+</tr>
+</tbody>
+</table>]]></description_ua>
+        <param name="Сумісний бренд">Apple</param>
+        <param name="Сумісна модель">Apple iPhone 17</param>
+        <param name="Форм-фактор">Накладка</param>
+        <param name="Матеріал">Алькантара</param>
+        <param name="Колір">Чорний</param>
+        <param name="Особливості">З MagSafe, Магнітний, Підтримка бездротової зарядки</param>
+        <param name="Країна-виробник товару">Китай</param>
       </offer>
       <offer id="3237731320" available="true">
         <url>https://malmag.com.ua/p3237731320-dzhinsovyj-chehol-nakladka.html</url>
