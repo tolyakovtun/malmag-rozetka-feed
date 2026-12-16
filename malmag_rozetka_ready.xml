@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<yml_catalog date="2026-12-15 13:36">
+<yml_catalog date="2026-12-16 06:52">
   <shop>
     <name>MalMag – магазин...</name>
     <company>1010937</company>
@@ -153,8 +153,7 @@
       </offer>
       <offer id="1539279981" available="true">
         <url>https://malmag.com.ua/p1539279981-umnyj-elektroprivod-sharovogo.html</url>
-        <price>1110</price>
-        <price_old>1300</price_old>
+        <price>1300</price>
         <currencyId>UAH</currencyId>
         <categoryId>153503</categoryId>
         <picture>https://images.prom.ua/T6cANcTPSyhnkAiyr8sGgXXlH-Drk8Eu10c_WqSw75M=/7887804353_umnyj-elektroprivod-sharovogo.jpg</picture>
@@ -294,8 +293,7 @@
       </offer>
       <offer id="1543372144" available="true">
         <url>https://malmag.com.ua/p1543372144-avtomaticheskij-bytovoj-vakuumator.html</url>
-        <price>479</price>
-        <price_old>550</price_old>
+        <price>550</price>
         <currencyId>UAH</currencyId>
         <categoryId>6300420</categoryId>
         <picture>https://images.prom.ua/rdzbRCPGFPFgf-FzEHNHQn4WR1EceGtKoFW6V332A1I=/3539676147_avtomaticheskij-bytovoj-vakuumator.jpg</picture>
@@ -557,8 +555,7 @@
       </offer>
       <offer id="1561852383" available="true">
         <url>https://malmag.com.ua/p1561852383-besprovodnoe-zaryadnoe-ustrojstvo.html</url>
-        <price>550</price>
-        <price_old>750</price_old>
+        <price>750</price>
         <currencyId>UAH</currencyId>
         <categoryId>5090319</categoryId>
         <picture>https://images.prom.ua/l8-qq_FNBdkOWsHcvEEOdA61sMuQvZDHUgIEeKl-Cr4=/7671499145_besprovodnoe-zaryadnoe-ustrojstvo.jpg</picture>
@@ -636,8 +633,7 @@
       </offer>
       <offer id="1572309591" available="true">
         <url>https://malmag.com.ua/p1572309591-besprovodnye-nakladnye-bluetooth.html</url>
-        <price>700</price>
-        <price_old>950</price_old>
+        <price>950</price>
         <currencyId>UAH</currencyId>
         <categoryId>63715</categoryId>
         <picture>https://images.prom.ua/e7B0eHWB9n-nvti4H9Bez-wzda1IPEPXcX03gU2Shv8=/7935618290_besprovodnye-nakladnye-bluetooth.jpg</picture>
@@ -1210,8 +1206,7 @@
       </offer>
       <offer id="1725975800" available="true">
         <url>https://malmag.com.ua/p1725975800-besprovodnoj-led-nochnik.html</url>
-        <price>399</price>
-        <price_old>500</price_old>
+        <price>500</price>
         <currencyId>UAH</currencyId>
         <categoryId>15040609</categoryId>
         <picture>https://images.prom.ua/eZyvTz7Fhn0LswxOqb2_xUYmhiazOUrjgL3YIX6vOmQ=/7935617146_besprovodnoj-led-nochnik.jpg</picture>
@@ -1650,8 +1645,7 @@
       </offer>
       <offer id="1840030341" available="true">
         <url>https://malmag.com.ua/p1840030341-besprovodnaya-videonyanya-ekranom.html</url>
-        <price>1990</price>
-        <price_old>2100</price_old>
+        <price>2100</price>
         <currencyId>UAH</currencyId>
         <categoryId>15010508</categoryId>
         <picture>https://images.prom.ua/5toxAaqLcU25LIKWhDZ9-FAqSa6K4NH5r45WbSNr-fY=/7922086837_besprovodnaya-videonyanya-s.jpg</picture>
@@ -1759,8 +1753,7 @@
       </offer>
       <offer id="1883853107" available="true">
         <url>https://malmag.com.ua/p1883853107-kabel-dlya-zaryadki.html</url>
-        <price>320</price>
-        <price_old>350</price_old>
+        <price>350</price>
         <currencyId>UAH</currencyId>
         <categoryId>63719</categoryId>
         <picture>https://images.prom.ua/wWhL7Lb3mZC8dxGFmebuV9quza8RC_07xmPPYCQucGQ=/7843284288_kabel-dlya-zaryadki.jpg</picture>
@@ -2052,8 +2045,7 @@
       </offer>
       <offer id="1937181779" available="true">
         <url>https://malmag.com.ua/p1937181779-sumka-sling-cherez.html</url>
-        <price>950</price>
-        <price_old>1150</price_old>
+        <price>1150</price>
         <currencyId>UAH</currencyId>
         <categoryId>152411</categoryId>
         <picture>https://images.prom.ua/LbXLFMNkZumLq7nsr_rpB8h5W-kpPm03aqExZ5wH5Ls=/7613483922_sumka-sling-cherez.jpg</picture>
@@ -2204,8 +2196,7 @@
       </offer>
       <offer id="1996302195" available="true">
         <url>https://malmag.com.ua/p1996302195-sumka-sling-cherez.html</url>
-        <price>950</price>
-        <price_old>1100</price_old>
+        <price>1100</price>
         <currencyId>UAH</currencyId>
         <categoryId>152411</categoryId>
         <picture>https://images.prom.ua/4dEYCospcytr-zWVZG5PVmmQq0A1WdvdowPPleSLSKY=/7613486964_sumka-sling-cherez.jpg</picture>
@@ -2285,8 +2276,7 @@
       </offer>
       <offer id="1996302196" available="true">
         <url>https://malmag.com.ua/p1996302196-sumka-sling-cherez.html</url>
-        <price>950</price>
-        <price_old>1100</price_old>
+        <price>1100</price>
         <currencyId>UAH</currencyId>
         <categoryId>152411</categoryId>
         <picture>https://images.prom.ua/kG6pXpc7K4A5U6BGK1yvCV2a9MKjOtQKr0RDuZFXmA8=/7613487954_sumka-sling-cherez.jpg</picture>
@@ -2366,8 +2356,7 @@
       </offer>
       <offer id="2045976857" available="true">
         <url>https://malmag.com.ua/p2045976857-multifunktsionalnyj-podogrevatel-dlya.html</url>
-        <price>1630</price>
-        <price_old>1750</price_old>
+        <price>1750</price>
         <currencyId>UAH</currencyId>
         <categoryId>15010102</categoryId>
         <picture>https://images.prom.ua/BFBCDoSV1n7wOvcY0XjPg7i_m44RQeRnyAfeqAlCY9E=/7788106794_multifunktsionalnyj-podogrevatel-dlya.jpg</picture>
@@ -3224,8 +3213,7 @@
       </offer>
       <offer id="2388102105" available="true">
         <url>https://malmag.com.ua/p2388102105-kozhanyj-chehol-nakladka.html</url>
-        <price>400</price>
-        <price_old>450</price_old>
+        <price>450</price>
         <currencyId>UAH</currencyId>
         <categoryId>380230</categoryId>
         <picture>https://images.prom.ua/UJcLXOUeMrNiZpeMmmDV3xaZ_hQaOhLSnQGQe-HgAww=/7829391659_kozhanyj-chehol-nakladka-dlya.jpg</picture>
@@ -3272,8 +3260,7 @@
       </offer>
       <offer id="2388102107" available="true">
         <url>https://malmag.com.ua/p2388102107-kozhanyj-chehol-dlya.html</url>
-        <price>400</price>
-        <price_old>450</price_old>
+        <price>450</price>
         <currencyId>UAH</currencyId>
         <categoryId>380230</categoryId>
         <picture>https://images.prom.ua/dkWNuwWtODtrMTn7gk70RGFYOQHp8aiQmkp31EUtVSQ=/6327677582_kozhanyj-chehol-dlya.jpg</picture>
@@ -3873,8 +3860,7 @@
       </offer>
       <offer id="2545588684" available="true">
         <url>https://malmag.com.ua/p2545588684-kozhanyj-chehol-nakladka.html</url>
-        <price>420</price>
-        <price_old>450</price_old>
+        <price>450</price>
         <currencyId>UAH</currencyId>
         <categoryId>380230</categoryId>
         <picture>https://images.prom.ua/xVQ9hWd2dSyW_U0YYnqFwvS6F3KQuJ5b2oMxaAAFYgY=/6558326543_kozhanyj-chehol-nakladka-dlya.jpg</picture>
@@ -5063,8 +5049,7 @@
       </offer>
       <offer id="2565101765" available="true">
         <url>https://malmag.com.ua/p2565101765-kozhanyj-chehol-nakladka.html</url>
-        <price>400</price>
-        <price_old>450</price_old>
+        <price>450</price>
         <currencyId>UAH</currencyId>
         <categoryId>380230</categoryId>
         <picture>https://images.prom.ua/5LPq273rwCU0dquYvPlaQ8_RrBqu0-1kh04Tdwrr4SI=/7829393858_kozhanyj-chehol-nakladka-dlya.jpg</picture>
@@ -5123,8 +5108,7 @@
       </offer>
       <offer id="2565105930" available="true">
         <url>https://malmag.com.ua/p2565105930-kozhanyj-chehol-nakladka.html</url>
-        <price>400</price>
-        <price_old>450</price_old>
+        <price>450</price>
         <currencyId>UAH</currencyId>
         <categoryId>380230</categoryId>
         <picture>https://images.prom.ua/gBpcubLVVJOm6yBUYKCRSTjNZw_k4nW5hiOYHVOFVBw=/7333972202_kozhanyj-chehol-nakladka-dlya.jpg</picture>
@@ -5179,8 +5163,7 @@
       </offer>
       <offer id="2565105931" available="true">
         <url>https://malmag.com.ua/p2565105931-kozhanyj-chehol-nakladka.html</url>
-        <price>400</price>
-        <price_old>450</price_old>
+        <price>450</price>
         <currencyId>UAH</currencyId>
         <categoryId>380230</categoryId>
         <picture>https://images.prom.ua/q6obGUbF2wk0Amox-FNPFzxOCEUZgEmgTHSkZ0m-SHE=/7333976706_kozhanyj-chehol-nakladka-dlya.jpg</picture>
@@ -5235,8 +5218,7 @@
       </offer>
       <offer id="2565110516" available="true">
         <url>https://malmag.com.ua/p2565110516-kozhanyj-chehol-nakladka.html</url>
-        <price>400</price>
-        <price_old>450</price_old>
+        <price>450</price>
         <currencyId>UAH</currencyId>
         <categoryId>380230</categoryId>
         <picture>https://images.prom.ua/t0XN-oUj-veWs7B1cqX6oyIiq9injfMvDjYg0ey--BE=/7829392756_kozhanyj-chehol-nakladka-dlya.jpg</picture>
@@ -5314,8 +5296,7 @@
       </offer>
       <offer id="2565124658" available="true">
         <url>https://malmag.com.ua/p2565124658-kozhanyj-chehol-nakladka.html</url>
-        <price>400</price>
-        <price_old>450</price_old>
+        <price>450</price>
         <currencyId>UAH</currencyId>
         <categoryId>380230</categoryId>
         <picture>https://images.prom.ua/979RVw9rt0YEFgIh0we9xwv3_aXdvsiXHxXulcM2TG8=/7333832410_kozhanyj-chehol-nakladka-dlya.jpg</picture>
@@ -5393,8 +5374,7 @@
       </offer>
       <offer id="2565124659" available="true">
         <url>https://malmag.com.ua/p2565124659-kozhanyj-chehol-nakladka.html</url>
-        <price>400</price>
-        <price_old>450</price_old>
+        <price>450</price>
         <currencyId>UAH</currencyId>
         <categoryId>380230</categoryId>
         <picture>https://images.prom.ua/yDYStyep6JyL7iCSV8kYA2-F2eIQe8YHgde75JIsuGg=/7333844310_kozhanyj-chehol-nakladka-dlya.jpg</picture>
@@ -5633,8 +5613,7 @@
       </offer>
       <offer id="2624701269" available="true">
         <url>https://malmag.com.ua/p2624701269-smennaya-silikonovaya-trubochka.html</url>
-        <price>350</price>
-        <price_old>390</price_old>
+        <price>390</price>
         <currencyId>UAH</currencyId>
         <categoryId>15010107</categoryId>
         <picture>https://images.prom.ua/2fFVQAW9POXMErPQi0eCNKKddljrV0nZ_SA3RUseU0A=/7856443221_smennaya-silikonovaya-trubochka.jpg</picture>
@@ -5750,8 +5729,7 @@
       </offer>
       <offer id="2835495489" available="true">
         <url>https://malmag.com.ua/p2835495489-kabel-usb-type.html</url>
-        <price>390</price>
-        <price_old>420</price_old>
+        <price>420</price>
         <currencyId>UAH</currencyId>
         <categoryId>63719</categoryId>
         <picture>https://images.prom.ua/j6sa2CMd-CW9C-BFRSteDkc7QQhqzppo4aNCpRx8eTo=/7921615271_kabel-usb-.jpg</picture>
@@ -5843,99 +5821,6 @@
         <param name="Довжина кабелю">1.5 м</param>
         <param name="Потужність">240 Вт</param>
         <param name="Колір">Зелений</param>
-        <param name="Матеріал">Мідь</param>
-      </offer>
-      <offer id="2835511701" available="true">
-        <url>https://malmag.com.ua/p2835511701-kabel-usb-type.html</url>
-        <price>390</price>
-        <price_old>420</price_old>
-        <currencyId>UAH</currencyId>
-        <categoryId>63719</categoryId>
-        <picture>https://images.prom.ua/Ec7ijM9qnnalxhEWXcJGVDRfnVKPUa3sCxu3EknZ_sA=/7921611345_kabel-usb-.jpg</picture>
-        <picture>https://raw.githubusercontent.com/tolyakovtun/malmag-rozetka-feed/main/images/2835511701_info.png</picture>
-        <vendor>Без бренду</vendor>
-        <article>MM-2835511701</article>
-        <stock_quantity>10</stock_quantity>
-        <state>new</state>
-        <name>Кабель USB Type-C 240 Вт 1.5 м Сірий 240 Вт PD 3.1 (MM-2835511701)</name>
-        <name_ua>Кабель USB Type-C 240 Вт 1.5 м Сірий 240 Вт PD 3.1 (MM-2835511701)</name_ua>
-        <description><![CDATA[<p><strong> Кабель USB-C to USB-C 240W Power Delivery 3.1 (1.5 м)</strong></p>
-<p><strong>Откройте эру сверхскоростей для вашей техники!</strong></p>
-<p>Это не просто провод, а мощный инструмент нового поколения для питания самых требовательных гаджетов. Благодаря рекордной пропускной способности, один кабель легко заменит зарядные устройства для всего вашего арсенала техники — от флагманских смартфонов до энергоемких игровых ноутбуков.</p>
-
-<p><strong> Почему стоит выбрать этот кабель:</strong></p>
-<ul>
-<li>
-<p><strong> Рекордная мощность 240 Вт :</strong> Полная поддержка новейшего стандарта <strong>Power Delivery 3.1 (EPR)</strong>. Заряжайте MacBook, ультрабуки и мощные павербанки на максимальной скорости.</p>
-</li>
-<li>
-<p><strong> Умный чип E-Marker:</strong> Встроенный микропроцессор автоматически распознает подключенное устройство и динамически регулирует силу тока, надежно защищая аккумулятор от перегрева и скачков напряжения.</p>
-</li>
-<li>
-<p><strong>️ Невероятная прочность:</strong> Кабель усилен плотной нейлоновой оплеткой, которая устойчива к истиранию и запутыванию. Усиленные коннекторы рассчитаны на длительную службу и выдерживают более <strong>20 000 згинань</strong>.</p>
-</li>
-<li>
-<p><strong> Абсолютная универсальность</strong> Идеальное решение для быстрой зарядки и стабильной синхронизации любых устройств с разъемом Type-C.</p>
-</li>
-</ul>
-<p><strong> Технические характеристики:</strong></p>
-<table>
-
-<tr>
-<td><strong>Параметр</strong></td>
-<td><strong>Значение</strong></td>
-</tr>
-
-<tbody>
-<tr>
-<td><strong>Тип разъемов</strong></td>
-<td>USB Type-C USB Type-C</td>
-</tr>
-<tr>
-<td><strong>Максимальная мощность</strong></td>
-<td>240 Вт </td>
-</tr>
-<tr>
-<td><strong>Протоколы быстрой зарядки</strong></td>
-<td>PD 3.1 (EPR), QC 4.0 / 3.0</td>
-</tr>
-<tr>
-<td><strong>Скорость передачи данных</strong></td>
-<td>До 480 Мбит/с</td>
-</tr>
-<tr>
-<td><strong>Длина кабеля</strong></td>
-<td>1.5 метра</td>
-</tr>
-<tr>
-<td><strong>Материал оплетки</strong></td>
-<td>Износостойкий плотный нейлон</td>
-</tr>
-</tbody>
-</table>
-<p><strong> Для чего подойдет идеально?</strong></p>
-<ol>
-<li>
-<p><strong>Ноутбуки:</strong> Apple MacBook Pro/Air, Dell XPS, ASUS ROG, Lenovo ThinkPad и другие.</p>
-</li>
-<li>
-<p><strong>Смартфоны и планшеты:</strong> Серии Samsung Galaxy Ultra, Apple iPhone 15/16/17, iPad Pro, Xiaomi, Pixel и т.д.</p>
-</li>
-<li>
-<p><strong>Экосистема:</strong> Мощные портативные батареи (Power Bank 100W+), беспроводные станции и портативные игровые консоли.</p>
-</li>
-</ol>
-
-<p><strong>Инвестируйте в надежность и скорость.</strong> С данным кабелем вы забудете о медленной зарядке и постоянной замене изношенных проводов.</p>
-
-<p><strong>Совет для максимальной эффективности: для достижения скорости зарядки в 240W используйте соответствующий сетевой адаптер питания высокой мощности.</strong></p>
-<span></span>]]></description>
-        <description_ua><![CDATA[<p>Надійний кабель USB Type-C з підтримкою потужності 240 Вт і стандарту Power Delivery 3.1 для швидкого заряджання та передачі даних.</p><p><strong>Основні переваги:</strong></p><ul><li><strong>Потужність 240 Вт:</strong> Повна підтримка стандарту Power Delivery 3.1 для живлення вимогливих ноутбуків і смарт-пристроїв.</li><li><strong>Чип E-Marker:</strong> Автоматичне регулювання струму та захист акумулятора від перегріву і стрибків напруги.</li><li><strong>Міцність:</strong> Нейлонове обплетення стійке до згинань та заплутування.</li><li><strong>Універсальність:</strong> Сумісність з усіма пристроями з роз'ємом Type-C.</li></ul><p><strong>Характеристики:</strong></p><ul><li>Тип роз'єму: USB - Type-C</li><li>Довжина кабелю: 1.5 м</li><li>Потужність: 240 Вт</li><li>Колір: Сірий</li><li>Матеріал: Мідь</li></ul>]]></description_ua>
-        <param name="Тип">Кабель</param>
-        <param name="Тип роз'єму">USB - Type-C</param>
-        <param name="Довжина кабелю">1.5 м</param>
-        <param name="Потужність">240 Вт</param>
-        <param name="Колір">Сірий</param>
         <param name="Матеріал">Мідь</param>
       </offer>
       <offer id="2973445586" available="true">
@@ -6200,8 +6085,7 @@
       </offer>
       <offer id="3144047539" available="true">
         <url>https://malmag.com.ua/p3144047539-kozhanyj-chehol-nakladka.html</url>
-        <price>400</price>
-        <price_old>450</price_old>
+        <price>450</price>
         <currencyId>UAH</currencyId>
         <categoryId>380230</categoryId>
         <picture>https://images.prom.ua/PCk0bjzAxxT_J6EtBW_Aj4SKsSDWts6SU1wsN2Bl0As=/7829394784_kozhanyj-chehol-nakladka-dlya.jpg</picture>
@@ -6327,8 +6211,7 @@
       </offer>
       <offer id="3150200773" available="true">
         <url>https://malmag.com.ua/p3150200773-sumka-sling-cherez.html</url>
-        <price>950</price>
-        <price_old>1100</price_old>
+        <price>1100</price>
         <currencyId>UAH</currencyId>
         <categoryId>152411</categoryId>
         <picture>https://images.prom.ua/X1yeQkooGynAnoeP5nFaC4xYN-nCqFw5gpWMBVs43WM=/7616592823_sumka-sling-cherez.jpg</picture>
@@ -7279,8 +7162,7 @@
       </offer>
       <offer id="3193368086" available="true">
         <url>https://malmag.com.ua/p3193368086-besprovodnye-vakuumnye-bluetooth.html</url>
-        <price>770</price>
-        <price_old>950</price_old>
+        <price>950</price>
         <currencyId>UAH</currencyId>
         <categoryId>63715</categoryId>
         <picture>https://images.prom.ua/P4sJodGwwP22kwuczbwa1G5KnCndJo1AuvsaGEBVTWk=/7921988365_besprovodnye-vakuumnye-bluetooth.jpg</picture>
@@ -7557,6 +7439,7 @@
         <currencyId>UAH</currencyId>
         <categoryId>380230</categoryId>
         <picture>https://images.prom.ua/oJjnkqFuJf7rP-qb4TJgtUVdeifKDpy5ZuihC4pAAlo=/7829402012_chehol-nakladka-iz-alkantary.jpg</picture>
+        <picture>https://raw.githubusercontent.com/tolyakovtun/malmag-rozetka-feed/main/images/3231916223_info.png</picture>
         <picture>https://images.prom.ua/2ikX-8JiWDdL8k8j5Yjyy_hlLQHIvUNc-_BA-DpSEBM=/7826283575_chehol-nakladka-iz-alkantary.jpg</picture>
         <picture>https://images.prom.ua/itFG_M8jufRQU5K_HbiQ_-CisVq4HGC_IB7MzmB_96M=/7826290877_chehol-nakladka-iz-alkantary.jpg</picture>
         <picture>https://images.prom.ua/h4tCdKAo0X2757dohkdIwKQqMMgUzVI9PW8l7BTufhM=/7826277327_chehol-nakladka-iz-alkantary.jpg</picture>
@@ -7565,8 +7448,8 @@
         <article>Case iPhone 17</article>
         <stock_quantity>10</stock_quantity>
         <state>new</state>
-        <name>Чохол-накладка з екошкіри для Apple iPhone 17 з MagSafe Чорний (Case iPhone 17)</name>
-        <name_ua>Чохол-накладка з екошкіри для Apple iPhone 17 з MagSafe Чорний (Case iPhone 17)</name_ua>
+        <name>Чохол накладка Apple iPhone 17 Чорний з MagSafe (Case iPhone 17)</name>
+        <name_ua>Чохол накладка Apple iPhone 17 Чорний з MagSafe (Case iPhone 17)</name_ua>
         <description><![CDATA[<p><strong> Чехол из премиальной алькантары с MagSafe для Apple iPhone 17</strong></p>
 <p><strong>Роскошная замшевая фактура, приятный тактильный комфорт и надежная защита вашего флагмана!</strong></p>
 <p>Ищете аксессуар, который подчеркнет изысканный стиль вашего iPhone 17 и обеспечит приятные ощущения при каждом прикосновении? Чехол-накладка из материала <strong>Alcantara</strong> — это идеальное сочетание премиального вида, защиты от царапин и совместимости с технологией MagSafe. Мягкая бархатистая поверхность не скользит в руке, а внутренний слой защищает корпус смартфона от микроповреждений.</p>
@@ -7619,58 +7502,7 @@
 </tr>
 </tbody>
 </table>]]></description>
-        <description_ua><![CDATA[<p><strong> Чохол із преміальної алькантари з MagSafe для Apple iPhone 17</strong></p>
-<p><strong>Роскошна замшева фактура, приємний тактильний комфорт та надійний захист вашого флагмана!</strong></p>
-<p>Шукаєте аксесуар, який підкреслить вишуканий стиль вашого iPhone 17 та забезпечить приємні відчуття при кожному дотику? Чохол-накладка з матеріалу <strong>Alcantara</strong> — це ідеальне поєднання преміального вигляду, захисту від подряпин та сумісності з технологією MagSafe. М'яка оксамитова поверхня не ковзає в руці, а внутрішній шар захищає корпус смартфона від мікропошкоджень.</p>
-<p><strong> Ключові переваги та особливості:</strong></p>
-<ul>
-<li>
-<p><strong> Преміальний матеріал Alcantara:</strong> Зносостійка штучна замша приємна на дотик, легко чиститься та надає смартфону елегантного вигляду.</p>
-</li>
-<li>
-<p><strong> Вбудоване магнітне кільце (MagSafe):</strong> Забезпечує міцне кріплення та швидку бездротову зарядку, а також повну сумісність із MagSafe-аксесуарами (автотримачами, павербанками, гаманцями).</p>
-</li>
-<li>
-<p><strong>️ Захист блоку камер та дисплея:</strong> Спеціально піднята захисна рамка навколо камери та екрана запобігає контакту лінз із твердими поверхнями.</p>
-</li>
-<li>
-<p><strong> Точна відповідність формам iPhone 17:</strong> Повна відповідність роз'ємам, динамікам та бічним кнопкам для максимально комфортного натискання.</p>
-</li>
-<li>
-<p><strong> М'який захист зсередини:</strong> Завдяки оксамитовому покриттю на внутрішній стороні чохла корпус смартфона залишається в ідеальному стані без подряпин.</p>
-</li>
-</ul>
-<p><strong> Технічні характеристики:</strong></p>
-<table>
-
-<tr>
-<td><strong>Параметр</strong></td>
-<td><strong>Значення</strong></td>
-</tr>
-
-<tbody>
-<tr>
-<td><strong>Сумісність</strong></td>
-<td>Apple iPhone 17</td>
-</tr>
-<tr>
-<td><strong>Форм-фактор</strong></td>
-<td>Чохол-накладка (Бампер)</td>
-</tr>
-<tr>
-<td><strong>Зовнішній матеріал</strong></td>
-<td>Алькантара (Alcantara / Штучна замша)</td>
-</tr>
-<tr>
-<td><strong>Особливості</strong></td>
-<td>Підтримка MagSafe, захист блоку камер</td>
-</tr>
-<tr>
-<td><strong>Тактильний ефект</strong></td>
-<td>М'який, оксамитовий, антиковзний</td>
-</tr>
-</tbody>
-</table>]]></description_ua>
+        <description_ua><![CDATA[<p>Преміальний чохол-накладка з алькантари для Apple iPhone 17 забезпечує надійний захист та елегантний зовнішній вигляд вашого смартфона.</p><p><strong>Основні переваги:</strong></p><ul><li><strong>Преміальний матеріал:</strong> Зносостійка алькантара приємна на дотик і стійка до зношування.</li><li><strong>Підтримка MagSafe:</strong> Вбудовані магніти забезпечують швидку бездротову зарядку та міцне кріплення аксесуарів.</li><li><strong>Захист екрана і камер:</strong> Підняті бортики запобігають появі подряпин на поверхнях.</li><li><strong>Точна сумісність:</strong> Ідеально повторює форму корпусу та елементи керування iPhone 17.</li></ul><p><strong>Характеристики:</strong></p><ul><li><strong>Сумісний бренд:</strong> Apple</li><li><strong>Сумісна модель:</strong> Apple iPhone 17</li><li><strong>Форм-фактор:</strong> Накладка</li><li><strong>Матеріал:</strong> Алькантара</li><li><strong>Колір:</strong> Чорний</li><li><strong>Особливості:</strong> З MagSafe, Магнітний, Підтримка бездротової зарядки</li></ul>]]></description_ua>
         <param name="Сумісний бренд">Apple</param>
         <param name="Сумісна модель">Apple iPhone 17</param>
         <param name="Форм-фактор">Накладка</param>
@@ -7916,8 +7748,7 @@
       </offer>
       <offer id="3242707754" available="true">
         <url>https://malmag.com.ua/p3242707754-kabel-type-type.html</url>
-        <price>300</price>
-        <price_old>440</price_old>
+        <price>440</price>
         <currencyId>UAH</currencyId>
         <categoryId>5090319</categoryId>
         <picture>https://images.prom.ua/0OdvucMCRMGZL9q6FVGMTZvRQfPsikwdiXw02ei_f3A=/7937193783_kabel-type-c--.jpg</picture>
@@ -7994,8 +7825,7 @@
       </offer>
       <offer id="3242715910" available="true">
         <url>https://malmag.com.ua/p3242715910-kabel-type-type.html</url>
-        <price>300</price>
-        <price_old>440</price_old>
+        <price>440</price>
         <currencyId>UAH</currencyId>
         <categoryId>5090319</categoryId>
         <picture>https://images.prom.ua/1pcEPWIIn0SFuvAbpfbBRFeIBpOBMG_EpbQwOv1kRoY=/7937193457_kabel-type-c--.jpg</picture>
@@ -8073,8 +7903,7 @@
       </offer>
       <offer id="3243208439" available="true">
         <url>https://malmag.com.ua/p3243208439-komplekt-schetok-filtra.html</url>
-        <price>520</price>
-        <price_old>570</price_old>
+        <price>570</price>
         <currencyId>UAH</currencyId>
         <categoryId>64404</categoryId>
         <picture>https://images.prom.ua/o3OotX00S61JgYhJYrU1FrCtzk2ZhQ30nBywgRsQJG0=/7937236030_komplekt-schetok-i.jpg</picture>
@@ -8126,8 +7955,7 @@
       </offer>
       <offer id="3249836411" available="true">
         <url>https://malmag.com.ua/p3249836411-kabel-usb-type.html</url>
-        <price>399</price>
-        <price_old>450</price_old>
+        <price>450</price>
         <currencyId>UAH</currencyId>
         <categoryId>63719</categoryId>
         <picture>https://images.prom.ua/YRwKRPktoAMujGD9fulYpyHGvFpbZSDtTMeEKnjH3g0=/7921648706_kabel-usb-type-c.jpg</picture>
@@ -8538,8 +8366,7 @@
       </offer>
       <offer id="3254767315" available="true">
         <url>https://malmag.com.ua/p3254767315-zaryadnaya-stantsiya-dobe.html</url>
-        <price>550</price>
-        <price_old>660</price_old>
+        <price>660</price>
         <currencyId>UAH</currencyId>
         <categoryId>71802</categoryId>
         <picture>https://images.prom.ua/1576ddIdgKbEvjyyxtzB7mLUsWqujUcCKcjbzER-43c=/7921646967_zaryadnaya-stantsiya-dobe.jpg</picture>
@@ -8651,8 +8478,7 @@
       </offer>
       <offer id="3254793430" available="true">
         <url>https://malmag.com.ua/p3254793430-elektronnyj-tsifrovoj-termometr.html</url>
-        <price>150</price>
-        <price_old>220</price_old>
+        <price>220</price>
         <currencyId>UAH</currencyId>
         <categoryId>162516</categoryId>
         <picture>https://images.prom.ua/jp338drmQCuvUcdGRrVWcieT4TCxaj232qzc7o9mA7c=/7921644846_elektronnyj-tsifrovoj-termometr.jpg</picture>
