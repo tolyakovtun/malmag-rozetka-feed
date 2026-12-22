@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<yml_catalog date="2026-12-22 10:55">
+<yml_catalog date="2026-12-22 18:32">
   <shop>
     <name>MalMag – магазин...</name>
     <company>1010937</company>
@@ -2905,50 +2905,6 @@
         <param name="Форм-фактор">Накладка</param>
         <param name="Матеріал">Штучна шкіра</param>
         <param name="Колір">Чорний</param>
-        <param name="Особливості">З MagSafe, Магнітний, Підтримка бездротової зарядки</param>
-        <param name="Країна-виробник товару">Китай</param>
-      </offer>
-      <offer id="2388102100" available="true">
-        <url>https://malmag.com.ua/p2388102100-kozhanyj-chehol-nakladka.html</url>
-        <price>450</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>380230</categoryId>
-        <picture>https://images.prom.ua/Gvt11Y8keVyrK7dFLz4TWZwtk0GKa2S8izAxEWFGfWQ=/6327677467_kozhanyj-chehol-nakladka-dlya.jpg</picture>
-        <picture>https://raw.githubusercontent.com/tolyakovtun/malmag-rozetka-feed/main/images/2388102100_info.png</picture>
-        <picture>https://images.prom.ua/BDc_1gQPQ7522kceWB7e9N-XOgX-ThMvCLRPgRUJN6o=/6577634374_kozhanyj-chehol-nakladka-dlya.jpg</picture>
-        <picture>https://images.prom.ua/GmhOrKt8uAsbkGv6Bw-GmCMNt_exodXm6mmuHza0iQ8=/6577666346_kozhanyj-chehol-nakladka-dlya.jpg</picture>
-        <picture>https://images.prom.ua/NYuZTjzlPRoroJW7Sg15q4DIVp46CPo_7Q9464YGF1g=/6577633363_kozhanyj-chehol-nakladka-dlya.jpg</picture>
-        <picture>https://images.prom.ua/nYYFeW1QBHpfveSJZctjv6hHvXoX_W3_GiVCpuTQlz4=/6577633368_kozhanyj-chehol-nakladka-dlya.jpg</picture>
-        <vendor>Без бренду</vendor>
-        <article>S21 MagSafe</article>
-        <stock_quantity>10</stock_quantity>
-        <state>new</state>
-        <name>Чохол Samsung Galaxy S21 Синій з MagSafe (S21 MagSafe)</name>
-        <name_ua>Чохол Samsung Galaxy S21 Синій з MagSafe (S21 MagSafe)</name_ua>
-        <description><![CDATA[<p><strong> Кожаный чехол Premium для Samsung Galaxy S21</strong></p>
-<p><strong>Элегантность, надежность и статус в каждой детали</strong></p>
-<p>Представляем стильный и практичный аксессуар, который идеально сочетает в себе утонченный дизайн и бескомпромиссную защиту. Выполнен из <strong>высококачественной кожи</strong>, этот чехол придает смартфону солидный вид, подчеркивая статус владельца как на деловой встрече, так и во время активного отдыха.</p>
-<p><strong> Ключевые особенности:</strong></p>
-<ul>
-<li>
-<p><strong> Встроенный магнит:</strong> Обеспечивает надежную фиксацию и удобство в использовании.</p>
-</li>
-<li>
-<p><strong> Защита камеры:</strong> Специальная конструкция бортиков предотвращает прямой контакт линз с поверхностями, защищая их от царапин.</p>
-</li>
-<li>
-<p><strong>️ Противоударная надежность:</strong> Гарантирует защиту от ударов и падений, сохраняя смартфон в идеальном состоянии даже в сложных условиях.</p>
-</li>
-<li>
-<p><strong> Идеальная эргономика:</strong> Чехол легко надевается, не добавляет лишнего объема и обеспечивает свободный доступ ко всем портам и кнопкам.</p>
-</li>
-</ul>]]></description>
-        <description_ua><![CDATA[<p><b>Шкіряний чохол Premium для Samsung Galaxy S21</b></p><p>Стильний та практичний аксесуар ідеально поєднує витончений дизайн та безкомпромісний захист. Виконаний з високоякісної екошкіри, чохол надає смартфону солідного вигляду та підкреслює статус власника.</p><p><b>Ключові особливості:</b></p><ul><li><b>Вбудований магніт:</b> забезпечує надійну фіксацію та підтримку бездротової зарядки.</li><li><b>Захист камери:</b> спеціальна конструкція бортиків запобігає появі подряпин на лінзах.</li><li><b>Протиударна надійність:</b> гарантує захист від ударів та падінь.</li><li><b>Ідеальна ергономіка:</b> легкий у використанні, не додає зайвого об’єму та зберігає доступ до всіх портів.</li></ul>]]></description_ua>
-        <param name="Сумісний бренд">Samsung</param>
-        <param name="Сумісна модель">Samsung Galaxy S21</param>
-        <param name="Форм-фактор">Накладка</param>
-        <param name="Матеріал">Штучна шкіра</param>
-        <param name="Колір">Синій</param>
         <param name="Особливості">З MagSafe, Магнітний, Підтримка бездротової зарядки</param>
         <param name="Країна-виробник товару">Китай</param>
       </offer>
