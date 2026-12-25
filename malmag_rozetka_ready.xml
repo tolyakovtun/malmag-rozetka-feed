@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<yml_catalog date="2026-12-25 03:56">
+<yml_catalog date="2026-12-25 11:20">
   <shop>
     <name>MalMag – магазин...</name>
     <company>1010937</company>
@@ -808,7 +808,7 @@
       </offer>
       <offer id="1653148561" available="true">
         <url>https://malmag.com.ua/p1653148561-originalnyj-kabel-samsung.html</url>
-        <price>350</price>
+        <price>400</price>
         <currencyId>UAH</currencyId>
         <categoryId>63719</categoryId>
         <picture>https://images.prom.ua/oMF2cIcj7StfK9Hw9_UtbOv-3yI9ja13RO3JBwBiJBM=/7802358121_originalnyj-kabel-samsung.jpg</picture>
@@ -2440,88 +2440,6 @@
         <param name="Живлення">Акумулятор 2000 мА·год / USB</param>
         <param name="Колір">Білий</param>
       </offer>
-      <offer id="2058699148" available="true">
-        <url>https://malmag.com.ua/p2058699148-besprovodnye-detskie-naushniki.html</url>
-        <price>850</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>63715</categoryId>
-        <picture>https://images.prom.ua/dtNkBlQ5RTZCu7XfI7LOWxGBzaMgtunM8OQu__-dkhs=/7921640318_besprovodnye-detskie-naushniki.jpg</picture>
-        <picture>https://raw.githubusercontent.com/tolyakovtun/malmag-rozetka-feed/main/images/2058699148_info.png</picture>
-        <picture>https://images.prom.ua/quKcghSVECz6huGI_1L8Xlc7FYkapaY240rlRMsTI9c=/7801745476_besprovodnye-detskie-naushniki.jpg</picture>
-        <picture>https://images.prom.ua/WJRGcYmDcMFMgn95MN6uV9Fyw7HYvVvAN9PFHIA5v70=/7328962083_besprovodnye-detskie-naushniki.jpg</picture>
-        <picture>https://images.prom.ua/VBf2EPSjw0B21JhZRcxm1GFmfqh8dkcRPnCIKZm2_Zk=/7801523825_besprovodnye-detskie-naushniki.jpg</picture>
-        <picture>https://images.prom.ua/yNvOVBDIj0kRBQ91K-5qG7voo6EO6aMNGDiYHb9UE28=/7328962084_besprovodnye-detskie-naushniki.jpg</picture>
-        <vendor>Без бренду</vendor>
-        <article>MM-2058699148</article>
-        <stock_quantity>10</stock_quantity>
-        <state>new</state>
-        <name>Навушники A9 Pro Bluetooth Синій з сенсорним екраном (MM-2058699148)</name>
-        <name_ua>Навушники A9 Pro Bluetooth Синій з сенсорним екраном (MM-2058699148)</name_ua>
-        <description><![CDATA[<p><strong> Беспроводные наушники Cat Ear с ушками и LED-подсветкой</strong></p>
-<p><strong>Стиль, драйв и очаровательное сияние в одном гаджете!</strong></p>
-<p>Наушники <strong>Cat Ear</strong> - это не просто аудиоаксессуар, а настоящий хит, покоряющий сердца детей и взрослых. Яркая LED-подсветка «кошачьих ушек» создает сказочный образ, а мощный звук обеспечивает незабываемые впечатления от любимой музыки.</p>
-<p><strong> Почему они станут любимым аксессуаром:</strong></p>
-<ul>
-<li>
-<p><strong> Сяючий дизайн:</strong> Ушки и амбушюры подсвечиваются яркими цветами, делая образ ребенка особенным.</p>
-</li>
-<li>
-<p><strong> Профессиональный звук:</strong> Наслаждайтесь хрустальными высокими нотами и глубокими бархатистыми басами.</p>
-</li>
-<li>
-<p><strong>️ Комфорт "Soft Touch":</strong> Мягкие амбушюры и регулируемое оголовье гарантируют идеальную посадку даже для самых маленьких меломанов.</p>
-</li>
-<li>
-<p><strong> Мощный аккумулятор:</strong> До <strong>10 годин</strong> непрерывной музыки на одном заряде!</p>
-</li>
-</ul>
-<br>
-<p><strong> Основные возможности и характеристики:</strong></p>
-<table>
-
-<tr>
-<td><strong>Функция</strong></td>
-<td><strong>Описание</strong></td>
-</tr>
-
-<tbody>
-<tr>
-<td><strong>Bluetooth 5.0</strong></td>
-<td>Быстрое и стабильное подключение к iOS, Android, Windows</td>
-</tr>
-<tr>
-<td><strong>MP3-плеер</strong></td>
-<td>Встроенный слот для MicroSD (до 32 Гб) - музыка всегда с собой</td>
-</tr>
-<tr>
-<td><strong>FM радио</strong></td>
-<td>Слушайте любимые радиоволны в любое время</td>
-</tr>
-<tr>
-<td><strong>Режим гарнитуры</strong></td>
-<td>Встроенный микрофон для телефонных разговоров</td>
-</tr>
-<tr>
-<td><strong>Проводной режим</strong></td>
-<td>Возможность подключения через AUX кабель (идет в комплекте)</td>
-</tr>
-</tbody>
-</table>]]></description>
-        <description_ua><![CDATA[<p>Сучасні бездротові навушники A9 Pro поєднують у собі передові технології, якісний звук та інноваційний сенсорний екран на кейсі. Це ідеальний вибір для комфортного прослуховування музики та спілкування протягом усього дня.</p><p><strong>Основні переваги:</strong></p><ul><li><strong>Сенсорний екран:</strong> зручне керування функціями прямо на зарядному кейсі.</li><li><strong>Активне шумозаглушення:</strong> повна ізоляція від сторонніх звуків для максимального занурення у музику.</li><li><strong>Якісний звук:</strong> збалансовані частоти та чисте звучання улюблених треків.</li><li><strong>Автономність:</strong> робота акумулятора до 5 годин на одному заряді.</li><li><strong>Вологозахист:</strong> надійний захист від вологи та поту під час активного використання.</li></ul><p><strong>Характеристики:</strong></p><ul><li>Тип навушників: Вакуумні</li><li>Тип підключення: Бездротові Bluetooth</li><li>Колір: Синій</li><li>Час автономної роботи: до 5 год</li><li>Радіус дії: 10 м</li><li>Особливості: Вологозахист, сенсорний екран на кейсі</li></ul>]]></description_ua>
-        <param name="Тип навушників">Вакуумні</param>
-        <param name="Тип підключення">Бездротові</param>
-        <param name="Інтерфейс під'єднання">Bluetooth</param>
-        <param name="Колір">Синій</param>
-        <param name="Наявність активного шумозаглушення">З активним шумозаглушенням</param>
-        <param name="Мікрофон">Вбудований</param>
-        <param name="Матеріал амбушур">Силікон</param>
-        <param name="Діапазон частот навушників">20 - 20000 Гц</param>
-        <param name="Чутливість навушників">105 дБ</param>
-        <param name="Опір навушників">32 Ом</param>
-        <param name="Час автономної роботи">до 5 год</param>
-        <param name="Радіус дії">10 м</param>
-        <param name="Особливості">Вологозахист, сенсорний екран на кейсі</param>
-      </offer>
       <offer id="2067341540" available="true">
         <url>https://malmag.com.ua/p2067341540-ruchnaya-tochilka-dlya.html</url>
         <price>650</price>
@@ -3350,51 +3268,6 @@
         <param name="Сумісність">Philips Avent 200 мл / 300 мл</param>
         <param name="Особливості">З насадкою та грузиком, у футлярі</param>
         <param name="Колір">Прозорий</param>
-      </offer>
-      <offer id="2395625241" available="true">
-        <url>https://malmag.com.ua/p2395625241-rele-napryazheniya-toka.html</url>
-        <price>650</price>
-        <price_old>750</price_old>
-        <currencyId>UAH</currencyId>
-        <categoryId>14190901</categoryId>
-        <picture>https://images.prom.ua/lD-vaKL-qmPZ6vQ_14Vi1Yz5TsGvXFMTdkHRDej2J-4=/7336278572_rele-napryazheniya-i.jpg</picture>
-        <picture>https://raw.githubusercontent.com/tolyakovtun/malmag-rozetka-feed/main/images/2395625241_info.png</picture>
-        <picture>https://images.prom.ua/J47fOhlnvpMZ5TMEnBKdqhU45gbE7Tj9rw0HtJ1Hc_U=/7279117667_rele-napryazheniya-i.jpg</picture>
-        <picture>https://images.prom.ua/5I7zhlppYsip74ZrE1kVF4-jy1OkoMpSY0BeSbeUKZs=/7279117673_rele-napryazheniya-i.jpg</picture>
-        <picture>https://images.prom.ua/vPYWfwATYtEkmjkjsKNoy9ulwuUJi1aFbcWoq4wP-i0=/6339955147_rele-napryazheniya-i.jpg</picture>
-        <picture>https://images.prom.ua/RXlHmKLQ2MzgLHHSJnMUiI_nrq3MD17J4ow3eEjeftY=/7279117652_rele-napryazheniya-i.jpg</picture>
-        <vendor>Без бренду</vendor>
-        <article>MM-2395625241</article>
-        <stock_quantity>10</stock_quantity>
-        <state>new</state>
-        <name>Реле напруги та струму 63А з LCD-екраном цифровий відсікач 220В (MM-2395625241)</name>
-        <name_ua>Реле напруги та струму 63А з LCD-екраном цифровий відсікач 220В (MM-2395625241)</name_ua>
-        <description><![CDATA[<p><strong>️ Многофункциональное реле напряжения и контроля энергии</strong></p>
-<p><strong>Максимальная защита и точный мониторинг вашей электросети</strong></p>
-<p>Это реле — интеллектуальный центр безопасности вашего дома или офиса. Оно не только защищает технику от скачков напряжения, но и работает как точный счетчик активной энергии. В случае аварийной ситуации устройство мгновенно отключает питание, спасая дорогостоящее оборудование от выхода из строя.</p>
-<p><strong> Ключевые возможности:</strong></p>
-<ul>
-<li>
-<p><strong>Комплексная защита:</strong> Реагирует на перенапряжение, пониженное напряжение и перегрузку по току.</p>
-</li>
-<li>
-<p><strong>Информативный ЖК-дисплей:</strong> Яркая подсветка и отображение текущих параметров напряжения и тока в реальном времени.</p>
-</li>
-<li>
-<p><strong>Интеллектуальная память:</strong> Устройство запоминает все настройки и сохраняет информацию о причине последнего отключения.</p>
-</li>
-<li>
-<p><strong>Настраиваемые задержки:</strong> Возможность выставить время восстановления питания и время срабатывания защиты.</p>
-</li>
-</ul>]]></description>
-        <description_ua><![CDATA[<p>Багатофункціональне реле напруги та контролю енергії забезпечує максимальний захист та точний моніторинг вашої електромережі всього будинку.</p><p><strong>Основні переваги:</strong></p><ul><li><strong>Комплексний захист:</strong> Реагує на перенапругу, знижену напругу та перевантаження по струму.</li><li><strong>Інформативний РК-дисплей:</strong> Яскраве підсвічування та відображення поточних параметрів у реальному часі.</li><li><strong>Інтелектуальна пам'ять:</strong> Пристрій запам'ятовує всі налаштування та причини останнього відключення.</li><li><strong>Налаштовувані затримки:</strong> Можливість виставити час відновлення живлення та спрацьовування захисту.</li></ul><p><strong>Характеристики:</strong></p><ul><li><strong>Номінальний струм:</strong> 63А</li><li><strong>Кількість фаз:</strong> 1</li><li><strong>Максимальна потужність:</strong> 13.9 кВт</li><li><strong>Мінімальна напруга спрацьовування:</strong> 140В</li><li><strong>Максимальна напруга спрацьовування:</strong> 300В</li><li><strong>Індикація:</strong> Цифрова</li></ul>]]></description_ua>
-        <param name="Дисплей">Да</param>
-        <param name="Индикация">Цифровая</param>
-        <param name="Количество фаз">1</param>
-        <param name="Номинальный ток">63</param>
-        <param name="Минимальное напряжение срабатывания">140</param>
-        <param name="Максимальное напряжение срабатывания">300</param>
-        <param name="Максимальная мощность">13.9</param>
       </offer>
       <offer id="2504910382" available="true">
         <url>https://malmag.com.ua/p2504910382-kozhanyj-chehol-nakladka.html</url>
