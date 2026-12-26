@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<yml_catalog date="2026-12-26 10:44">
+<yml_catalog date="2026-12-26 17:10">
   <shop>
     <name>MalMag – магазин...</name>
     <company>1010937</company>
@@ -2124,77 +2124,6 @@
         <param name="Стиль">Молодежный</param>
         <param name="Цвет">Черный</param>
       </offer>
-      <offer id="1945714702" available="true">
-        <url>https://malmag.com.ua/p1945714702-setevoe-zaryadnoe-ustrojstvo.html</url>
-        <price>550</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>5090319</categoryId>
-        <picture>https://images.prom.ua/v5_SDYm28oxQL7tHRCvRQJHzTBlKYX3YsXYutQzqUZY=/7843489021_setevoe-zaryadnoe-ustrojstvo.jpg</picture>
-        <picture>https://raw.githubusercontent.com/tolyakovtun/malmag-rozetka-feed/main/images/1945714702_info.png</picture>
-        <picture>https://images.prom.ua/cLuWMC2bMJQMcx5ChuZk3MIWb6SP2BOVy67ot6MLGsI=/7843489026_setevoe-zaryadnoe-ustrojstvo.jpg</picture>
-        <picture>https://images.prom.ua/nJkDXrvqAndpXKY_dXMwaoG_hBh8xDqDwJlxykbEYLA=/7843489034_setevoe-zaryadnoe-ustrojstvo.jpg</picture>
-        <picture>https://images.prom.ua/VAuSl_dml6ZHBzUJiFE4pizjnDRVISRkwHdLE16l1_w=/7843489032_setevoe-zaryadnoe-ustrojstvo.jpg</picture>
-        <picture>https://images.prom.ua/1L-8m-5VUu76C-tbtDkWxyC4f8lNEZLgYaZF87qkTbc=/7843489031_setevoe-zaryadnoe-ustrojstvo.jpg</picture>
-        <vendor>Samsung</vendor>
-        <article>MM-1945714702</article>
-        <stock_quantity>10</stock_quantity>
-        <state>new</state>
-        <name>Мережевий зарядний пристрій Samsung Білий 15W (MM-1945714702)</name>
-        <name_ua>Мережевий зарядний пристрій Samsung Білий 15W (MM-1945714702)</name_ua>
-        <description><![CDATA[<p><strong> Сетевое зарядное устройство Samsung (15W) + Кабель Type-C</strong></p>
-<p><strong>Надежное решение для быстрой и безопасной зарядки ваших гаджетов.</strong></p>
-<p>Качественный блок питания от Samsung в комплекте с USB Type-C обеспечит стабильную работу вашего смартфона или планшета. Благодаря встроенной системе защиты, вы можете быть спокойны за безопасность своего устройства.</p>
-<p><strong> Почему стоит выбрать этот набор:</strong></p>
-<ul>
-<li>
-<p><strong>Полная совместимость:</strong> Идеально подходит для современных смартфонов и планшетов.</p>
-</li>
-<li>
-<p><strong>Многоуровневая защита:</strong> Надежная защита от скачков напряжения, перегрева и перепадов тока.</p>
-</li>
-<li>
-<p><strong>Готовое решение:</strong> Вам не нужно искать провод по отдельности — качественный кабель Type-C уже в комплекте.</p>
-</li>
-</ul>
-<p><strong> Технические характеристики:</strong></p>
-<ul>
-<li>
-<p><strong>Мощность:</strong> 15 W</p>
-</li>
-<li>
-<p><strong>Тип устройства:</strong> Сетевое зарядное устройство (СЗУ)</p>
-</li>
-<li>
-<p><strong>Разъем адаптера:</strong> USB</p>
-</li>
-<li>
-<p><strong>Интерфейс кабеля:</strong> Type-C</p>
-</li>
-<li>
-<p><strong>Назначение:</strong> Смартфоны, планшеты и другие совместимые гаджеты.</p>
-</li>
-</ul>
-<p><strong> Комплектация:</strong></p>
-<ol>
-<li>
-<p>Сетевой адаптер (блок).</p>
-</li>
-<li>
-<p>Кабель USB Type-C.</p>
-</li>
-<li>
-<p>Заводская упаковка.</p>
-</li>
-</ol>]]></description>
-        <description_ua><![CDATA[<p>Надійне та безпечне рішення для швидкого заряджання ваших мобільних пристроїв від відомого виробника.</p><p><strong>Основні переваги:</strong></p><ul><li><strong>Повна сумісність:</strong> Ідеально підходить для сучасних смартфонів та планшетів.</li><li><strong>Багаторівневий захист:</strong> Захист від стрибків напруги, перегріву та перепадів струму.</li><li><strong>Готове рішення:</strong> Якісний кабель USB Type-C уже в комплекті.</li></ul><p><strong>Характеристики:</strong></p><ul><li><strong>Потужність:</strong> 15 W</li><li><strong>Тип:</strong> Мережевий зарядний пристрій</li><li><strong>Роз'єм:</strong> USB Type-C</li><li><strong>Колір:</strong> Білий</li></ul>]]></description_ua>
-        <param name="Вид">Зарядное устройство</param>
-        <param name="Тип">Сетевой</param>
-        <param name="Тип разъема">USB Type-C</param>
-        <param name="Мощность">15</param>
-        <param name="Цвет">Белый</param>
-        <param name="Блок живлення">USB</param>
-        <param name="Колір">Черный</param>
-      </offer>
       <offer id="1996302195" available="true">
         <url>https://malmag.com.ua/p1996302195-sumka-sling-cherez.html</url>
         <price>1100</price>
@@ -2820,61 +2749,6 @@
         <description_ua><![CDATA[<p><b>Шкіряний чохол Premium для Samsung Galaxy S21</b> поєднує елегантний дизайн та надійний захист для вашого смартфона.</p><ul><li><b>Вбудований магніт:</b> Забезпечує ідеальну сумісність з аксесуарами MagSafe та швидку бездротову зарядку.</li><li><b>Захист камери:</b> Підвищені бортики навколо блоку камер запобігають появі подряпин та потертостей.</li><li><b>Протиударна надійність:</b> Високоякісна екошкіра ефективно пом'якшує удари у разі падінь.</li><li><b>Ідеальна ергономіка:</b> Чохол точно повторює контури пристрою, не збільшує його в об'ємі та надає вільний доступ до всіх роз'ємів і кнопок.</li></ul>]]></description_ua>
         <param name="Сумісний бренд">Samsung</param>
         <param name="Сумісна модель">Samsung Galaxy S21</param>
-        <param name="Форм-фактор">Накладка</param>
-        <param name="Матеріал">Штучна шкіра</param>
-        <param name="Колір">Чорний</param>
-        <param name="Особливості">З MagSafe, Магнітний, Підтримка бездротової зарядки</param>
-        <param name="Країна-виробник товару">Китай</param>
-      </offer>
-      <offer id="2388102101" available="true">
-        <url>https://malmag.com.ua/p2388102101-kozhanyj-chehol-nakladka.html</url>
-        <price>450</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>380230</categoryId>
-        <picture>https://images.prom.ua/A7hq2wEwr-8u-YZrnZi8tfvYUe_99Bkc45aCpXx_Jms=/7829387513_kozhanyj-chehol-nakladka-dlya.jpg</picture>
-        <picture>https://raw.githubusercontent.com/tolyakovtun/malmag-rozetka-feed/main/images/2388102101_info.png</picture>
-        <picture>https://images.prom.ua/VmtmOPHHEeyaOw0DC1rh3jCIH5vaKzBbDvHDliRwR1A=/6327677477_kozhanyj-chehol-nakladka-dlya.jpg</picture>
-        <picture>https://images.prom.ua/zeGfvznhA2JAyznxnyWgYuGTn2cC2o2UgDF0H9u-aDU=/6588502056_kozhanyj-chehol-nakladka-dlya.jpg</picture>
-        <picture>https://images.prom.ua/tamplN84kPihC7HkjxsCzfA0nA-StRuOgStQE4u6MbU=/6588501791_kozhanyj-chehol-nakladka-dlya.jpg</picture>
-        <picture>https://images.prom.ua/nYYFeW1QBHpfveSJZctjv6hHvXoX_W3_GiVCpuTQlz4=/6577633368_kozhanyj-chehol-nakladka-dlya.jpg</picture>
-        <vendor>Без бренду</vendor>
-        <article>S23 MagSafe</article>
-        <stock_quantity>10</stock_quantity>
-        <state>new</state>
-        <name>Чохол Samsung Galaxy S23 Чорний з MagSafe (S23 MagSafe)</name>
-        <name_ua>Чохол Samsung Galaxy S23 Чорний з MagSafe (S23 MagSafe)</name_ua>
-        <description><![CDATA[<p><strong> Кожаный чехол для Samsung Galaxy S23 с магнитной фиксацией</strong></p>
-<p><strong>Элегантность, защищающая ваши инвестиции.</strong> Этот аксессуар идеально сочетает в себе утонченный дизайн и бескомпромиссную безопасность. Выполнен из высококачественной кожи, чехол подчеркивает статус владельца и надежно оберегает смартфон в любых условиях.</p>
-<p><strong> Ключевые особенности:</strong></p>
-<ul>
-<li>
-<p><strong> Премиальные материалы:</strong> Качественная кожа придает смартфону утонченный вид и приятна на ощупь.</p>
-</li>
-<li>
-<p><strong> Магнитная фиксация:</strong> Встроенный магнит обеспечивает надежную посадку и стабильность устройства.</p>
-</li>
-<li>
-<p><strong> Защита объектива:</strong> Специальная конструкция бортиков предотвращает контакт камеры с поверхностями, защищая ее от царапин.</p>
-</li>
-<li>
-<p><strong>️ Противоударные свойства:</strong> Надежная защита от ударов и падений даже в самых сложных ситуациях.</p>
-</li>
-</ul>
-<p><strong> Почему стоит выбрать именно эту модель?</strong></p>
-<ol>
-<li>
-<p><strong>Идеальная посадка:</strong> Чехол создан специально для Samsung Galaxy S23, обеспечивая легкий доступ ко всем кнопкам и портам.</p>
-</li>
-<li>
-<p><strong>Без лишнего объема:</strong> Тонкий профиль не придает массивности телефону, сохраняя его эргономичность.</p>
-</li>
-<li>
-<p><strong>Универсальный стиль:</strong> Подходит как для деловых встреч, так и для активного отдыха.</p>
-</li>
-</ol>]]></description>
-        <description_ua><![CDATA[<p><b>Шкіряний чохол для Samsung Galaxy S23 із магнітною фіксацією</b></p><p>Елегантність, що захищає ваші інвестиції. Цей аксесуар ідеально поєднує витончений дизайн та безкомпромісну безпеку. Виконаний з високоякісної шкіри, чохол підкреслює статус власника та надійно оберігає смартфон у будь-яких умовах.</p><p><b>Ключові особливості:</b></p><ul><li><b>Преміальні матеріали:</b> Якісна шкіра надає смартфону витонченого вигляду та приємна на дотик.</li><li><b>Магнітна фіксація:</b> Вбудований магніт забезпечує надійну посадку та стабільність пристрою.</li><li><b>Захист об'єктива:</b> Спеціальна конструкція бортиків запобігає контакту камери з поверхнями, захищаючи її від подряпин.</li><li><b>Протиударні властивості:</b> Надійний захист від ударів та падінь навіть у найскладніших ситуаціях.</li></ul><p><b>Чому варто обрати саме цю модель?</b></p><ul><li><b>Ідеальна посадка:</b> Чохол створений спеціально для Samsung Galaxy S23, забезпечуючи легкий доступ до всіх кнопок та портів.</li><li><b>Без зайвого об'єму:</b> Тонкий профіль не додає масивності телефону, зберігаючи його ергономічність.</li><li><b>Універсальний стиль:</b> Підходить як для ділових зустрічей, так і для активного відпочинку.</li></ul>]]></description_ua>
-        <param name="Сумісний бренд">Samsung</param>
-        <param name="Сумісна модель">Samsung Galaxy S23</param>
         <param name="Форм-фактор">Накладка</param>
         <param name="Матеріал">Штучна шкіра</param>
         <param name="Колір">Чорний</param>
