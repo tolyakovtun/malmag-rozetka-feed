@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<yml_catalog date="2026-12-27 07:58">
+<yml_catalog date="2026-12-27 13:36">
   <shop>
     <name>MalMag – магазин...</name>
     <company>1010937</company>
@@ -8,28 +8,28 @@
       <currency id="UAH" rate="1"/>
     </currencies>
     <categories>
-      <category id="14190901">Реле напряжения</category>
+      <category id="14190901">Корпуси та бокси для автоматики</category>
       <category id="15010102">Підігрівачі та стерилізатори</category>
-      <category id="15010105">Пустышки и прорезыватели для зубов</category>
+      <category id="15010105">Пустушки та прорізувачі</category>
       <category id="15010107">Аксесуари для годування</category>
-      <category id="15010508">Радионяни, видеоняни</category>
+      <category id="15010508" rz_id="146154">Радіоняні та відеоняні</category>
       <category id="150402">Лампочки</category>
-      <category id="15040609">Ночники</category>
-      <category id="15230433">Точилки для ножей</category>
-      <category id="152411">Мужские сумки</category>
-      <category id="153503">Центральные контроллеры умного дома</category>
-      <category id="15350502">Умные замки</category>
-      <category id="162516">Медицинские термометры</category>
+      <category id="15040609">Нічники</category>
+      <category id="15230433">Точилки для ножів</category>
+      <category id="152411">Чоловічі сумки</category>
+      <category id="153503">Аксесуари для розумного дому</category>
+      <category id="15350502">Розумні замки</category>
+      <category id="162516">Термометри медичні</category>
       <category id="380230" rz_id="146229">Чохли для мобільних телефонів</category>
-      <category id="390201">Патроны для ламп</category>
-      <category id="39050509">Настольные лампы</category>
-      <category id="5090319">Зарядные устройства для смартфонов и планшетов</category>
-      <category id="623">ДУ пульты</category>
-      <category id="6300420">Вакуумные упаковщики</category>
+      <category id="390201">Патрони для ламп</category>
+      <category id="39050509">Настільні лампи</category>
+      <category id="5090319" rz_id="146341">Зарядні пристрої для смартфонів і планшетів</category>
+      <category id="623">Пульти дистанційного керування</category>
+      <category id="6300420">Вакуумні пакувальники</category>
       <category id="63715" rz_id="80027">Навушники</category>
       <category id="63719">Кабелі синхронізації</category>
-      <category id="64404">Запчасти для пылесосов, пароочистителей</category>
-      <category id="71802">Комплектующие к игровым приставкам</category>
+      <category id="64404">Аксесуари та запчастини для пилососів</category>
+      <category id="71802">Аксесуари для ігрових приставок</category>
     </categories>
     <offers>
       <offer id="1484224116" available="true">
@@ -102,6 +102,11 @@
 <p><strong>Sonoff RF Remote</strong> – практичное решение для тех, кто ценит комфорт, удобство и функциональность в повседневной жизни.</p>
 <p><strong>Один маленький пульт — больше комфорта каждый день!</strong></p>]]></description>
         <description_ua><![CDATA[<p>Пульт дистанційного керування Sonoff RF Remote це компактний 4-кнопковий радіочастотний пристрій для зручного керування сумісними побутовими приладами.</p><br><p><strong>Основні переваги:</strong></p><ul><li><strong>4 кнопки:</strong> можливість налаштування кількох команд для різних пристроїв.</li><li><strong>Компактність:</strong> невеликий розмір дозволяє завжди носить пульт із собою.</li><li><strong>Брелок:</strong> оснащений зручним металевим карабіном для кріплення до ключів.</li><li><strong>Радіочастотність:</strong> передача команди без необхідності прямої видимості.</li></ul><br><p><strong>Характеристики:</strong></p><ul><li>Тип пристрою: пульт дистанційного керування</li><li>Бренд: Sonoff</li><li>Модель: RF Remote</li><li>Колір: чорний</li><li>Кількість кнопок: 4</li></ul>]]></description_ua>
+        <param name="Тип">Пульт дистанційного керування</param>
+        <param name="Призначення">Для розумного дому</param>
+        <param name="Бездротовий зв'язок">RF 433 МГц</param>
+        <param name="Кількість кнопок">4</param>
+        <param name="Колір">Чорний</param>
       </offer>
       <offer id="1485963223" available="true">
         <url>https://malmag.com.ua/p1485963223-patron-dlya-lampy.html</url>
@@ -150,6 +155,9 @@
         <description_ua><![CDATA[<p>Патрон-перехідник E27 з вбудованим PIR сенсором призначений для автоматичного вмикання світла та економії електроенергії. Пристрій спрацьовує при появі об'єкта в зоні дії датчика та підходить для ламп розжарювання.</p><p><strong>Основні переваги:</strong></p><ul><li><strong>Економічність:</strong> суттєве зниження витрат на електроенергію завдяки автоматичному вимиканню.</li><li><strong>Швидкий монтаж:</strong> легке встановлення в цоколь E27 без складних підключень.</li><li><strong>Компактність:</strong> невеликі розміри та акуратний дизайн для будь-якого інтер'єру.</li><li><strong>Універсальність:</strong> можливість вертикального та горизонтального монтажу.</li></ul><p><strong>Характеристики:</strong></p><ul><li>Цоколь: E27</li><li>Тип лампи: Накаливания</li><li>Робоча напруга: 180-240 В</li><li>Інтервал вимикання: 50 секунд</li></ul>]]></description_ua>
         <param name="Цоколь">E27</param>
         <param name="Тип лампы">Накаливания</param>
+        <param name="Особливості">З датчиком руху</param>
+        <param name="Тип монтажу">Вкручується у патрон E27</param>
+        <param name="Напруга живлення">220 В</param>
       </offer>
       <offer id="1539279981" available="true">
         <url>https://malmag.com.ua/p1539279981-umnyj-elektroprivod-sharovogo.html</url>
@@ -290,6 +298,11 @@
 <p>Вы можете перекрыть воду со смартфона, организовать полив по графику или включить электропривод в сценарии умного дома.</p>
 <p><strong>Tuya Wi-Fi Smart Life – удобный способ превратить обычный шаровой кран в элемент автоматизированной системы управления водой.</strong></p>]]></description>
         <description_ua><![CDATA[<p>Розумний електропривод кульового крана Tuya Wi-Fi Smart Life є сучасним рішенням для дистанційного керування водопостачанням та автоматизації будинку. Пристрій дозволяє легко контролювати подачу води зі смартфона та створювати сценарії безпеки.</p><br><p><strong>Основні переваги:</strong></p><ul><li><strong>Дистанційне керування:</strong> відкривайте та закривайте кран через додаток у смартфоні з будь-якої точки світу.</li><li><strong>Простий монтаж:</strong> встановлюється поверх існуючого крана без необхідності розрізати труби.</li><li><strong>Автоматизація за розкладом:</strong> налаштовуйте таймери та години роботи для систем поливу чи побутових завдань.</li><li><strong>Голосове керування:</strong> підтримка популярних екосистем розумного дому для максимального комфорту.</li></ul><br><p><strong>Характеристики:</strong></p><ul><li>Тип пристрою: електропривод кульового крана</li><li>Бездротовий інтерфейс: Wi-Fi</li><li>Сумісність: Tuya Smart, Smart Life</li><li>Артикул: tuya-electric+leak</li></ul>]]></description_ua>
+        <param name="Тип">Електропривод кульового крана</param>
+        <param name="Інтерфейс підключення">Wi-Fi</param>
+        <param name="Керування">Через додаток (Tuya Smart / Smart Life)</param>
+        <param name="Призначення">Для захисту від протікання води</param>
+        <param name="Колір">Білий</param>
       </offer>
       <offer id="1543372144" available="true">
         <url>https://malmag.com.ua/p1543372144-avtomaticheskij-bytovoj-vakuumator.html</url>
@@ -475,6 +488,9 @@
 </table>]]></description>
         <description_ua><![CDATA[<p>Герметичний захисний бокс зі стандартом IP66 забезпечує надійний захист смарт-реле та вимикачів від вологи, пилу та негоди.</p><br><p><strong>Основні переваги:</strong></p><ul><li><strong>Ступінь захисту IP66:</strong> Повна герметичність від пилу та водяних струменів для вуличного встановлення.</li><li><strong>Прозора кришка:</strong> Зручний візуальний контроль індикаторів без розкриття корпусу.</li><li><strong>Універсальність:</strong> Підходить для смарт-реле Sonoff, Tuya та Smart Life.</li><li><strong>Матеріал корпусу:</strong> Міцний ABS-пластик, стійкий до ультрафіолету та перепадів температур.</li></ul><br><p><strong>Характеристики:</strong></p><ul><li>Тип товару: Герметичний бокс</li><li>Тип монтажу: На DIN рейку</li><li>Клас захисту: IP66</li><li>Колір: Сірий</li></ul>]]></description_ua>
         <param name="Тип монтажа">На DIN рейку</param>
+        <param name="Тип">Герметичний бокс</param>
+        <param name="Колір">Сірий</param>
+        <param name="Призначення">Для розумного дому</param>
       </offer>
       <offer id="1555610318" available="true">
         <url>https://malmag.com.ua/p1555610318-dekorativnaya-led-lampa.html</url>
@@ -898,7 +914,7 @@
         <url>https://malmag.com.ua/p1679024370-kabel-type-lightning.html</url>
         <price>350</price>
         <currencyId>UAH</currencyId>
-        <categoryId>5090319</categoryId>
+        <categoryId>63719</categoryId>
         <picture>https://images.prom.ua/CkZ1eOmbyINq-99zEpWPGhqMWhQKgFFysXum3Zz2a3o=/7802340938_kabel-type-c-to.jpg</picture>
         <picture>https://raw.githubusercontent.com/tolyakovtun/malmag-rozetka-feed/main/images/1679024370_info.png</picture>
         <picture>https://images.prom.ua/atYziUYkCSBxpnJVwBoyMCZda9Q2XCxwAy7tofsHtpM=/7802346280_kabel-type-c-to.jpg</picture>
@@ -970,15 +986,11 @@
 
 <span></span>]]></description>
         <description_ua><![CDATA[<p>Якісний зарядний кабель Type-C to Lightning для швидкого поповнення енергії ваших пристроїв Apple.</p><p><strong>Основні переваги:</strong></p><ul><li><strong>Швидка зарядка:</strong> Підтримка технології Power Delivery 20W дозволяє зарядити iPhone до 50% за 30 хвилин.</li><li><strong>Синхронізація:</strong> Швидкий обмін файлами та фото між iPhone, iPad та ноутбуком.</li><li><strong>Безпека:</strong> Захист від перегріву та перепадів напруги для збереження акумулятора.</li><li><strong>Довговічність:</strong> Міцна конструкція стійка до щоденних перегинів.</li></ul><p><strong>Характеристики:</strong></p><ul><li><strong>Тип кабелю:</strong> Type-C - Lightning</li><li><strong>Довжина:</strong> 1м</li><li><strong>Колір:</strong> Білий</li><li><strong>Потужність:</strong> 20W</li></ul>]]></description_ua>
-        <param name="Цвет">Белый</param>
-        <param name="Тип">Кабель USB</param>
-        <param name="Вид">Адаптер</param>
-        <param name="Тип кабеля">Type-C - Lightning</param>
-        <param name="Быстрая зарядка">20W</param>
-        <param name="Кабель">Type C - Lightning</param>
-        <param name="Колір">Белый</param>
-        <param name="Длинна">1м</param>
-        <param name="Совместимость">iphone/11/12/13/Pro</param>
+        <param name="Тип">Кабель</param>
+        <param name="Тип роз'єму">USB - Type-C</param>
+        <param name="Довжина кабелю">1.5 м</param>
+        <param name="Потужність">240 Вт</param>
+        <param name="Колір">Білий</param>
       </offer>
       <offer id="1696354779" available="true">
         <url>https://malmag.com.ua/p1696354779-umnyj-kodovyj-zamok.html</url>
@@ -1025,6 +1037,9 @@
 <p>Устанавливается в любые двери - металлические бронедвери, металлопластиковые ПВХ двери, деревянные и МДФ тонкие межкомнатные и офисные </p>]]></description>
         <description_ua><![CDATA[<p>Розумний кодовий замок-ручка Tuya Smart з підтримкою відбитків пальців та керуванням зі смартфона забезпечує надійний захист та зручність щоденного використання. Це сучасне рішення для будь-яких типів дверей.</p><p><strong>Основні переваги:</strong></p><ul><li><strong>Керування:</strong> відкривання за відбитком, кодом або через мобільний застосунок Tuya Smart.</li><li><strong>Автономність:</strong> працює від вбудованого акумулятора без потреби підключення дротів.</li><li><strong>Швидкість:</strong> розпізнавання відбитка пальця за менш ніж 0,5 секунди.</li><li><strong>Універсальність:</strong> підходить для встановлення на металеві, дерев'яні та пластикові двері завтовшки 35-60 мм.</li></ul><p><strong>Характеристики:</strong></p><ul><li>Колір: Чорний</li><li>Кількість відбитків: до 40</li><li>Кількість кодів: до 150</li><li>Підключення: Bluetooth, Wi-Fi через шлюз</li></ul>]]></description_ua>
         <param name="Цвет">Черный</param>
+        <param name="Тип">Біометричний замок-ручка</param>
+        <param name="Спосіб відкриття">Відбиток пальця, код, ключ, додаток</param>
+        <param name="Керування">Tuya Smart</param>
       </offer>
       <offer id="1708764692" available="true">
         <url>https://malmag.com.ua/p1708764692-elektronnyj-mebelnyj-zamok.html</url>
@@ -1900,6 +1915,9 @@
 </table>]]></description>
         <description_ua><![CDATA[<p>Запасна бічна щітка розроблена спеціально для роботів-пилососів Xiaomi Lydsto R1 та R1D для забезпечення ефективного прибирання у важкодоступних місцях.</p><p><strong>Основні переваги:</strong></p><ul><li><strong>Сумісність:</strong> 100% відповідність оригінальним специфікаціям моделей R1 та R1D.</li><li><strong>Ефективність:</strong> 3-променева конструкція ретельно вимітає сміття з кутів і вздовж плінтусів.</li><li><strong>Безпека:</strong> м'які нейлонові щетинки не дряпають ламінат, паркет та інші делікатні покриття.</li><li><strong>Зносостійкість:</strong> виготовлена з міцного ABS-пластику та стійкого до деформацій нейлону.</li></ul><p><strong>Характеристики:</strong></p><ul><li>Тип аксесуара: насадка</li><li>Сумісність: Xiaomi Lydsto R1 / R1D</li><li>Колір: чорний</li><li>Конструкція: 3-променева</li></ul>]]></description_ua>
         <param name="Тип аксессуара">Насадка</param>
+        <param name="Сумісність">Xiaomi Lydsto R1</param>
+        <param name="Призначення">Для робота-пилососа</param>
+        <param name="Колір">Чорний</param>
       </offer>
       <offer id="1936282095" available="true">
         <url>https://malmag.com.ua/p1936282095-osnovnaya-turboschetka-dlya.html</url>
@@ -1969,6 +1987,8 @@
         <description_ua><![CDATA[<p>Основна турбощітка для робота-пилососа Xiaomi Lydsto R1 / R1A / R1 Pro забезпечує максимальну ефективність прибирання та збір шерсті. Цей аксесуар допоможе відновити початкову потужність та якість прибирання вашого пристрою.</p><p><strong>Основні переваги:</strong></p><ul><li><strong>100% сумісність:</strong> розроблена спеціально для моделей серії Lydsto R1, R1A та R1 Pro для легкої установки.</li><li><strong>Комбінована конструкція 2-в-1:</strong> поєднує нейлонові щетинки та гумові лопаті для різних типів поверхонь.</li><li><strong>Збір шерсті:</strong> ефективно збирає волосся та шерсть домашніх тварин без заклинювання ротора.</li><li><strong>Легке чищення:</strong> знімні бічні ковпачки дозволяють швидко очистити щітку від намотаного сміття.</li></ul><p><strong>Характеристики:</strong></p><ul><li>Тип аксесуара: Насадка</li><li>Призначення: Для робота-пилососа</li><li>Сумісність: Xiaomi Lydsto R1 / R1A / R1 Pro</li></ul>]]></description_ua>
         <param name="Тип аксессуара">Насадка</param>
         <param name="Назначение">Для робота-пылесоса</param>
+        <param name="Сумісність">Xiaomi Lydsto R1 / R1A / R1 Pro</param>
+        <param name="Колір">Чорний</param>
       </offer>
       <offer id="1936286601" available="true">
         <url>https://malmag.com.ua/p1936286601-hepa-filtr-dlya.html</url>
@@ -7190,7 +7210,7 @@
         <url>https://malmag.com.ua/p3242707754-kabel-type-type.html</url>
         <price>440</price>
         <currencyId>UAH</currencyId>
-        <categoryId>5090319</categoryId>
+        <categoryId>63719</categoryId>
         <picture>https://images.prom.ua/0OdvucMCRMGZL9q6FVGMTZvRQfPsikwdiXw02ei_f3A=/7937193783_kabel-type-c--.jpg</picture>
         <picture>https://raw.githubusercontent.com/tolyakovtun/malmag-rozetka-feed/main/images/3242707754_info.png</picture>
         <picture>https://images.prom.ua/4Bqxq7fZTWllNGwzReKcpK5-y1h2yeb7xWI06gPS2uM=/7815428629_kabel-type-c--.jpg</picture>
@@ -7257,17 +7277,17 @@
 </ul>
 <p><strong>Кабель Type-C – Type-C 2 в 1 – это удобство в каждой детали!</strong> Практичный выбор для ежедневного использования и оригинальный небольшой подарок для любителей полезных гаджетов.</p>]]></description>
         <description_ua><![CDATA[<p>Кабель Type-C – Type-C 2 в 1 поєднує функцію швидкого заряджання та зручну підставку для телефону. Аксесуар забезпечує максимальний комфорт під час використання вдома чи в офісі.</p><p><strong>Основні переваги:</strong></p><ul><li><strong>Дві функції в одному:</strong> заряджання пристроїв та зручна підставка для смартфона.</li><li><strong>Зручний перегляд відео:</strong> дозволяє дивитися фільми та спілкуватися в чатах без необхідності тримати телефон у руках.</li><li><strong>Швидка зарядка:</strong> підтримка вихідної потужності 66W для ефективного живлення ваших гаджетів.</li><li><strong>Стильний дизайн:</strong> яскравий помаранчевий колір та практична складна конструкція.</li></ul><p><strong>Характеристики:</strong></p><ul><li><strong>Призначення:</strong> Універсальне</li><li><strong>Тип роз'єму:</strong> Type-C на Type-C</li><li><strong>Вихідна потужність:</strong> 66 Вт</li><li><strong>Довжина кабелю:</strong> 150 см</li><li><strong>Швидка зарядка:</strong> Так</li><li><strong>Колір:</strong> Оранжевый</li></ul>]]></description_ua>
-        <param name="Назначение">Универсальное</param>
-        <param name="Выходная мощность">66</param>
-        <param name="Цвет">Оранжевый</param>
-        <param name="Быстрая зарядка">Да</param>
-        <param name="Длинна кабеля">150</param>
+        <param name="Тип">Кабель</param>
+        <param name="Тип роз'єму">USB - Type-C</param>
+        <param name="Довжина кабелю">1.5 м</param>
+        <param name="Потужність">240 Вт</param>
+        <param name="Колір">Оранжевый</param>
       </offer>
       <offer id="3242715910" available="true">
         <url>https://malmag.com.ua/p3242715910-kabel-type-type.html</url>
         <price>440</price>
         <currencyId>UAH</currencyId>
-        <categoryId>5090319</categoryId>
+        <categoryId>63719</categoryId>
         <picture>https://images.prom.ua/1pcEPWIIn0SFuvAbpfbBRFeIBpOBMG_EpbQwOv1kRoY=/7937193457_kabel-type-c--.jpg</picture>
         <picture>https://raw.githubusercontent.com/tolyakovtun/malmag-rozetka-feed/main/images/3242715910_info.png</picture>
         <picture>https://images.prom.ua/DcoWZevrng16gKkfBgpnAiZt5G87G5w13PfJP7jS0fg=/7815518188_kabel-type-c--.jpg</picture>
@@ -7335,11 +7355,11 @@
 </ul>
 <p><strong>Кабель Type-C – Type-C 2 в 1 – это удобство в каждой детали!</strong> Практичный выбор для ежедневного использования и оригинальный небольшой подарок для любителей полезных гаджетов.</p>]]></description>
         <description_ua><![CDATA[<p>Універсальний кабель Type-C – Type-C 2 в 1 із вбудованою підставкою забезпечує швидку зарядку гаджетів та комфортний перегляд відео.</p><p><strong>Основні переваги:</strong></p><ul><li><strong>2 в 1:</strong> Поєднує функцію швидкої зарядки та зручної настільної підставки для смартфона.</li><li><strong>Потужність 66W:</strong> Підтримує швидку зарядку сумісних мобільних пристроїв.</li><li><strong>Довжина 150 см:</strong> Оптимальний розмір кабелю для комфортного підключення вдома чи в офісі.</li><li><strong>Компактність:</strong> Складна конструкція зручна для транспортування у сумці або рюкзаку.</li></ul><p><strong>Характеристики:</strong></p><ul><li><strong>Призначення:</strong> Універсальне</li><li><strong>Вихідна потужність:</strong> 66 Вт</li><li><strong>Колір:</strong> Чорний</li><li><strong>Швидка зарядка:</strong> Так</li><li><strong>Довжина кабелю:</strong> 150 см</li></ul>]]></description_ua>
-        <param name="Назначение">Универсальное</param>
-        <param name="Выходная мощность">66</param>
-        <param name="Цвет">Черный</param>
-        <param name="Быстрая зарядка">Да</param>
-        <param name="Длинна кабеля">150</param>
+        <param name="Тип">Кабель</param>
+        <param name="Тип роз'єму">USB - Type-C</param>
+        <param name="Довжина кабелю">1.5 м</param>
+        <param name="Потужність">240 Вт</param>
+        <param name="Колір">Чорний</param>
       </offer>
       <offer id="3243208439" available="true">
         <url>https://malmag.com.ua/p3243208439-komplekt-schetok-filtra.html</url>
@@ -7392,6 +7412,8 @@
 <p><strong>Комплектация:</strong> 1 боковая щетка, 1 основная щетка, 1 фильтр.</p>]]></description>
         <description_ua><![CDATA[<p>Комплект змінних аксесуарів для робота-пилососа Xiaomi Lydsto R1 є практичним набором для заміни зношених елементів і підтримання високої ефективності прибирання.</p><p><strong>Основні переваги:</strong></p><ul><li><strong>Комплексність:</strong> три необхідні змінні елементи в одному наборі.</li><li><strong>Сумісність:</strong> повна сумісність із роботом-пилососом Xiaomi Lydsto R1.</li><li><strong>Догляд:</strong> зручна заміна зношених аксесуарів для підтримання якості щоденного прибирання.</li></ul><p><strong>Характеристики:</strong></p><ul><li><strong>Призначення:</strong> Для робота-пилососа</li><li><strong>Сумісність:</strong> Xiaomi Lydsto R1</li><li><strong>Комплектація:</strong> 1 бічна щітка, 1 основна щітка, 1 фільтр</li></ul>]]></description_ua>
         <param name="Назначение">Для робота-пылесоса</param>
+        <param name="Тип аксесуара">Комплект фільтрів та щіток</param>
+        <param name="Сумісність">Xiaomi Lydsto R1</param>
       </offer>
       <offer id="3249836411" available="true">
         <url>https://malmag.com.ua/p3249836411-kabel-usb-type.html</url>
@@ -7758,6 +7780,9 @@
 </ol>]]></description>
         <description_ua><![CDATA[<p>Зарядна станція Dobe Dual Charging Dock Station призначена для одночасного швидкого заряджання двох геймпадів Sony PS5 та організації ігрового простору.</p><p><strong>Основні переваги:</strong></p><ul><li><strong>Швидка зарядка:</strong> повне відновлення енергії двох контролерів DualSense за 2.5-3 години.</li><li><strong>Економія портів:</strong> підключення до зовнішнього адаптера живлення без зайвого навантаження на консоль.</li><li><strong>Дизайн PS5:</strong> гармонійне поєднання кольорів і стилістики під фірмовий стиль приставки.</li><li><strong>Зручність:</strong> надійна фіксація та легке встановлення геймпадів на док-станцію.</li></ul><p><strong>Характеристики:</strong></p><ul><li>Тип комплектуючого: зарядний пристрій</li><li>Сумісність: Sony PlayStation 5 DualSense</li><li>Інтерфейс підключення: Type-C</li></ul>]]></description_ua>
         <param name="Тип комплектующего">Зарядное устройство</param>
+        <param name="Сумісність">Sony PlayStation 5 (PS5)</param>
+        <param name="Кількість контролерів">2</param>
+        <param name="Колір">Чорно-білий</param>
       </offer>
       <offer id="3254793430" available="true">
         <url>https://malmag.com.ua/p3254793430-elektronnyj-tsifrovoj-termometr.html</url>
@@ -7867,6 +7892,11 @@
 </tbody>
 </table>]]></description>
         <description_ua><![CDATA[<p>Сучасний електронний цифровий термометр забезпечує високу точність вимірювання та повну безпеку для всієї родини без використання ртуті.</p><p><strong>Основні переваги:</strong></p><ul><li><strong>Безпека:</strong> повна відсутність ртуті та скла робить прилад безпечним для дітей.</li><li><strong>Швидкість:</strong> швидке визначення температури всього за 60 секунд.</li><li><strong>Точність:</strong> мінімальна похибка завдяки чутливому датчику.</li><li><strong>Комфорт:</strong> звуковий сигнал сповіщає про завершення вимірювання.</li></ul><p><strong>Характеристики:</strong></p><ul><li>Тип: електронний цифровий термометр</li><li>Особливості: зі звуковим сигналом та чохлом</li><li>Артикул: MM-3254793430</li></ul>]]></description_ua>
+        <param name="Тип">Термометр електронний</param>
+        <param name="Область вимірювання температури">Тіло</param>
+        <param name="Тип дисплея">Цифровий (РК)</param>
+        <param name="Додаткові функції">Звуковий сигнал</param>
+        <param name="Колір">Білий</param>
       </offer>
       <offer id="3299507402" available="true">
         <url>https://malmag.com.ua/p3299507402-beskontaktnyj-infrakrasnyj-termometr.html</url>
