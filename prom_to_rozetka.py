@@ -28,8 +28,83 @@ CATEGORY_MAP = {
     "380230": {"name": "Чохли для мобільних телефонів", "rz_id": "146229"},
     "63719": {"name": "Кабелі синхронізації", "rz_id": ""},
     "63715": {"name": "Навушники", "rz_id": "80027"},
+    "5090319": {"name": "Зарядні пристрої для смартфонів і планшетів", "rz_id": "146341"},
     "15010102": {"name": "Підігрівачі та стерилізатори", "rz_id": ""},
     "15010107": {"name": "Аксесуари для годування", "rz_id": ""},
+    "15010105": {"name": "Пустушки та прорізувачі", "rz_id": ""},
+    "15010508": {"name": "Радіоняні та відеоняні", "rz_id": "146154"},
+    "150402": {"name": "Лампочки", "rz_id": ""},
+    "15040609": {"name": "Нічники", "rz_id": ""},
+    "390201": {"name": "Патрони для ламп", "rz_id": ""},
+    "39050509": {"name": "Настільні лампи", "rz_id": ""},
+    "623": {"name": "Пульти дистанційного керування", "rz_id": ""},
+    "153503": {"name": "Аксесуари для розумного дому", "rz_id": ""},
+    "15350502": {"name": "Розумні замки", "rz_id": ""},
+    "14190901": {"name": "Корпуси та бокси для автоматики", "rz_id": ""},
+    "162516": {"name": "Термометри медичні", "rz_id": ""},
+    "64404": {"name": "Аксесуари та запчастини для пилососів", "rz_id": ""},
+    "15230433": {"name": "Точилки для ножів", "rz_id": ""},
+    "152411": {"name": "Чоловічі сумки", "rz_id": ""},
+    "6300420": {"name": "Вакуумні пакувальники", "rz_id": ""},
+    "71802": {"name": "Аксесуари для ігрових приставок", "rz_id": ""},
+}
+
+# Додаткові параметри для товарів, у яких на Prom.ua не заповнено мінімум 3 характеристики
+DEFAULT_PARAMS_BY_ID: dict[str, list[tuple[str, str]]] = {
+    "1484224116": [
+        ("Тип", "Пульт дистанційного керування"),
+        ("Призначення", "Для розумного дому"),
+        ("Бездротовий зв'язок", "RF 433 МГц"),
+        ("Кількість кнопок", "4"),
+        ("Колір", "Чорний"),
+    ],
+    "1539279981": [
+        ("Тип", "Електропривод кульового крана"),
+        ("Інтерфейс підключення", "Wi-Fi"),
+        ("Керування", "Через додаток (Tuya Smart / Smart Life)"),
+        ("Призначення", "Для захисту від протікання води"),
+        ("Колір", "Білий"),
+    ],
+    "3254793430": [
+        ("Тип", "Термометр електронний"),
+        ("Область вимірювання температури", "Тіло"),
+        ("Тип дисплея", "Цифровий (РК)"),
+        ("Додаткові функції", "Звуковий сигнал"),
+        ("Колір", "Білий"),
+    ],
+    "1485963223": [
+        ("Особливості", "З датчиком руху"),
+        ("Тип монтажу", "Вкручується у патрон E27"),
+        ("Напруга живлення", "220 В"),
+    ],
+    "1546135889": [
+        ("Тип", "Герметичний бокс"),
+        ("Колір", "Сірий"),
+        ("Призначення", "Для розумного дому"),
+    ],
+    "1696354779": [
+        ("Тип", "Біометричний замок-ручка"),
+        ("Спосіб відкриття", "Відбиток пальця, код, ключ, додаток"),
+        ("Керування", "Tuya Smart"),
+    ],
+    "1936273468": [
+        ("Сумісність", "Xiaomi Lydsto R1"),
+        ("Призначення", "Для робота-пилососа"),
+        ("Колір", "Чорний"),
+    ],
+    "1936282095": [
+        ("Сумісність", "Xiaomi Lydsto R1 / R1A / R1 Pro"),
+        ("Колір", "Чорний"),
+    ],
+    "3243208439": [
+        ("Тип аксесуара", "Комплект фільтрів та щіток"),
+        ("Сумісність", "Xiaomi Lydsto R1"),
+    ],
+    "3254767315": [
+        ("Сумісність", "Sony PlayStation 5 (PS5)"),
+        ("Кількість контролерів", "2"),
+        ("Колір", "Чорно-білий"),
+    ],
 }
 
 COLOR_RU_TO_UK = {
@@ -99,6 +174,32 @@ def sanitize_rozetka_html(html_text: str) -> str:
     return text.strip()
 
 
+
+def resolve_category_id(offer: ET.Element) -> str:
+    """Розділяє змішані категорії Prom за кінцевими категоріями Rozetka."""
+    cid = offer.findtext("categoryId", "").strip()
+    name_low = clean_text(offer.findtext("name_ua") or offer.findtext("name") or "").lower()
+    # У категорії зарядних пристроїв (5090319) не можна змішувати кабелі з адаптерами/зарядками
+    if cid == "5090319":
+        if "кабель" in name_low and "адаптер" not in name_low and "зарядний пристрій" not in name_low and "зарядное устройство" not in name_low:
+            return "63719"
+    # Нічник із категорії настільних ламп (39050509) виносимо до нічників, якщо це саме нічник без "настільна лампа"
+    if cid == "39050509" and "нічник" in name_low and "лампа" not in name_low:
+        return "15040609"
+    return cid
+
+
+def fix_singular_title(title: str) -> str:
+    """Виправляє типові слова у множині для карток на 1 одиницю товару."""
+    if not title:
+        return title
+    low = title.lower()
+    if any(w in low for w in ("лампа", "нічник")):
+        title = re.sub(r"Різнокольорові", "Різнокольорова", title)
+        title = re.sub(r"різнокольорові", "різнокольорова", title)
+    return title
+
+
 def extract_phone_model(name_ua: str, params_dict: dict) -> tuple[str, str]:
     m = re.search(r"(Samsung Galaxy [A-Za-z0-9 +]+?)(?:\s+з\s+|\s+-\s+|\s*$)", name_ua)
     if m:
@@ -113,7 +214,7 @@ def extract_phone_model(name_ua: str, params_dict: dict) -> tuple[str, str]:
 
 def build_rozetka_title_and_params(offer: ET.Element) -> tuple[str, str, str, list[tuple[str, str]]]:
     oid = offer.attrib.get("id", "").strip()
-    cid = offer.findtext("categoryId", "").strip()
+    cid = resolve_category_id(offer)
     orig_name_ua = clean_text(offer.findtext("name_ua") or offer.findtext("name") or "")
     vendor = clean_text(offer.findtext("vendor") or "")
     article = clean_text(offer.findtext("article") or "")
@@ -260,6 +361,14 @@ def build_rozetka_title_and_params(offer: ET.Element) -> tuple[str, str, str, li
             if k != "Состояние":
                 new_params.append((k, v))
 
+    # Додаємо обов'язкові характеристики для товарів, у яких на Prom їх не вистачало
+    if oid in DEFAULT_PARAMS_BY_ID:
+        existing_keys = {k.strip().lower() for k, _ in new_params}
+        for dk, dv in DEFAULT_PARAMS_BY_ID[oid]:
+            if dk.strip().lower() not in existing_keys:
+                new_params.append((dk, dv))
+
+    title_ua = fix_singular_title(title_ua)
     return title_ua, vendor, article, new_params
 
 
@@ -283,7 +392,7 @@ def call_gemini_text(orig_name: str, orig_desc: str, base_params: list[tuple[str
         "Створи для товару українською мовою:\n"
         "1) title_ua — за формулою: Тип товару Бренд Модель Колір Ключова характеристика (Артикул). "
         "Без рекламних слів (акція, хіт, супер, у подарунок), без ком і тире (крім дефіса в моделі/кольорі), "
-        f"до 110 символів, в кінці обов'язково ({article}).\n"
+        f"до 110 символів, слова в ОДНИНІ для товару на 1 шт. (наприклад: «Різнокольорова», а не «Різнокольорові»), "f"в кінці обов'язково ({article}).\n"
         "2) description_ua — структурований HTML-опис, який легко швидко просканувати очима. "
         "Використовуй ТІЛЬКИ теги <p>, <strong>, <ul>, <li>, <br> (без <div>, <h2>, <h3>, без емодзі, без посилань). "
         "Структура: 1) короткий вступний абзац <p> (1-2 речення); "
@@ -420,7 +529,7 @@ def convert_feed(input_xml_path: str, output_xml_path: str, output_csv_path: str
     ET.SubElement(dst_currencies, "currency", {"id": "UAH", "rate": "1"})
 
     src_offers = src_shop.findall("./offers/offer")
-    used_cat_ids = sorted({o.findtext("categoryId", "").strip() for o in src_offers if o.findtext("categoryId")})
+    used_cat_ids = sorted({resolve_category_id(o) for o in src_offers if resolve_category_id(o)})
 
     src_cat_names = {
         c.attrib.get("id", "").strip(): clean_text(c.text or "")
@@ -449,7 +558,7 @@ def convert_feed(input_xml_path: str, output_xml_path: str, output_csv_path: str
     for src_offer in src_offers:
         oid = re.sub(r"[^A-Za-z0-9_-]", "", src_offer.attrib.get("id", ""))
         avail = src_offer.attrib.get("available", "true")
-        cid = src_offer.findtext("categoryId", "").strip()
+        cid = resolve_category_id(src_offer)
         price = src_offer.findtext("price", "0").strip()
         old_price = src_offer.findtext("oldprice") or src_offer.findtext("price_old")
         currency = src_offer.findtext("currencyId", "UAH").strip()
@@ -499,7 +608,7 @@ def convert_feed(input_xml_path: str, output_xml_path: str, output_csv_path: str
                     ai_processed_now += 1
 
         if cached:
-            title_ua = cached.get("title_ua") or title_ua
+            title_ua = fix_singular_title(cached.get("title_ua") or title_ua)
             desc_ua = cached.get("description_ua") or desc_ua
 
         if title_ua in seen_titles:
@@ -552,7 +661,7 @@ def convert_feed(input_xml_path: str, output_xml_path: str, output_csv_path: str
 
         csv_rows.append({
             "ID": oid,
-            "Категорія (Rozetka)": CATEGORY_MAP.get(cid, {}).get("name", cid),
+            "Категорія (Rozetka)": CATEGORY_MAP.get(cid, {}).get("name") or src_cat_names.get(cid) or cid,
             "Стара назва (Prom)": clean_text(src_offer.findtext("name_ua") or src_offer.findtext("name") or ""),
             "Нова назва (Rozetka SEO)": title_ua,
             "Vendor": vendor,
