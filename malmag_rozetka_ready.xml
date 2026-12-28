@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<yml_catalog date="2026-12-28 01:50">
+<yml_catalog date="2026-12-28 09:03">
   <shop>
     <name>MalMag – магазин...</name>
     <company>1010937</company>
@@ -1304,106 +1304,6 @@
         <param name="Цветовая температура">2700К</param>
         <param name="Тип крепления">На поверхность</param>
         <param name="Источник питания">Аккумуляторный</param>
-      </offer>
-      <offer id="1741683395" available="true">
-        <url>https://malmag.com.ua/p1741683395-nastolnaya-hrustalnaya-led.html</url>
-        <price>440</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>39050509</categoryId>
-        <picture>https://images.prom.ua/cAjI0r_tEC3pRhrsksGgk56v3_elObMMmNiE4HrF83w=/7937252405_nastolnaya-hrustalnaya-led.jpg</picture>
-        <picture>https://raw.githubusercontent.com/tolyakovtun/malmag-rozetka-feed/main/images/1741683395_info.png</picture>
-        <picture>https://images.prom.ua/TN8HdhD5d7lr2bijraMCbC2vkU5pi7gqdKOchk22Fow=/7816796345_nastolnaya-hrustalnaya-led.jpg</picture>
-        <picture>https://images.prom.ua/1eFNevYRq4NtbmdlPtZRUPhD16gxrlf7dzBCFv-PX80=/4181301589_nastolnaya-hrustalnaya-led.jpg</picture>
-        <picture>https://images.prom.ua/tgv9iZKFWiYWd6UJBOjR3ti7BweI2BWVuZz05o1L6gw=/4181301597_nastolnaya-hrustalnaya-led.jpg</picture>
-        <picture>https://images.prom.ua/CRV45zIADs5FfjSa9mSxMDdVZTpCzVT9G18AgCe99hI=/7816802192_nastolnaya-hrustalnaya-led.jpg</picture>
-        <vendor>Без бренду</vendor>
-        <article>MM-1741683395</article>
-        <stock_quantity>10</stock_quantity>
-        <state>new</state>
-        <name>Нічник Crystal Table Lamp Різнокольоровий Алмаз (MM-1741683395)</name>
-        <name_ua>Нічник Crystal Table Lamp Різнокольоровий Алмаз (MM-1741683395)</name_ua>
-        <description><![CDATA[<p><strong> Настольная хрустальная LED лампа RGB с пультом (Crystal Table Lamp «Алмаз»)</strong></p>
-<p><strong>Невероятная атмосфера уюта, 16 цветов свечения и завораживающий эффект хрустальных граней!</strong></p>
-<p>Превратите интерьер вашей комнаты, спальни или гостиной с помощью изысканной настольной лампы <strong>Crystal Table Lamp «Алмаз»</strong>! Благодаря специальной огранковке прозрачного корпуса, при включении светильник создает на поверхности стола или стенах волшебный узор в виде распустившейся розы или сияющего алмаза. Встроенный аккумулятор делает лампу полностью автономной, позволяя использовать ее в любом месте дома или даже на улице во время вечерних посиделок.</p>
-<p><strong> Почему стоит выбрать именно эту кристальную лампу:</strong></p>
-<ol>
-<li>
-<p><strong> 16 RGB цветов и разнообразные режимы:</strong> Выбирайте подходящий цвет под ваше настроение – от теплого уютного белого до ярких динамичных оттенков для вечеринки или романтического ужина.</p>
-</li>
-<li>
-<p><strong> Двойное управление (Сенсор + Пульт ДУ):</strong></p>
-<ul>
-<li>
-<p><strong>Сенсорная панель:</strong> Коскайтесь верхушки лампы для легкого переключения цветов и включения/выключения.</p>
-</li>
-<li>
-<p><strong>Пульт дистанционного управления:</strong> Удобно регулируйте яркость, меняйте цвета и режимы свечения, не подходя с кровати или дивана.</p>
-</li>
-</ul>
-</li>
-<li>
-<p><strong> Полная автономность (Встроенный аккумулятор):</strong> Заряжается через стандартный USB кабель и работает без проводов, что делает ее незаменимым ночником и источником света во время отключений электроэнергии.</p>
-</li>
-<li>
-<p><strong> Завораживающий визуальный эффект «Алмаз»:</strong> Благодаря преломлению света сквозь хрустальные грани, лампа дарит сказочное 3D освещение, создавая невероятный уют в помещении.</p>
-</li>
-<li>
-<p><strong>️ Безопасный и прочный материал:</strong> Изготовлена из высококачественного прозрачного акрила, который по прозрачности не уступает настоящему хрусталю, но при этом устойчив к падениям и безопасен для детей.</p>
-</li>
-</ol>
-<p><strong> Технические характеристики:</strong></p>
-<table>
-
-<tr>
-<td><strong>Параметр</strong></td>
-<td><strong>Значение</strong></td>
-</tr>
-
-<tbody>
-<tr>
-<td><strong>Модель</strong></td>
-<td>Crystal Table Lamp «Алмаз»</td>
-</tr>
-<tr>
-<td><strong>Тип питания</strong></td>
-<td>Встроенный аккумулятор (зарядка через USB)</td>
-</tr>
-<tr>
-<td><strong>Источник света</strong></td>
-<td>Энергоэффективные RGB LED диоды</td>
-</tr>
-<tr>
-<td><strong>Количество цветов</strong></td>
-<td>16 оттенков + регулировка яркости</td>
-</tr>
-<tr>
-<td><strong>Способ управления</strong></td>
-<td>Сенсорный датчик на корпусе + Пульт ДУ</td>
-</tr>
-<tr>
-<td><strong>Материал корпуса</strong></td>
-<td>Прочный светопрозрачный акрил</td>
-</tr>
-<tr>
-<td><strong>Назначение</strong></td>
-<td>Ночник, настольная лампа, декоративная подсветка</td>
-</tr>
-</tbody>
-</table>]]></description>
-        <description_ua><![CDATA[<p>Сучасна настільна кришталева лампа створена для того, щоб наповнити ваш інтер'єр затишком та створити неймовірну атмосферу за допомогою світлових ефектів. Цей пристрій поєднує в собі функції елегантного нічника та стильного елемента декору.</p><p><strong>Основні переваги:</strong></p><ul><li><strong>Ефектний дизайн:</strong> Ограновування корпусу створює на поверхні навколо чарівні візерунки у вигляді алмаза.</li><li><strong>RGB підсвічування:</strong> Можливість вибору з безлічі кольорів та режимів свічення під будь-який настрій.</li><li><strong>Автономність:</strong> Вбудований акумулятор дозволяє розмістити світильник у будь-якому зручному місці без прив'язки до розетки.</li><li><strong>Зручне керування:</strong> Сенсорна панель на корпусі та пульт дистанційного керування забезпечують максимальний комфорт.</li></ul><p><strong>Характеристики:</strong></p><ul><li>Тип товару: Нічник</li><li>Живлення: Акумулятор</li><li>Час роботи: 8-10 годин</li><li>Керування: Сенсорне та пульт ДК</li><li>Потужність: 5 Вт</li></ul>]]></description_ua>
-        <param name="Тип выключателя">Сенсорный выключатель на корпусе</param>
-        <param name="Тип лампы">Светодиодная</param>
-        <param name="Цвет">Разные цвета</param>
-        <param name="Тип">Ночник</param>
-        <param name="Тип крепления">На поверхность</param>
-        <param name="Источник питания">Аккумуляторный</param>
-        <param name="Время работы">8-10 часов</param>
-        <param name="Режим питания">USB для подзарядки</param>
-        <param name="Режим управления">Сенсорное управление, пульт дистанционного управления</param>
-        <param name="Напряжение и мощность">5V &amp; 5 Вт</param>
-        <param name="Цвет СВЕТОДИОДА">Цветная (RGB)</param>
-        <param name="Лампа">Алмаз</param>
-        <param name="Коробка">Так</param>
       </offer>
       <offer id="1751442134" available="true">
         <url>https://malmag.com.ua/p1751442134-patron-elektricheskij-e27.html</url>
@@ -5807,53 +5707,6 @@
         <param name="Потужність">240 Вт</param>
         <param name="Колір">Чорний</param>
       </offer>
-      <offer id="3144047539" available="true">
-        <url>https://malmag.com.ua/p3144047539-kozhanyj-chehol-nakladka.html</url>
-        <price>450</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>380230</categoryId>
-        <picture>https://images.prom.ua/PCk0bjzAxxT_J6EtBW_Aj4SKsSDWts6SU1wsN2Bl0As=/7829394784_kozhanyj-chehol-nakladka-dlya.jpg</picture>
-        <picture>https://raw.githubusercontent.com/tolyakovtun/malmag-rozetka-feed/main/images/3144047539_info.png</picture>
-        <picture>https://images.prom.ua/WIlNlcTHSrVNSrtNxtu_CQVRwKGlN0jH0fZwRCN6bLQ=/6577663811_kozhanyj-chehol-nakladka-dlya.jpg</picture>
-        <picture>https://images.prom.ua/tGgCWXEZTEYQZ80aZeiZsKYL_OkRbgVDSEIl3xHF5wc=/6577635470_kozhanyj-chehol-nakladka-dlya.jpg</picture>
-        <picture>https://images.prom.ua/QRFEOF-DsJrgMu1xO-xSGm-wzUfk9GSaz1WpKl_mc24=/6327677574_kozhanyj-chehol-nakladka-dlya.jpg</picture>
-        <picture>https://images.prom.ua/nYYFeW1QBHpfveSJZctjv6hHvXoX_W3_GiVCpuTQlz4=/6577633368_kozhanyj-chehol-nakladka-dlya.jpg</picture>
-        <vendor>Без бренду</vendor>
-        <article>S24 FE MagSafe</article>
-        <stock_quantity>10</stock_quantity>
-        <state>new</state>
-        <name>Чохол Samsung Galaxy S24 FE Чорний екошкіра з MagSafe (S24 FE MagSafe)</name>
-        <name_ua>Чохол Samsung Galaxy S24 FE Чорний екошкіра з MagSafe (S24 FE MagSafe)</name_ua>
-        <description><![CDATA[<p><strong><strong>Кожаный чехол для Samsung Galaxy S24 FE со встроенным магнитом</strong></strong></p>
-<p><strong>Элегантность, защищающая ваши инвестиции</strong></p>
-<p>Представляем стильный и практичный аксессуар, который идеально сочетает в себе утонченный дизайн и бескомпромиссную защиту. Выполнен из качественной кожи, этот чехол добавляет смартфону статусного вида и подходит к любому вашему образу — от деловой встречи до активного отдыха.</p>
-<p><strong> Почему стоит выбрать именно этот чехол?</strong></p>
-<ul>
-<li>
-<p><strong> Магнитная фиксация:</strong> Встроенный магнит обеспечивает надежное прилегание и удобство в использовании.</p>
-</li>
-<li>
-<p><strong>️ Защита 360°:</strong> Гарантирует безопасность при ударах и падениях, сохраняя смартфон в идеальном состоянии.</p>
-</li>
-<li>
-<p><strong> Броня для камери:</strong> Специальная конструкция бортиков предотвращает контакт линз с поверхностями, защищая их от царапин.</p>
-</li>
-<li>
-<p><strong>️ Тонкий профиль:</strong> Аксессуар легко надевается и не добавляет лишнего объема телефону, сохраняя его эргономичность.</p>
-</li>
-<li>
-<p><strong> Премиум материалы:</strong> Качественная кожа устойчива к износу и приятна на ощупь.</p>
-</li>
-</ul>]]></description>
-        <description_ua><![CDATA[<p>Стильний чохол-накладка з екошкіри забезпечує надійний захист та комфортне використання вашого смартфона щодня.</p><p><strong>Основні переваги:</strong></p><ul><li><strong>Магнітна фіксація:</strong> Вбудовані магніти для бездоганної роботи з бездротовою зарядкою та аксесуарами MagSafe.</li><li><strong>Захист від пошкоджень:</strong> Надійно оберігає корпус та камери смартфона від подряпин і ударів.</li><li><strong>Преміум-матеріали:</strong> Якісна екошкіра стійка до зносу та приємна на дотик.</li><li><strong>Тонкий профіль:</strong> Не збільшує габарити пристрою та зберігає його ергономічність.</li></ul><p><strong>Характеристики:</strong></p><ul><li><strong>Форм-фактор:</strong> Накладка</li><li><strong>Матеріал:</strong> Екошкіра</li><li><strong>Колір:</strong> Чорний</li><li><strong>Сумісність:</strong> Samsung Galaxy S24 FE</li><li><strong>Особливості:</strong> З MagSafe</li></ul>]]></description_ua>
-        <param name="Сумісний бренд">Samsung</param>
-        <param name="Сумісна модель">Samsung Galaxy S24 FE</param>
-        <param name="Форм-фактор">Накладка</param>
-        <param name="Матеріал">Штучна шкіра</param>
-        <param name="Колір">Чорний</param>
-        <param name="Особливості">З MagSafe, Магнітний, Підтримка бездротової зарядки</param>
-        <param name="Країна-виробник товару">Китай</param>
-      </offer>
       <offer id="3150200773" available="true">
         <url>https://malmag.com.ua/p3150200773-sumka-sling-cherez.html</url>
         <price>1100</price>
@@ -6892,84 +6745,6 @@
         <param name="Цвет">Черный</param>
         <param name="Быстрая зарядка">Да</param>
         <param name="Длинна кабеля">100</param>
-      </offer>
-      <offer id="3231916223" available="true">
-        <url>https://malmag.com.ua/p3231916223-chehol-nakladka-alkantary.html</url>
-        <price>1500</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>380230</categoryId>
-        <picture>https://images.prom.ua/oJjnkqFuJf7rP-qb4TJgtUVdeifKDpy5ZuihC4pAAlo=/7829402012_chehol-nakladka-iz-alkantary.jpg</picture>
-        <picture>https://raw.githubusercontent.com/tolyakovtun/malmag-rozetka-feed/main/images/3231916223_info.png</picture>
-        <picture>https://images.prom.ua/2ikX-8JiWDdL8k8j5Yjyy_hlLQHIvUNc-_BA-DpSEBM=/7826283575_chehol-nakladka-iz-alkantary.jpg</picture>
-        <picture>https://images.prom.ua/itFG_M8jufRQU5K_HbiQ_-CisVq4HGC_IB7MzmB_96M=/7826290877_chehol-nakladka-iz-alkantary.jpg</picture>
-        <picture>https://images.prom.ua/h4tCdKAo0X2757dohkdIwKQqMMgUzVI9PW8l7BTufhM=/7826277327_chehol-nakladka-iz-alkantary.jpg</picture>
-        <picture>https://images.prom.ua/iIUoh502Sm7ANdy1cAXovYEIp84Ri6DlRZWSQBEeAqI=/7786717359_chehol-nakladka-iz-alkantary.jpg</picture>
-        <vendor>Без бренду</vendor>
-        <article>Case iPhone 17</article>
-        <stock_quantity>10</stock_quantity>
-        <state>new</state>
-        <name>Чохол накладка Apple iPhone 17 Чорний з MagSafe (Case iPhone 17)</name>
-        <name_ua>Чохол накладка Apple iPhone 17 Чорний з MagSafe (Case iPhone 17)</name_ua>
-        <description><![CDATA[<p><strong> Чехол из премиальной алькантары с MagSafe для Apple iPhone 17</strong></p>
-<p><strong>Роскошная замшевая фактура, приятный тактильный комфорт и надежная защита вашего флагмана!</strong></p>
-<p>Ищете аксессуар, который подчеркнет изысканный стиль вашего iPhone 17 и обеспечит приятные ощущения при каждом прикосновении? Чехол-накладка из материала <strong>Alcantara</strong> — это идеальное сочетание премиального вида, защиты от царапин и совместимости с технологией MagSafe. Мягкая бархатистая поверхность не скользит в руке, а внутренний слой защищает корпус смартфона от микроповреждений.</p>
-<p><strong> Ключевые преимущества и особенности:</strong></p>
-<ul>
-<li>
-<p><strong> Премиальный материал Alcantara:</strong> Износостойкая искусственная замша приятна на ощупь, легко чистится и придает смартфону элегантный вид.</p>
-</li>
-<li>
-<p><strong> Встроенное магнитное кольцо (MagSafe):</strong> Обеспечивает прочное крепление и быструю беспроводную зарядку, а также полную совместимость с MagSafe-аксессуарами (автодержателями, павербанками, кошельками).</p>
-</li>
-<li>
-<p><strong>️ Защита блока камер и дисплея:</strong> Специально поднятая защитная рамка вокруг камеры и экрана предотвращает контакт линз с твердыми поверхностями.</p>
-</li>
-<li>
-<p><strong> Точное соответствие формам iPhoneche</strong> Полное соответствие разъемам, динамикам и боковым кнопкам для максимально комфортного нажатия.</p>
-</li>
-<li>
-<p><strong> Мягкая защита изнутри:</strong> Благодаря бархатному покрытию на внутренней стороне чехла корпус смартфона остается в идеальном состоянии без царапин.</p>
-</li>
-</ul>
-<p><strong> Технические характеристики:</strong></p>
-<table>
-
-<tr>
-<td><strong>Параметр</strong></td>
-<td><strong>Значение</strong></td>
-</tr>
-
-<tbody>
-<tr>
-<td><strong>Совместимость</strong></td>
-<td>Apple iPhone 17</td>
-</tr>
-<tr>
-<td><strong>Форм-фактор</strong></td>
-<td>Чохол-накладка (Бампер)</td>
-</tr>
-<tr>
-<td><strong>Внешний материал</strong></td>
-<td>Алькантара (Alcantara / Штучна замша)</td>
-</tr>
-<tr>
-<td><strong>Особенности</strong></td>
-<td>Поддержка MagSafe, защита блока камер</td>
-</tr>
-<tr>
-<td><strong>Тактильный эффект</strong></td>
-<td>Мягкий, бархатный, антискользящий</td>
-</tr>
-</tbody>
-</table>]]></description>
-        <description_ua><![CDATA[<p>Преміальний чохол-накладка з алькантари для Apple iPhone 17 забезпечує надійний захист та елегантний зовнішній вигляд вашого смартфона.</p><p><strong>Основні переваги:</strong></p><ul><li><strong>Преміальний матеріал:</strong> Зносостійка алькантара приємна на дотик і стійка до зношування.</li><li><strong>Підтримка MagSafe:</strong> Вбудовані магніти забезпечують швидку бездротову зарядку та міцне кріплення аксесуарів.</li><li><strong>Захист екрана і камер:</strong> Підняті бортики запобігають появі подряпин на поверхнях.</li><li><strong>Точна сумісність:</strong> Ідеально повторює форму корпусу та елементи керування iPhone 17.</li></ul><p><strong>Характеристики:</strong></p><ul><li><strong>Сумісний бренд:</strong> Apple</li><li><strong>Сумісна модель:</strong> Apple iPhone 17</li><li><strong>Форм-фактор:</strong> Накладка</li><li><strong>Матеріал:</strong> Алькантара</li><li><strong>Колір:</strong> Чорний</li><li><strong>Особливості:</strong> З MagSafe, Магнітний, Підтримка бездротової зарядки</li></ul>]]></description_ua>
-        <param name="Сумісний бренд">Apple</param>
-        <param name="Сумісна модель">Apple iPhone 17</param>
-        <param name="Форм-фактор">Накладка</param>
-        <param name="Матеріал">Алькантара</param>
-        <param name="Колір">Чорний</param>
-        <param name="Особливості">З MagSafe, Магнітний, Підтримка бездротової зарядки</param>
-        <param name="Країна-виробник товару">Китай</param>
       </offer>
       <offer id="3237731320" available="true">
         <url>https://malmag.com.ua/p3237731320-dzhinsovyj-chehol-nakladka.html</url>
