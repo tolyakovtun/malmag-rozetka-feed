@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<yml_catalog date="2026-12-29 21:58">
+<yml_catalog date="2026-12-30 02:27">
   <shop>
     <name>MalMag – магазин...</name>
     <company>1010937</company>
@@ -6521,8 +6521,7 @@
       </offer>
       <offer id="3193248311" available="true">
         <url>https://malmag.com.ua/p3193248311-portativnyj-besprovodnoj-podogrevatel.html</url>
-        <price>550</price>
-        <price_old>690</price_old>
+        <price>690</price>
         <currencyId>UAH</currencyId>
         <categoryId>15010102</categoryId>
         <picture>https://images.prom.ua/olrxIcBLjkyxrUW3ZbyX2plqsihzbIdcYDNhjnnGiiE=/7944874029_portativnyj-besprovodnoj-podogrevatel.jpg</picture>
