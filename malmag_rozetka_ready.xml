@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<yml_catalog date="2026-12-30 18:53">
+<yml_catalog date="2026-12-31 00:45">
   <shop>
     <name>MalMag – магазин...</name>
     <company>1010937</company>
@@ -3582,8 +3582,7 @@
       </offer>
       <offer id="2548979956" available="true">
         <url>https://malmag.com.ua/p2548979956-silikonovyj-gryzunok-prorezyvatel.html</url>
-        <price>249</price>
-        <price_old>320</price_old>
+        <price>320</price>
         <currencyId>UAH</currencyId>
         <categoryId>15010105</categoryId>
         <picture>https://images.prom.ua/mJd4ADF_kS6tkMFxdTlLFh6MmuuF_00N_hW9fjNXYwY=/7945236379_silikonovyj-gryzunok-prorezyvatel-dlya.jpg</picture>
